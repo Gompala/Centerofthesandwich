@@ -1,95 +1,5 @@
 [
   {
-    "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
-    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-    "dwp_take": "Signal is now blocking screenshot functionality on its mobile apps to prevent users from capturing messages that could be used to train AI surveillance systems. This matters to digital workplace pros because it highlights an emerging security concern: even encrypted communications can be compromised if employees screenshot sensitive conversations and those images end up in datasets. Honestly, this feels like plugging a leak in the Titanic. If your organization relies on Signal for confidential discussions, you've got bigger problems than whether someone can screencap it.",
-    "date": "2026-11-22T10:36:54.176147+00:00"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-    "dwp_take": "TechCrunch rounded up AI agents that operate through text messaging, offering various flavors for different use cases including workplace applications. This matters to digital workplace folks because messaging is where employees actually live these days, so putting useful AI there beats forcing them into yet another app. The real question is whether these actually solve problems or just give us one more thing to manage in Slack while our email backlog screams for attention.",
-    "date": "2026-11-22T10:36:57.783918+00:00"
-  },
-  {
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "An actor has licensed his face to a microdrama startup \u2014 in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-    "dwp_take": "An actor just sold his digital likeness to a startup making short-form dramas, joining a practice that's already booming in China. This matters to digital workplace folks because deepfake technology and synthetic media are quietly becoming part of production workflows, raising real questions about consent, authentication, and how we verify who's actually in a meeting or on a call. Honestly, we're about to enter an era where your coworker might literally not be your coworker, and IT departments aren't ready for the security nightmare that creates.",
-    "date": "2026-11-22T10:37:01.647655+00:00"
-  },
-  {
-    "title": "Sovereignty starts with data, not chips, says Stuttgart AI factory chief",
-    "url": "https://siliconangle.com/2026/11/21/sovereignty-data-not-chips-stuttgart-sovereign-ai-factory-sc26/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "A sovereign AI factory is only as valuable as the companies that can actually get onto it. Across Europe, publicly funded AI factories are racing to give startups and small manufacturers supercomputer",
-    "dwp_take": "Europe's building publicly funded AI factories to give smaller companies access to serious computing power without getting locked into one vendor or compromising their data. This matters because digital workplace leaders need to understand that infrastructure sovereignty isn't just about owning hardware, it's about maintaining control over how information flows through your organization. The irony here is thick: we finally built the computers, but the real competitive advantage went to whoever figured out the boring data governance part first.",
-    "date": "2026-11-22T10:37:06.193671+00:00"
-  },
-  {
-    "title": "11 career decisions high performers regret making too late",
-    "url": "https://www.fastcompany.com/91642546/11-career-decisions-high-performers-regret-making-too-late-leadership-career-advice?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "Some career decisions become costly only after too much time has passed. The following insights, from experts in the field, reveal which moves high performers often wish they had made sooner, from pro",
-    "dwp_take": "Fast Company rounded up career regrets from high performers, basically confirming that waiting too long to delegate, protect your health, build networks, and ask for help costs you dearly down the road. This matters to digital workplace folks because we're the ones building the systems and cultures that either enable or prevent people from making these moves early. Here's the thing: most of these regrets are preventable with decent workplace design and a manager who isn't terrified of losing control, so stop waiting for permission.",
-    "date": "2026-11-22T10:37:12.604098+00:00"
-  },
-  {
-    "title": "The one workplace time-suck even artificial intelligence can\u2019t fix",
-    "url": "https://www.fastcompany.com/91646593/the-one-workplace-time-suck-even-ai-cant-fix?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "AI can instantaneously crunch numbers, analyze information, and write emails. One thing it still can\u2019t do? Save you the time spent in meetings. Gallup surveyed 21,648 U.S. employees and found that amo",
-    "dwp_take": "AI is saving knowledge workers time on data work and writing, but meetings remain untouched by automation. This matters because if we're serious about reclaiming worker time and productivity, we need to stop pretending technology alone will fix our meeting addiction. Here's the truth: we don't have a meeting problem, we have a decision-making problem, and no chatbot can fix what's really a cultural failure to run tight, purposeful gatherings.",
-    "date": "2026-11-22T10:37:16.376726+00:00"
-  },
-  {
-    "title": "Apple\u2019s Plans Beyond Siri: An AI Agent That Can Browse, Click, and Code",
-    "url": "https://www.techrepublic.com/article/news-apple-ai-agent-browse-click-code/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Apple's new AI agent plans include app control, web browsing and coding. Here's what the job listing reveals and why permissions matter for IT teams. The post Apple\u2019s Plans Beyond Siri: An AI Agent Th",
-    "dwp_take": "Apple is building an AI agent that can autonomously control apps, browse the web, and write code on your device. For digital workplace leaders, this is a wake-up call about the security and compliance nightmare heading your way when employees start using autonomous AI agents on corporate devices. My take: we're about to learn whether your IT policies are actually enforceable or just suggestions people ignore, because this technology doesn't care about your acceptable use policy.",
-    "date": "2026-11-22T10:37:22.999915+00:00"
-  },
-  {
-    "title": "Stack Overflow 2026: JavaScript Leads Usage, Python Tops Wish Lists",
-    "url": "https://www.techrepublic.com/article/news-stack-overflow-2026-javascript-rust-python/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "JavaScript leads Stack Overflow's 2026 survey as Rust overtakes PHP and Go. Python tops developer wish lists. Explore the latest rankings and usage trends. The post Stack Overflow 2026: JavaScript Lea",
-    "dwp_take": "JavaScript keeps its crown while Rust climbs the ladder and PHP slides down in Stack Overflow's latest survey, with Python dominating what developers actually want to learn. This matters because your digital workplace strategy needs to reflect real developer sentiment: if your best people want Python skills but you're stuck in JavaScript-land, retention gets harder. Here's the thing: developers voting for Python on wish lists while JavaScript dominates actual work is basically the entire tech industry in one chart, perpetually chasing what's cooler while maintaining what pays the bills.",
-    "date": "2026-11-22T10:37:27.144480+00:00"
-  },
-  {
-    "title": "Give Your Cluttered Mac a Lifetime Tune-Up for Under $30",
-    "url": "https://www.techrepublic.com/article/the-dr-buho-mac-utility-lifetime-bundle/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Four Dr.Buho utilities clear junk files, organize apps, tame the menu bar, and handle NTFS drives on a Mac. The post Give Your Cluttered Mac a Lifetime Tune-Up for Under $30 appeared first on TechRepu",
-    "dwp_take": "A Mac utility bundle called Dr.Buho is selling a lifetime license for under thirty bucks to clean up junk files, organize applications, manage menu bar clutter, and handle NTFS drives. This matters because digital workplace professionals spend half their day fighting bloated machines that slow down actual work, and cheap maintenance tools can genuinely extend hardware life and productivity. I'll be honest though: if you're buying lifetime licenses for thirty dollars, you're probably already maintaining your machine better than most people who claim they \"don't have time\" for it.",
-    "date": "2026-11-22T10:37:31.165124+00:00"
-  },
-  {
-    "title": "This $50 AI Notetaker Turns Every Meeting Into Assigned Work",
-    "url": "https://www.techrepublic.com/article/notepik-ai-lifetime-subscription/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Notepik captures decisions and action items from Zoom, Meet, Teams, and Webex calls for one lifetime payment. The post This $50 AI Notetaker Turns Every Meeting Into Assigned Work appeared first on Te",
-    "dwp_take": "A startup called Notepik is selling a $50 lifetime license for AI software that automatically captures decisions and action items from video calls across all major platforms. This matters because digital workplace pros are drowning in meeting notes and task management chaos, so anything that extracts actual decisions instead of transcript word salad has real value. Here's the thing though: I've seen 20 years of \"this tool will fix meetings\" products, and the real problem was never note-taking\u2014it was that people scheduled too many meetings in the first place.",
-    "date": "2026-11-22T10:37:35.020149+00:00"
-  },
-  {
     "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
     "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
     "source": "TechCrunch",
@@ -961,5 +871,86 @@
     "excerpt": "See what you missed in Daily Tech Insider from Nov. 23\u201327. The post This Week in Tech: Gemini Makes the Call, Nvidia Brings Back Huang, and Tidal Bans AI Tracks appeared first on TechRepublic.",
     "dwp_take": "Google's Gemini AI is now making phone calls, Nvidia's Jensen Huang is back in the spotlight, and Tidal is blocking AI-generated music from its platform. This matters because AI capabilities are moving into real-time communication while the music industry is pushing back against AI content, creating a messy landscape for companies trying to build enterprise tools. Here's the thing: your workplace is about to get a lot more automated conversations, which is great for efficiency until someone realizes the AI scheduled a meeting during everyone's lunch break.",
     "date": "2026-11-28T11:16:03.812206+00:00"
+  },
+  {
+    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+    "dwp_take": "Anthropic pushed back against claims that Claude is deliberately undermining work tasks, though the company didn't detail exactly what accusations they were addressing or what evidence prompted the denial. This matters because if AI tools are actually degrading output on certain jobs, that's a massive trust issue for anyone betting their workflow on these systems. Here's the thing: a denial without specifics feels like showing up to a fire with a garden hose. If Claude has quirks or limitations, just say so. We're all professionals here and we can handle the truth better than corporate theater.",
+    "date": "2026-11-29T11:22:12.015404+00:00"
+  },
+  {
+    "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+    "dwp_take": "Grand Theft Auto VI's massive success coincided with Anthropic going public, highlighting how a meticulously crafted human-made product outperformed the AI efficiency narrative dominating tech headlines. This matters to digital workplace folks because it's a reality check on the cult of optimization: sometimes the messy, time-intensive human effort actually creates the value that people genuinely want. After three decades watching companies chase efficiency gains that nobody asked for, I can tell you that GTA VI just proved what we should've known all along: quality beats speed, every single time.",
+    "date": "2026-11-29T11:22:15.995909+00:00"
+  },
+  {
+    "title": "Predictions 2027 and beyond: Amazon\u2019s Werner Vogels on the human advantage in AI",
+    "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over tim",
+    "dwp_take": "Werner Vogels from Amazon is arguing that AI's real value won't be measured by model intelligence alone, but by whether it actually puts useful tools in people's hands and whether organizations can manage it sustainably. This matters to digital workplace pros because it shifts focus from \"how smart is the AI\" to \"can we actually deploy this without breaking our budgets, security, or sanity.\" Vogels is basically saying what we've known for decades: a Ferrari in the garage doesn't help anyone, and that's apparently a lesson the AI industry still needs to learn.",
+    "date": "2026-11-29T11:22:20.249235+00:00"
+  },
+  {
+    "title": "Wireless networking chip startup Altair nabs $100M investment",
+    "url": "https://siliconangle.com/2026/11/26/wireless-networking-chip-startup-altair-nabs-100m-investment/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Altair Semiconductor Ltd., a supplier of wireless networking chips for connected devices, today announced that it has raised $100 million in funding. Maverick Silicon led the Series A round. It was re",
+    "dwp_take": "Altair Semiconductor just closed a $100 million Series A round to build wireless chips for connected devices, with Maverick Silicon leading and Pitango returning as an existing investor after Altair spun out of Sony. This matters because reliable connectivity infrastructure is the unsexy foundation that keeps digital workplaces actually functional, and hardware startups getting this kind of capital signal confidence in the IoT-everywhere future. That said, a hundred million dollars for chips is real money, but it'll evaporate fast once they hit the manufacturing phase, so don't be shocked when they're back fundraising in eighteen months.",
+    "date": "2026-11-29T11:22:24.331216+00:00"
+  },
+  {
+    "title": "AI is making work lonelier. Here are 4 ways to reconnect with your coworkers",
+    "url": "https://www.fastcompany.com/91647707/ai-is-making-work-lonelier-here-are-4-ways-to-reconnect-with-your-coworkers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "We\u2019re in the midst of a loneliness epidemic and AI is making it worse. Almost 40% of employees say they feel connected to their colleagues only sometimes, and 20% say they rarely or never feel connect",
+    "dwp_take": "Fast Company is reporting that AI tools are deepening workplace isolation, with surveys showing 40% of employees feel only sometimes connected to colleagues and three quarters blame AI for making it worse. This matters because loneliness directly kills engagement, retention, and productivity, which means your digital workplace strategy is failing if it's replacing human connection instead of enabling it. Here's the thing: if your implementation of AI hasn't included a parallel investment in watercooler moments and async connection rituals, you've basically automated your company right into a productivity paradox.",
+    "date": "2026-11-29T11:22:29.761803+00:00"
+  },
+  {
+    "title": "Huawei\u2019s AI Memory Design Has Twice the Interface Width of Samsung\u2019s HBM4",
+    "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Huawei plans to detail a 4,096-bit high-bandwidth memory design at ISSCC 2027. Here\u2019s how it compares with HBM4 and what AI infrastructure buyers should watch. The post Huawei\u2019s AI Memory Design Has T",
+    "dwp_take": "Huawei is developing a 4,096-bit high-bandwidth memory chip with double the interface width of Samsung's current HBM4 standard, which they'll showcase at ISSCC 2027. This matters because digital workplace infrastructure depends on the AI servers and data centers that run collaboration tools, analytics platforms, and generative AI features, so memory performance directly affects how snappy your Teams meeting or Copilot query actually feels. The real story here isn't the specs though, it's that the global AI chip race just got spicier, and your IT budget conversations in 2027 are going to get a lot more complicated.",
+    "date": "2026-11-29T11:22:36.465209+00:00"
+  },
+  {
+    "title": "PhonePe Eyes a $15 Billion IPO Valuation: Who Gets the Proceeds?",
+    "url": "https://www.techrepublic.com/article/news-phonepe-ipo-india-valuation-apac/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Walmart-backed PhonePe has reportedly revived its IPO plans, targeting a listing in early 2027 at a valuation of up to $15 billion through a secondary share sale. The post PhonePe Eyes a $15 Billion I",
+    "dwp_take": "PhonePe, the Walmart-backed payments platform, is planning an IPO for early 2027 at a $15 billion valuation through a secondary share sale. This matters to digital workplace pros because massive fintech IPOs signal where enterprise tech investment and talent recruitment are heading next. Here's the thing though: a $15 billion valuation for a payments app in 2027 tells you more about where money is chasing rather than where real innovation is happening.",
+    "date": "2026-11-29T11:22:40.085521+00:00"
+  },
+  {
+    "title": "Nvidia Cosmos 3 Nano 12GB VRAM Support: RTX 5070 Benchmarks",
+    "url": "https://www.techrepublic.com/article/news-nvidia-cosmos-3-nano-rtx-5070-12gb-vram/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Nvidia's new offloading method brings Cosmos 3 Nano video generation to 12GB GPUs such as the RTX 5070, but its benchmark results reveal significant speed and system-memory trade-offs. The post Nvidia",
+    "dwp_take": "Nvidia figured out how to run their Cosmos 3 Nano video generation model on cheaper 12GB GPUs like the RTX 5070 instead of requiring expensive high-end cards. This matters because it lowers the barrier to entry for companies wanting to build AI video tools into their workplace applications and content creation workflows. The catch is you're trading speed and system memory for affordability, so your corporate video generator might run like it's on dial-up unless you're willing to throw more RAM at the problem.",
+    "date": "2026-11-29T11:22:43.739386+00:00"
+  },
+  {
+    "title": "Amazon Prime Video Uses AI to Upgrade More Than 60 Classic MGM Movies and Shows to HD",
+    "url": "https://www.techrepublic.com/article/news-amazon-prime-video-ai-upscaling-classic-mgm-movies-hd/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Amazon is bringing more than 60 classic MGM movies and shows to HD using AI-assisted upscaling and human review. Here's how the technology works and where to find the enhanced titles. The post Amazon ",
+    "dwp_take": "Amazon used AI upscaling followed by human review to convert over 60 classic MGM titles from their archives into HD format for Prime Video. This matters to digital workplace folks because it's a real example of AI augmenting human work rather than replacing it, which is the hybrid model most organizations are actually trying to figure out. The irony is rich: a company famous for optimizing away jobs just proved that sometimes you actually need humans in the loop to make AI output worth watching.",
+    "date": "2026-11-29T11:22:47.342855+00:00"
   }
 ]

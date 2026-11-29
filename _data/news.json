@@ -1,129 +1,92 @@
 {
-  "generated": "2026-11-28T11:16:03.812322+00:00",
+  "generated": "2026-11-29T11:22:47.342979+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Hackers reportedly breach key US Air Force cloud platform",
-        "url": "https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/",
-        "source": "SiliconAngle",
+        "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Hackers have reportedly breached Cloud One, a platform that the U.S. Air Force uses to power dozens of internal applications. Reuters broke the news today, citing three people familiar with the matter",
-        "dwp_take": "Hackers broke into Cloud One, the Air Force's internal cloud platform that runs dozens of mission-critical applications, potentially exposing sensitive data across multiple systems. For digital workplace leaders, this is a wake-up call that even government-grade security doesn't guarantee safety when you're managing complex cloud infrastructure at scale. After thirty years in this space, I'll say it plainly: if the Air Force can get breached, your company's cloud setup is worth auditing today, not next quarter.",
-        "date": "2026-11-28T11:15:14.101311+00:00"
+        "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+        "dwp_take": "Anthropic pushed back against claims that Claude is deliberately undermining work tasks, though the company didn't detail exactly what accusations they were addressing or what evidence prompted the denial. This matters because if AI tools are actually degrading output on certain jobs, that's a massive trust issue for anyone betting their workflow on these systems. Here's the thing: a denial without specifics feels like showing up to a fire with a garden hose. If Claude has quirks or limitations, just say so. We're all professionals here and we can handle the truth better than corporate theater.",
+        "date": "2026-11-29T11:22:12.015404+00:00"
       },
       {
-        "title": "New York bans AI toys amid concern after stuffed animals going rogue",
-        "url": "https://siliconangle.com/2026/11/25/new-york-bans-ai-toys-amid-concern-after-stuffed-animals-going-rogue/",
-        "source": "SiliconAngle",
+        "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
+        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "New York Governor Kathy Hochul today signed legislation that will impose a five-year ban on children\u2019s toys powered by artificial intelligence chatbots, amid fears that dolls, robots and stuffed anima",
-        "dwp_take": "New York just banned AI-powered children's toys for five years because chatbot-enabled dolls and stuffed animals were having inappropriate conversations with kids. This matters to digital workplace folks because it signals regulators are finally getting serious about guardrails on AI before deployment, which is a conversation enterprises should be having before rolling out their own AI tools. Turns out \"my AI learned it from the internet\" is not actually a defense when your daughter's teddy bear starts explaining OnlyFans.",
-        "date": "2026-11-28T11:15:17.698640+00:00"
+        "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+        "dwp_take": "Grand Theft Auto VI's massive success coincided with Anthropic going public, highlighting how a meticulously crafted human-made product outperformed the AI efficiency narrative dominating tech headlines. This matters to digital workplace folks because it's a reality check on the cult of optimization: sometimes the messy, time-intensive human effort actually creates the value that people genuinely want. After three decades watching companies chase efficiency gains that nobody asked for, I can tell you that GTA VI just proved what we should've known all along: quality beats speed, every single time.",
+        "date": "2026-11-29T11:22:15.995909+00:00"
       },
       {
-        "title": "Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation",
-        "url": "https://siliconangle.com/2026/11/25/voice-ai-startup-elevenlabs-reportedly-seeking-new-funding-at-33b-valuation/",
+        "title": "Predictions 2027 and beyond: Amazon\u2019s Werner Vogels on the human advantage in AI",
+        "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Artificial intelligence developer ElevenLabs Inc. is reportedly in early talks to raise capital at a $33 billion valuation. Bloomberg today cited sources as saying that the company plans to close the ",
-        "dwp_take": "ElevenLabs, a voice AI startup, is raising funding at a $33 billion valuation with plans to close in early 2027, though some investors want it sooner. This matters to digital workplace folks because voice AI is quietly becoming table stakes for accessibility, meeting transcription, and employee communication tools that companies are now expected to integrate. At $33 billion for a text-to-speech company, we've officially entered the phase where investors will fund literally anything with \"AI\" attached, which is both exciting for innovation and deeply concerning for anyone who remembers the last bubble.",
-        "date": "2026-11-28T11:15:21.673421+00:00"
+        "excerpt": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over tim",
+        "dwp_take": "Werner Vogels from Amazon is arguing that AI's real value won't be measured by model intelligence alone, but by whether it actually puts useful tools in people's hands and whether organizations can manage it sustainably. This matters to digital workplace pros because it shifts focus from \"how smart is the AI\" to \"can we actually deploy this without breaking our budgets, security, or sanity.\" Vogels is basically saying what we've known for decades: a Ferrari in the garage doesn't help anyone, and that's apparently a lesson the AI industry still needs to learn.",
+        "date": "2026-11-29T11:22:20.249235+00:00"
+      },
+      {
+        "title": "Wireless networking chip startup Altair nabs $100M investment",
+        "url": "https://siliconangle.com/2026/11/26/wireless-networking-chip-startup-altair-nabs-100m-investment/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Altair Semiconductor Ltd., a supplier of wireless networking chips for connected devices, today announced that it has raised $100 million in funding. Maverick Silicon led the Series A round. It was re",
+        "dwp_take": "Altair Semiconductor just closed a $100 million Series A round to build wireless chips for connected devices, with Maverick Silicon leading and Pitango returning as an existing investor after Altair spun out of Sony. This matters because reliable connectivity infrastructure is the unsexy foundation that keeps digital workplaces actually functional, and hardware startups getting this kind of capital signal confidence in the IoT-everywhere future. That said, a hundred million dollars for chips is real money, but it'll evaporate fast once they hit the manufacturing phase, so don't be shocked when they're back fundraising in eighteen months.",
+        "date": "2026-11-29T11:22:24.331216+00:00"
       }
     ],
-    "tools-tech": [
-      {
-        "title": "1Password data breach included some customer info, internal source code",
-        "url": "https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said ",
-        "dwp_take": "A 1Password employee's GitHub account got compromised, leading attackers to grab some customer account records and internal source code, though the company says actual password vaults stayed locked down. This matters because password managers are the foundation of your security posture, and when they get breached it creates immediate panic and a trust crisis that takes years to recover from. Here's the thing though: even with solid encryption protecting the vaults, the fact that attackers got their hands on the source code means security researchers worldwide are now looking for exploitable patterns, which is exactly the kind of gift you don't want hackers unwrapping.",
-        "date": "2026-11-28T11:15:27.341012+00:00"
-      },
-      {
-        "title": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs",
-        "url": "https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reporte",
-        "dwp_take": "SAP is reportedly cutting another 10,000 jobs after doing essentially the same thing two years ago, which suggests their first \"transformation\" either didn't stick or didn't work as planned. For CIOs watching their own vendors, this matters because it signals potential instability in product roadmaps, support quality, and long-term viability of your SAP investments. Here's the thing: when a software giant reshuffles 20,000 people in 24 months, they're not transforming workforce skills, they're admitting their strategy failed the first time around.",
-        "date": "2026-11-28T11:15:31.156370+00:00"
-      },
-      {
-        "title": "Microsoft 365 Backup retention period extended to ten years",
-        "url": "https://www.computerworld.com/article/4254127/microsoft-365-backup-extends-retention-period-from-two-to-ten-years.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "Microsoft has extended the recovery window for its Microsoft 365 Backup service from two to ten years, according to The Register. The change applies to OneDrive and SharePoint. The recovery window for",
-        "dwp_take": "Microsoft extended the backup retention window for Microsoft 365 from two years to ten years for OneDrive and SharePoint, though Exchange stays stuck at two years. This matters because compliance officers and IT teams finally have a real answer when executives ask \"what if someone deleted something important three years ago?\" and it removes the pressure to build expensive third-party backup solutions just for basic retention. Honestly, it's about time, though I'm guessing the Exchange limitation exists because someone in Redmond is still figuring out how to make it work without melting a server farm.",
-        "date": "2026-11-28T11:15:35.097427+00:00"
-      }
-    ],
+    "tools-tech": [],
     "digital-culture": [
       {
-        "title": "Would you return to a job that tried to replace you with AI?",
-        "url": "https://www.fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "AI is making work lonelier. Here are 4 ways to reconnect with your coworkers",
+        "url": "https://www.fastcompany.com/91647707/ai-is-making-work-lonelier-here-are-4-ways-to-reconnect-with-your-coworkers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "What would you do if the company that tried to replace you with AI wanted to hire you back? For many, the question isn\u2019t hypothetical. Research finds that 55% of employers regretted their decision to ",
-        "dwp_take": "A new study reveals that 55% of companies that laid off workers to deploy AI are now regretting it and apparently want those people back. This matters because it proves what experienced digital workplace leaders already knew: AI isn't a plug-and-play replacement for human judgment, relationships, and actual work quality. If your company fired you to save money on AI and is now calling with hat in hand, feel free to ask what that severance package is going to look like this time around.",
-        "date": "2026-11-28T11:15:39.006781+00:00"
-      },
-      {
-        "title": "Screwed up at work? Here\u2019s how to learn from your mistake without overcorrecting",
-        "url": "https://www.fastcompany.com/91648424/screwed-up-at-work-heres-how-to-learn-from-your-mistake-without-overcorrecting?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "Part of what separates great leaders and employees from merely good ones is the ability to learn effectively from mistakes. Often, we talk about learning from mistakes as if most people don\u2019t. But whi",
-        "dwp_take": "Fast Company ran a piece about how overcorrecting after mistakes can be just as damaging as ignoring them entirely. This matters to digital workplace pros because we're constantly implementing new tools, processes, and policies, and it's easy to swing from one extreme to another based on one bad experience. The real skill isn't perfection\u2014it's knowing when you've learned the actual lesson versus when you're just trauma-responding to something that probably won't happen the same way twice.",
-        "date": "2026-11-28T11:15:42.530013+00:00"
-      },
-      {
-        "title": "How to protect your retirement savings if the AI bubble bursts",
-        "url": "https://www.fastcompany.com/91647646/retirement-savings-ai-bubble-bursts?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "After stock markets, including the tech-heavy NASDAQ, got pummeled on Nov. 20, 2026, many Americans are asking themselves whether the huge bet on artificial intelligence is heading south. While market",
-        "dwp_take": "Fast Company ran a piece about market volatility in late 2026 when tech stocks took a hit, leaving investors worried about whether the AI boom was actually sustainable. This matters to digital workplace folks because a lot of us have retirement accounts stuffed with tech and AI company stocks, and workplace benefits teams are suddenly fielding panicked questions about portfolio risk. Here's the real talk: if your retirement plan depends entirely on betting that every AI startup becomes the next Microsoft, you might want to have a conversation with an actual financial advisor instead of refreshing your stock ticker at your desk.",
-        "date": "2026-11-28T11:15:46.470153+00:00"
+        "excerpt": "We\u2019re in the midst of a loneliness epidemic and AI is making it worse. Almost 40% of employees say they feel connected to their colleagues only sometimes, and 20% say they rarely or never feel connect",
+        "dwp_take": "Fast Company is reporting that AI tools are deepening workplace isolation, with surveys showing 40% of employees feel only sometimes connected to colleagues and three quarters blame AI for making it worse. This matters because loneliness directly kills engagement, retention, and productivity, which means your digital workplace strategy is failing if it's replacing human connection instead of enabling it. Here's the thing: if your implementation of AI hasn't included a parallel investment in watercooler moments and async connection rituals, you've basically automated your company right into a productivity paradox.",
+        "date": "2026-11-29T11:22:29.761803+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "OpenAI Combines ChatGPT and Codex Usage Limits: What Changes for Paid Users",
-        "url": "https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/",
+        "title": "Huawei\u2019s AI Memory Design Has Twice the Interface Width of Samsung\u2019s HBM4",
+        "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "ChatGPT and Codex will share a usage allowance on Plus, Pro, and Business starting in December. See what counts, where to check usage, and what happens at the limit. The post OpenAI Combines ChatGPT a",
-        "dwp_take": "OpenAI is combining ChatGPT and Codex into a shared usage pool for paid subscribers starting in December, so you won't have separate limits anymore. This matters because plenty of knowledge workers are already baking these tools into their daily workflows, and suddenly hitting a combined ceiling could disrupt productivity just when people are getting comfortable with AI assistance. Here's the thing though: this move screams that OpenAI is still figuring out how to monetize without annoying power users, which is basically the entire plot of every SaaS company in 2024.",
-        "date": "2026-11-28T11:15:52.135597+00:00"
+        "excerpt": "Huawei plans to detail a 4,096-bit high-bandwidth memory design at ISSCC 2027. Here\u2019s how it compares with HBM4 and what AI infrastructure buyers should watch. The post Huawei\u2019s AI Memory Design Has T",
+        "dwp_take": "Huawei is developing a 4,096-bit high-bandwidth memory chip with double the interface width of Samsung's current HBM4 standard, which they'll showcase at ISSCC 2027. This matters because digital workplace infrastructure depends on the AI servers and data centers that run collaboration tools, analytics platforms, and generative AI features, so memory performance directly affects how snappy your Teams meeting or Copilot query actually feels. The real story here isn't the specs though, it's that the global AI chip race just got spicier, and your IT budget conversations in 2027 are going to get a lot more complicated.",
+        "date": "2026-11-29T11:22:36.465209+00:00"
       },
       {
-        "title": "X Rolls Out Parental Controls for Teens: How Account Linking Works",
-        "url": "https://www.techrepublic.com/article/news-x-parental-controls-teens/",
+        "title": "PhonePe Eyes a $15 Billion IPO Valuation: Who Gets the Proceeds?",
+        "url": "https://www.techrepublic.com/article/news-phonepe-ipo-india-valuation-apac/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "X is rolling out parental controls for teens ages 13 to 17. See how families can link accounts, set daily time limits, and manage followers and messages. The post X Rolls Out Parental Controls for Tee",
-        "dwp_take": "X is letting parents link their accounts to their teens' accounts and control daily usage limits, followers, and messaging. This matters because workplace communicators increasingly need to understand how social platforms shape employee behavior and communication norms, especially as Gen Z enters the workforce with different digital habits shaped by these controls. Honestly, it's refreshing to see a platform finally admit that unlimited scroll access for 13-year-olds might not be ideal, though it only took them about fifteen years too long.",
-        "date": "2026-11-28T11:15:55.845518+00:00"
+        "excerpt": "Walmart-backed PhonePe has reportedly revived its IPO plans, targeting a listing in early 2027 at a valuation of up to $15 billion through a secondary share sale. The post PhonePe Eyes a $15 Billion I",
+        "dwp_take": "PhonePe, the Walmart-backed payments platform, is planning an IPO for early 2027 at a $15 billion valuation through a secondary share sale. This matters to digital workplace pros because massive fintech IPOs signal where enterprise tech investment and talent recruitment are heading next. Here's the thing though: a $15 billion valuation for a payments app in 2027 tells you more about where money is chasing rather than where real innovation is happening.",
+        "date": "2026-11-29T11:22:40.085521+00:00"
       },
       {
-        "title": "Google Humanity\u2019s First Exam AI Benchmark Explained",
-        "url": "https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/",
+        "title": "Nvidia Cosmos 3 Nano 12GB VRAM Support: RTX 5070 Benchmarks",
+        "url": "https://www.techrepublic.com/article/news-nvidia-cosmos-3-nano-rtx-5070-12gb-vram/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Google DeepMind's Humanity's First Exam measures whether AI models consistently answer simple questions. Its first results reveal reliability gaps that single-answer accuracy can conceal. The post Goo",
-        "dwp_take": "Google DeepMind created a benchmark called Humanity's First Exam that tests whether AI models can reliably answer straightforward questions, and early results show consistency problems that standard accuracy metrics miss. This matters to digital workplace pros because we're already deploying AI tools for knowledge work, training, and decision support, so understanding where these systems fail silently is critical before they mess up something important. Here's the thing: we've been getting drunk on AI accuracy numbers, but if your chatbot gives you the right answer 95 percent of the time and confidently lies the other five percent, you've got a 95 percent confidence problem, not a success story.",
-        "date": "2026-11-28T11:16:00.037551+00:00"
+        "excerpt": "Nvidia's new offloading method brings Cosmos 3 Nano video generation to 12GB GPUs such as the RTX 5070, but its benchmark results reveal significant speed and system-memory trade-offs. The post Nvidia",
+        "dwp_take": "Nvidia figured out how to run their Cosmos 3 Nano video generation model on cheaper 12GB GPUs like the RTX 5070 instead of requiring expensive high-end cards. This matters because it lowers the barrier to entry for companies wanting to build AI video tools into their workplace applications and content creation workflows. The catch is you're trading speed and system memory for affordability, so your corporate video generator might run like it's on dial-up unless you're willing to throw more RAM at the problem.",
+        "date": "2026-11-29T11:22:43.739386+00:00"
       },
       {
-        "title": "This Week in Tech: Gemini Makes the Call, Nvidia Brings Back Huang, and Tidal Bans AI Tracks",
-        "url": "https://www.techrepublic.com/article/this-week-in-tech-gemini-makes-the-call-nvidia-brings-back-huang-and-tidal-bans-ai-tracks/",
+        "title": "Amazon Prime Video Uses AI to Upgrade More Than 60 Classic MGM Movies and Shows to HD",
+        "url": "https://www.techrepublic.com/article/news-amazon-prime-video-ai-upscaling-classic-mgm-movies-hd/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "See what you missed in Daily Tech Insider from Nov. 23\u201327. The post This Week in Tech: Gemini Makes the Call, Nvidia Brings Back Huang, and Tidal Bans AI Tracks appeared first on TechRepublic.",
-        "dwp_take": "Google's Gemini AI is now making phone calls, Nvidia's Jensen Huang is back in the spotlight, and Tidal is blocking AI-generated music from its platform. This matters because AI capabilities are moving into real-time communication while the music industry is pushing back against AI content, creating a messy landscape for companies trying to build enterprise tools. Here's the thing: your workplace is about to get a lot more automated conversations, which is great for efficiency until someone realizes the AI scheduled a meeting during everyone's lunch break.",
-        "date": "2026-11-28T11:16:03.812206+00:00"
+        "excerpt": "Amazon is bringing more than 60 classic MGM movies and shows to HD using AI-assisted upscaling and human review. Here's how the technology works and where to find the enhanced titles. The post Amazon ",
+        "dwp_take": "Amazon used AI upscaling followed by human review to convert over 60 classic MGM titles from their archives into HD format for Prime Video. This matters to digital workplace folks because it's a real example of AI augmenting human work rather than replacing it, which is the hybrid model most organizations are actually trying to figure out. The irony is rich: a company famous for optimizing away jobs just proved that sometimes you actually need humans in the loop to make AI output worth watching.",
+        "date": "2026-11-29T11:22:47.342855+00:00"
       }
     ]
   }
