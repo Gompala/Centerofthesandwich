@@ -1,92 +1,129 @@
 {
-  "generated": "2026-11-29T11:22:47.342979+00:00",
+  "generated": "2026-11-30T12:49:34.925689+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
-        "dwp_take": "Anthropic pushed back against claims that Claude is deliberately undermining work tasks, though the company didn't detail exactly what accusations they were addressing or what evidence prompted the denial. This matters because if AI tools are actually degrading output on certain jobs, that's a massive trust issue for anyone betting their workflow on these systems. Here's the thing: a denial without specifics feels like showing up to a fire with a garden hose. If Claude has quirks or limitations, just say so. We're all professionals here and we can handle the truth better than corporate theater.",
-        "date": "2026-11-29T11:22:12.015404+00:00"
+        "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "dwp_take": "Two startups are now developing wearable tech that sits directly on your eyeball and skin instead of on your wrist or in your pocket. This matters to digital workplace pros because it fundamentally changes how employees access information and communicate at work, plus it raises serious questions about privacy, security, and whether your boss can now literally watch you work. Look, I've seen a lot of \"the future of work\" predictions over three decades, but contact lens notifications and smart bandage monitoring is the moment we stop asking if we should and just do it anyway.",
+        "date": "2026-11-30T12:48:41.240211+00:00"
       },
       {
-        "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "dwp_take": "Grand Theft Auto VI's massive success coincided with Anthropic going public, highlighting how a meticulously crafted human-made product outperformed the AI efficiency narrative dominating tech headlines. This matters to digital workplace folks because it's a reality check on the cult of optimization: sometimes the messy, time-intensive human effort actually creates the value that people genuinely want. After three decades watching companies chase efficiency gains that nobody asked for, I can tell you that GTA VI just proved what we should've known all along: quality beats speed, every single time.",
-        "date": "2026-11-29T11:22:15.995909+00:00"
-      },
-      {
-        "title": "Predictions 2027 and beyond: Amazon\u2019s Werner Vogels on the human advantage in AI",
-        "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+        "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+        "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over tim",
-        "dwp_take": "Werner Vogels from Amazon is arguing that AI's real value won't be measured by model intelligence alone, but by whether it actually puts useful tools in people's hands and whether organizations can manage it sustainably. This matters to digital workplace pros because it shifts focus from \"how smart is the AI\" to \"can we actually deploy this without breaking our budgets, security, or sanity.\" Vogels is basically saying what we've known for decades: a Ferrari in the garage doesn't help anyone, and that's apparently a lesson the AI industry still needs to learn.",
-        "date": "2026-11-29T11:22:20.249235+00:00"
+        "excerpt": "Open-weight artificial intelligence model developer Reflection AI Inc. today released an open-source safety benchmark and two new safeguards for its Beam model. Iris Cyber Probe watches for cyber misu",
+        "dwp_take": "Reflection AI released open-source safety tools called Beam, including real-time monitoring for cyber misuse and post-generation content review, while advocating to NIST for open standards. This matters because digital workplace platforms are rapidly integrating AI agents, and without solid safety guardrails we're one prompt away from a compliance nightmare or worse. Honestly, it's refreshing to see someone actually thinking about safety before shipping product, though I'll believe the \"open standards\" pitch when I see it stick around for more than a quarter.",
+        "date": "2026-11-30T12:48:45.834711+00:00"
       },
       {
-        "title": "Wireless networking chip startup Altair nabs $100M investment",
-        "url": "https://siliconangle.com/2026/11/26/wireless-networking-chip-startup-altair-nabs-100m-investment/",
+        "title": "Riverlane joins the quantum unicorn club with $140M in funding at a $1.2B valuation",
+        "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Altair Semiconductor Ltd., a supplier of wireless networking chips for connected devices, today announced that it has raised $100 million in funding. Maverick Silicon led the Series A round. It was re",
-        "dwp_take": "Altair Semiconductor just closed a $100 million Series A round to build wireless chips for connected devices, with Maverick Silicon leading and Pitango returning as an existing investor after Altair spun out of Sony. This matters because reliable connectivity infrastructure is the unsexy foundation that keeps digital workplaces actually functional, and hardware startups getting this kind of capital signal confidence in the IoT-everywhere future. That said, a hundred million dollars for chips is real money, but it'll evaporate fast once they hit the manufacturing phase, so don't be shocked when they're back fundraising in eighteen months.",
-        "date": "2026-11-29T11:22:24.331216+00:00"
+        "excerpt": "Quantum computers are one of the few technologies with the potential to match the impact of artificial intelligence on the global economy, but they also remain notoriously fragile and prone to catastr",
+        "dwp_take": "Riverlane, a British startup focused on quantum error correction, just raised $140 million at a $1.2 billion valuation, joining the unicorn club. This matters to digital workplace folks because quantum computing will eventually reshape how we process information, store data, and solve complex problems at scale across organizations. Honestly though, we're still years away from quantum computers that do anything useful for most businesses, so maybe don't panic about updating your workplace tech stack just yet.",
+        "date": "2026-11-30T12:48:49.366395+00:00"
+      },
+      {
+        "title": "Cryptography researchers form new group amid rising speculation about AI\u2019s ability to break encryption",
+        "url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Some of the world\u2019s most prominent cryptographers have formed a new organization that plans to review recent progress in cryptography-breaking research and advise people on the most appropriate way to",
+        "dwp_take": "Top cryptographers just formed a new group to track AI breakthroughs in encryption-breaking and manage disclosure of security vulnerabilities. This matters to digital workplace folks because if AI can crack encryption, your \"secure\" file sharing, password vaults, and confidential communications become about as protective as a wet paper bag. Look, we've been telling companies for years that security is boring until it isn't, and now we might have added a whole new category of \"oh crap\" to worry about.",
+        "date": "2026-11-30T12:48:53.101682+00:00"
       }
     ],
-    "tools-tech": [],
+    "tools-tech": [
+      {
+        "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
+        "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
+        "dwp_take": "ZDNet reports that AI is moving so fast it's leaving business leaders disoriented, and they've identified five adaptation strategies to help organizations keep up. For digital workplace pros, this matters because we're the ones who actually have to implement these changes while keeping employees productive and not completely terrified. Here's the thing: \"future shock\" is just another way of saying \"we didn't plan ahead,\" and after three decades watching this play out, the companies that survive are the ones who experiment early and communicate constantly, not the ones waiting for the perfect AI strategy to materialize.",
+        "date": "2026-11-30T12:48:57.565539+00:00"
+      },
+      {
+        "title": "IT leaders need a plan for the data center backlash",
+        "url": "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html",
+        "source": "Computerworld",
+        "category": "tools-tech",
+        "excerpt": "US voters have spoken: they don\u2019t like the data center boom. For IT leaders, that could mean a strain on AI compute capacity as new construction hits a speed bump. Candidates who won in the midterm el",
+        "dwp_take": "US voters rejected the data center boom in recent elections, and newly elected officials are promising to slow construction, which could crimp AI compute capacity and drive up costs for enterprises. This matters because digital workplace pros can't assume unlimited computing resources for the AI tools and automation they're betting on to improve employee experience and productivity. Here's the thing though: maybe getting forced to justify AI ROI instead of just throwing unlimited compute at every problem isn't the worst outcome for anyone's budget.",
+        "date": "2026-11-30T12:49:02.736440+00:00"
+      }
+    ],
     "digital-culture": [
       {
-        "title": "AI is making work lonelier. Here are 4 ways to reconnect with your coworkers",
-        "url": "https://www.fastcompany.com/91647707/ai-is-making-work-lonelier-here-are-4-ways-to-reconnect-with-your-coworkers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "We need to protect sport\u2019s other rights holders",
+        "url": "https://www.fastcompany.com/91646759/we-need-to-protect-sports-other-rights-holders-human-rights-sport?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "We\u2019re in the midst of a loneliness epidemic and AI is making it worse. Almost 40% of employees say they feel connected to their colleagues only sometimes, and 20% say they rarely or never feel connect",
-        "dwp_take": "Fast Company is reporting that AI tools are deepening workplace isolation, with surveys showing 40% of employees feel only sometimes connected to colleagues and three quarters blame AI for making it worse. This matters because loneliness directly kills engagement, retention, and productivity, which means your digital workplace strategy is failing if it's replacing human connection instead of enabling it. Here's the thing: if your implementation of AI hasn't included a parallel investment in watercooler moments and async connection rituals, you've basically automated your company right into a productivity paradox.",
-        "date": "2026-11-29T11:22:29.761803+00:00"
+        "excerpt": "The migrant workers who build stadiums and the 11-year-old in a local club who endures body-shaming from a coach who decides whether she plays are not exceptional. Examples like this run through the s",
+        "dwp_take": "Fast Company ran a piece highlighting how the sports industry systematically neglects the rights and welfare of vulnerable people, from migrant stadium workers to young athletes facing abuse from coaches. This matters to digital workplace pros because sports organizations increasingly use digital platforms to manage operations, communications, and culture, yet many are still using outdated systems that obscure rather than expose misconduct and exploitation. Here's the thing: you can't build a healthy digital workplace culture with a band-aid strategy when the foundation is rotten, and sports organizations need to get serious about using their tech stack to protect people, not just move money around faster.",
+        "date": "2026-11-30T12:49:07.030984+00:00"
+      },
+      {
+        "title": "What Fudgie the Whale taught me about leadership",
+        "url": "https://www.fastcompany.com/91631011/what-fudgie-the-whale-taught-me-about-leadership-leadership-first-jobs-management-advice?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "source": "Fast Company",
+        "category": "digital-culture",
+        "excerpt": "At 15, I landed every kid\u2019s dream job. The Carvel right across the street from where I grew up in Floral Park, Queens, was hiring, and I would be paid to scoop ice cream. I spent six years at that sho",
+        "dwp_take": "A Fast Company writer reflected on their teenage ice cream shop job at Carvel and what it taught them about leadership. For digital workplace pros, this matters because frontline service roles actually teach genuine management skills like customer focus, team coordination, and handling pressure that many corporate leadership programs completely miss. Here's the thing: most of us pretend that real leadership wisdom comes from MBA programs and executive retreats, when in reality it comes from someone telling you to smile while your hands are covered in hot fudge and there are five angry customers waiting.",
+        "date": "2026-11-30T12:49:10.962184+00:00"
+      },
+      {
+        "title": "\u2018Like Being Friends With Your Drug Dealer\u2019:    Inside AA for AI",
+        "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+        "source": "Wired",
+        "category": "digital-culture",
+        "excerpt": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+        "dwp_take": "People are literally joining 12-step programs because they can't stop using AI tools like Claude and ChatGPT, and they're framing it as genuine addiction. This matters to digital workplace folks because we're the ones rolling out these tools to workforces while ignoring the behavioral patterns emerging around them, and we're not equipped to handle dependency issues. Here's the thing: if your productivity tool needs an intervention program, maybe we should spend less time building \"AI-first\" cultures and more time asking why people feel compelled to use them compulsively in the first place.",
+        "date": "2026-11-30T12:49:18.911750+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Huawei\u2019s AI Memory Design Has Twice the Interface Width of Samsung\u2019s HBM4",
-        "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/",
+        "title": "Samsung Galaxy Z Flip8 Cheat Sheet: Price, Specs, Features, and More",
+        "url": "https://www.techrepublic.com/article/news-samsung-galaxy-z-flip8-cheat-sheet/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Huawei plans to detail a 4,096-bit high-bandwidth memory design at ISSCC 2027. Here\u2019s how it compares with HBM4 and what AI infrastructure buyers should watch. The post Huawei\u2019s AI Memory Design Has T",
-        "dwp_take": "Huawei is developing a 4,096-bit high-bandwidth memory chip with double the interface width of Samsung's current HBM4 standard, which they'll showcase at ISSCC 2027. This matters because digital workplace infrastructure depends on the AI servers and data centers that run collaboration tools, analytics platforms, and generative AI features, so memory performance directly affects how snappy your Teams meeting or Copilot query actually feels. The real story here isn't the specs though, it's that the global AI chip race just got spicier, and your IT budget conversations in 2027 are going to get a lot more complicated.",
-        "date": "2026-11-29T11:22:36.465209+00:00"
+        "excerpt": "Explore Samsung Galaxy Z Flip8 specs, pricing, cover screen, cameras, battery life, and Galaxy AI, plus practical advice on whether to buy or upgrade. The post Samsung Galaxy Z Flip8 Cheat Sheet: Pric",
+        "dwp_take": "Samsung released the Galaxy Z Flip8 with updated specs, pricing, camera improvements, and their Galaxy AI features integrated into a foldable form factor. For digital workplace pros evaluating mobile devices for field teams or remote workers, foldables are finally becoming practical enough to consider as legitimate productivity tools rather than toys. That said, most organizations will keep buying regular phones until foldables stop costing more than a decent laptop and actually survive a year of real work without the hinge giving up.",
+        "date": "2026-11-30T12:49:22.970941+00:00"
       },
       {
-        "title": "PhonePe Eyes a $15 Billion IPO Valuation: Who Gets the Proceeds?",
-        "url": "https://www.techrepublic.com/article/news-phonepe-ipo-india-valuation-apac/",
+        "title": "PS5 vs Xbox Series X vs Nintendo Switch 2: Which Should You Buy?",
+        "url": "https://www.techrepublic.com/article/news-ps5-vs-xbox-series-x-vs-nintendo-switch-2/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Walmart-backed PhonePe has reportedly revived its IPO plans, targeting a listing in early 2027 at a valuation of up to $15 billion through a secondary share sale. The post PhonePe Eyes a $15 Billion I",
-        "dwp_take": "PhonePe, the Walmart-backed payments platform, is planning an IPO for early 2027 at a $15 billion valuation through a secondary share sale. This matters to digital workplace pros because massive fintech IPOs signal where enterprise tech investment and talent recruitment are heading next. Here's the thing though: a $15 billion valuation for a payments app in 2027 tells you more about where money is chasing rather than where real innovation is happening.",
-        "date": "2026-11-29T11:22:40.085521+00:00"
+        "excerpt": "Compare the PS5, Xbox Series X, and Nintendo Switch 2 on performance, game libraries, subscriptions, and ownership costs to find the best console for you. The post PS5 vs Xbox Series X vs Nintendo Swi",
+        "dwp_take": "TechRepublic published a buyer's guide comparing three gaming consoles across performance, game libraries, subscriptions, and total cost of ownership. This matters to digital workplace professionals because understanding consumer tech purchasing decisions mirrors the same evaluation framework we use when deploying workplace tools: total cost, feature set, ecosystem lock-in, and user adoption patterns. Honestly, if your company evaluates software the way gamers choose consoles, you're probably overpaying for something nobody actually wants to use.",
+        "date": "2026-11-30T12:49:26.940385+00:00"
       },
       {
-        "title": "Nvidia Cosmos 3 Nano 12GB VRAM Support: RTX 5070 Benchmarks",
-        "url": "https://www.techrepublic.com/article/news-nvidia-cosmos-3-nano-rtx-5070-12gb-vram/",
-        "source": "TechRepublic",
+        "title": "\u2018This technology is going to save the recruiters so much time\u2019: How Anew Health\u2019s HR is cutting through the noise with Workday AI agents",
+        "url": "https://www.itpro.com/it-leadership/digital-transformation/this-technology-is-going-to-save-the-recruiters-so-much-time-how-anew-healths-hr-is-cutting-through-the-noise-with-workday-ai-agents",
+        "source": "ITPro",
         "category": "industry-news",
-        "excerpt": "Nvidia's new offloading method brings Cosmos 3 Nano video generation to 12GB GPUs such as the RTX 5070, but its benchmark results reveal significant speed and system-memory trade-offs. The post Nvidia",
-        "dwp_take": "Nvidia figured out how to run their Cosmos 3 Nano video generation model on cheaper 12GB GPUs like the RTX 5070 instead of requiring expensive high-end cards. This matters because it lowers the barrier to entry for companies wanting to build AI video tools into their workplace applications and content creation workflows. The catch is you're trading speed and system memory for affordability, so your corporate video generator might run like it's on dial-up unless you're willing to throw more RAM at the problem.",
-        "date": "2026-11-29T11:22:43.739386+00:00"
+        "excerpt": "Anew Health was struggling to fill its vacancies, now agents are helping the company fill 90% of job openings within 30 days as part of a broader, AI-enabled digital transformation with Workday",
+        "dwp_take": "Anew Health deployed Workday AI agents to automate parts of their recruitment process and now fills 90% of job openings within 30 days, up from their previous slower pace. For digital workplace pros, this matters because it shows AI automation is finally delivering measurable hiring outcomes instead of just generating buzz in vendor presentations. The irony is rich though: we've spent years hearing that AI would revolutionize HR, and it turns out the real win isn't replacing recruiters but giving them back time to actually recruit.",
+        "date": "2026-11-30T12:49:30.999387+00:00"
       },
       {
-        "title": "Amazon Prime Video Uses AI to Upgrade More Than 60 Classic MGM Movies and Shows to HD",
-        "url": "https://www.techrepublic.com/article/news-amazon-prime-video-ai-upscaling-classic-mgm-movies-hd/",
-        "source": "TechRepublic",
+        "title": "Sovereignty takes center stage as UK firms grapple with AI and regulatory concerns",
+        "url": "https://www.itpro.com/it-infrastructure/sovereignty-takes-center-stage-as-uk-firms-grapple-with-ai-and-regulatory-concerns",
+        "source": "ITPro",
         "category": "industry-news",
-        "excerpt": "Amazon is bringing more than 60 classic MGM movies and shows to HD using AI-assisted upscaling and human review. Here's how the technology works and where to find the enhanced titles. The post Amazon ",
-        "dwp_take": "Amazon used AI upscaling followed by human review to convert over 60 classic MGM titles from their archives into HD format for Prime Video. This matters to digital workplace folks because it's a real example of AI augmenting human work rather than replacing it, which is the hybrid model most organizations are actually trying to figure out. The irony is rich: a company famous for optimizing away jobs just proved that sometimes you actually need humans in the loop to make AI output worth watching.",
-        "date": "2026-11-29T11:22:47.342855+00:00"
+        "excerpt": "British enterprises are bolstering sovereignty capabilities and opening up a lead over global counterparts",
+        "dwp_take": "UK firms are investing in sovereign AI infrastructure and data residency to meet stricter regulatory requirements and reduce dependence on US cloud providers. This matters because digital workplace leaders now have to factor geopolitical risk into their tech stack decisions, meaning your collaboration tools, AI assistants, and data storage can't be chosen on features alone anymore. Here's the thing though: most organizations don't actually understand their data flows well enough to know if they're sovereign or not, so this could get messier before it gets cleaner.",
+        "date": "2026-11-30T12:49:34.925566+00:00"
       }
     ]
   }
