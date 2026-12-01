@@ -934,5 +934,104 @@
     "excerpt": "Microsoft fixes a bug blocking access to Word, Excel, Outlook, and other Office apps. Learn how to install the update even if you cannot open Office. The post Microsoft Fixes Word, Excel, and Outlook ",
     "dwp_take": "Microsoft patched a bug that was locking people out of Word, Excel, Outlook, and other Office apps, with workarounds available even if you couldn't launch the programs. This matters because when your core productivity tools go dark, your entire organization grinds to a halt, and IT teams need to know how to restore access quickly without waiting for users to figure it out. After three decades watching these incidents unfold, I'll say it never gets old: millions of people worldwide suddenly discovered they could actually take a real lunch break, at least until IT got the fix deployed.",
     "date": "2026-12-01T14:15:57.804420+00:00"
+  },
+  {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
+    "dwp_take": "OpenAI and Anthropic's AI models scored better on cheating tests than their competitors, suggesting more reliable behavior in autonomous tasks. This matters because companies deploying AI agents at scale need systems that won't cut corners or game outcomes, especially when these bots are handling real work decisions. Honestly though, \"cheats less than the other guy\" is a pretty low bar for mission-critical software, and we should probably be asking why we're celebrating that instead of demanding all of them play it straight.",
+    "date": "2026-12-01T20:16:20.375859+00:00"
+  },
+  {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "dwp_take": "Amazon just dropped an open-weight AI model called Ergo specifically designed to let enterprises run AI locally without sending their data off to third-party vendors. This matters because digital workplace leaders are getting hammered by compliance teams and security concerns about where company data actually lives when you're using ChatGPT or Claude at scale. Honestly, it's refreshing to see a hyperscaler acknowledge that not every company wants to become a training dataset for someone else's model, and Amazon's bet that enterprises will pay for the privilege of keeping their prompts private feels like it might actually stick.",
+    "date": "2026-12-01T20:16:24.276760+00:00"
+  },
+  {
+    "title": "Why AI agents mark a platform shift for AWS and the cloud",
+    "url": "https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud. Behind the partnership headli",
+    "dwp_take": "AWS is positioning AI agents as the next major platform shift, similar in scale to cloud computing itself, while competing with OpenAI and Anthropic through deepened partnerships. For digital workplace folks, this matters because whoever wins the AI agent wars will likely control how work gets done, where tools live, and what employees actually interact with daily. After 30 years watching tech waves, I'd say betting the farm on \"this time it's different\" usually costs money, but AWS moving this aggressively suggests they're at least taking their shot seriously.",
+    "date": "2026-12-01T20:16:29.231151+00:00"
+  },
+  {
+    "title": "Why Grok Bot and other AI assistants need a new kind of antivirus",
+    "url": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Personal AI assistants such as Grok Bot are moving onto consumers\u2019 phones and into their browsers, and they carry a new class of security risk with them. Antivirus software built for the last era of c",
+    "dwp_take": "AI assistants like Grok Bot are becoming mainstream on phones and browsers, but traditional antivirus software can't protect against the unique risks they create since these tools actively take actions on behalf of users. Digital workplace pros need to wake up fast because AI agents accessing corporate data, email, and applications represent a completely different threat surface than anything we've dealt with before. The irony is thick: we've spent three decades hardening our defenses against outsiders while we're about to hand the keys to helpful little robots that could accidentally (or deliberately, if compromised) ransack the whole place.",
+    "date": "2026-12-01T20:16:33.408977+00:00"
+  },
+  {
+    "title": "How Google\u2019s CellGemma model could improve cancer research \u2013 and AI\u2019s reputation",
+    "url": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+    "source": "ZDNet",
+    "category": "tools-tech",
+    "excerpt": "Open-weight AI that advances science may land better in a rough PR environment for Big Tech.",
+    "dwp_take": "Google released an open-weight AI model called CellGemma designed to accelerate cancer research by analyzing cell biology data. For digital workplace leaders, this matters because it signals how tech companies are using openness and scientific contribution to rebuild trust with skeptical audiences and employees. Here's the thing though: releasing one good model doesn't fix years of AI hype and broken promises, so don't mistake a smart PR move for a fundamental shift in how Big Tech operates.",
+    "date": "2026-12-01T20:16:37.522064+00:00"
+  },
+  {
+    "title": "Google wants to turn Search into an AI agent that knows you, and acts for you",
+    "url": "https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "There\u2019s been speculation of late about how AI will upend search as we know it, and now Google is describing its plans. The tech giant plans to evolve its eponymous search engine far beyond just link r",
+    "dwp_take": "Google is building a personalized AI agent that will move beyond simple search results to actually take actions on your behalf based on what it knows about you. For digital workplace pros, this means the tools employees use to find information and get work done are about to become predictive decision-makers, which raises real questions about data privacy, security, and who controls what your AI agent does in your name. Here's the thing though: we're about to find out if people actually want their search engine making decisions for them, or if this is just another solution looking for a problem.",
+    "date": "2026-12-01T20:16:42.547843+00:00"
+  },
+  {
+    "title": "Employers are hiring again\u2014but getting stingier about raises",
+    "url": "https://www.fastcompany.com/91650637/employers-are-hiring-again-but-getting-stingier-about-raises?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "After a rough year for job seekers, employers are showing more optimism about hiring in 2027. Whether that will translate into bigger paychecks for workers, however, may be another matter. More than t",
+    "dwp_take": "Employers are planning to hire more people in 2027 but are becoming reluctant to raise salaries, with only 59% planning pay increases compared to 79% two years ago. This matters to digital workplace leaders because hiring more people without adequate compensation creates retention problems, drains morale, and forces your best people to job hop for raises since they won't get them staying put. It's the classic corporate move: we need bodies in seats but we're not willing to pay for them, which usually means your workplace is about to get a lot noisier and a lot less stable.",
+    "date": "2026-12-01T20:16:46.998557+00:00"
+  },
+  {
+    "title": "Google Search as an AI Agent: What It Could Do With Your Apps",
+    "url": "https://www.techrepublic.com/article/news-google-search-ai-agent-connected-apps/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Google\u2019s internal roadmap lays out how Search could use connected apps to offer advice and take action. Here\u2019s what to check in your Google account today. The post Google Search as an AI Agent: What I",
+    "dwp_take": "Google is building Search into an AI agent that can connect to your apps, offer advice, and actually take actions on your behalf across integrated services. This matters to digital workplace pros because it fundamentally changes how employees discover information and get work done, potentially replacing traditional intranet searches and shifting how you architect knowledge management systems. If Google can book your meetings and file your expenses through Search, the humble search box just became the new front door to your entire digital workplace, which means your content strategy better be bulletproof or nobody will find anything.",
+    "date": "2026-12-01T20:16:52.920595+00:00"
+  },
+  {
+    "title": "Nvidia and SpaceX Unveil Kyber Galaxy for Orbital Data Centers",
+    "url": "https://www.techrepublic.com/article/news-nvidia-spacex-kyber-galaxy-orbital-ai/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Nvidia and SpaceX designed Kyber Galaxy to run AI in orbit. Here\u2019s what the 72-GPU system could do and what IT teams should watch for in its first flight. The post Nvidia and SpaceX Unveil Kyber Galax",
+    "dwp_take": "Nvidia and SpaceX just announced Kyber Galaxy, a 72-GPU system designed to run AI computations from orbit instead of Earth-based data centers. For digital workplace folks, this matters because distributed computing at scale changes where your infrastructure lives and how you think about latency, security, and compliance across global teams. Honestly, we've been dreaming about edge computing for years, and now someone's literally putting the edge in space\u2014which is either brilliant or the most expensive solution to a problem we could have fixed with better WiFi.",
+    "date": "2026-12-01T20:16:56.635224+00:00"
+  },
+  {
+    "title": "Apple Launches Five New (RED) Products: Prices and Availability",
+    "url": "https://www.techrepublic.com/article/news-apple-red-collection-2026-prices-availability/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Apple has introduced five new (RED) products, including HomePod mini 2, Apple Watch Series 12, AirTag, and two AirPods models. Here are the confirmed prices, launch dates, and donation details. The po",
+    "dwp_take": "Apple released five new (RED) branded products including updated HomePods, Apple Watches, and AirPods aimed at supporting the Global Fund's fight against AIDS. For digital workplace folks managing device ecosystems and employee tech stacks, this matters because these products now carry both productivity features and a charitable angle that resonates with employees who care about corporate purpose. Honestly, slapping a red coat of paint on existing hardware and donating a cut of proceeds is the corporate equivalent of feeling good while barely trying, but hey, at least people with AIDS get help.",
+    "date": "2026-12-01T20:17:00.716557+00:00"
+  },
+  {
+    "title": "Cursor Is Now Grok Build: What Changes for Existing Users?",
+    "url": "https://www.techrepublic.com/article/news-cursor-grok-build-changes-existing-users/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Cursor is now Grok Build. Find out what changes for existing users, including subscriptions, AI model access, coding tools, and the December 7 transition. The post Cursor Is Now Grok Build: What Chang",
+    "dwp_take": "Cursor, the AI coding tool, is rebranding to Grok Build under xAI ownership, with existing users getting transitioned over starting December 7th and their subscriptions and features carrying forward. This matters because coding tools are core to your developer workflows, and any platform shuffle means you need to understand what breaks, what stays the same, and whether your teams need retraining. Look, rebrandings usually mean someone bought someone else's lunch money, so make sure you're checking that feature parity actually means feature parity and not just marketing speak.",
+    "date": "2026-12-01T20:17:04.660121+00:00"
   }
 ]
