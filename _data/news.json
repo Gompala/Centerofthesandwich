@@ -1,129 +1,129 @@
 {
-  "generated": "2026-11-30T12:49:34.925689+00:00",
+  "generated": "2026-12-01T14:15:57.804513+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-        "dwp_take": "Two startups are now developing wearable tech that sits directly on your eyeball and skin instead of on your wrist or in your pocket. This matters to digital workplace pros because it fundamentally changes how employees access information and communicate at work, plus it raises serious questions about privacy, security, and whether your boss can now literally watch you work. Look, I've seen a lot of \"the future of work\" predictions over three decades, but contact lens notifications and smart bandage monitoring is the moment we stop asking if we should and just do it anyway.",
-        "date": "2026-11-30T12:48:41.240211+00:00"
+        "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+        "dwp_take": "AWS just made Claude available to run in customer data centers instead of only in the cloud, which is a big shift for Anthropic's model deployment strategy. For digital workplace pros, this matters because it opens the door to AI assistants that handle sensitive corporate data without leaving your infrastructure, which solves a real compliance headache that's been blocking AI adoption in regulated industries. Here's the thing though: just because you can run Claude on-premises doesn't mean you should unless you've actually got the security and governance chops to manage it, because a powerful AI model in your data center is only as good as the humans watching it.",
+        "date": "2026-12-01T14:15:10.876330+00:00"
       },
       {
-        "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
-        "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
-        "source": "SiliconAngle",
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Open-weight artificial intelligence model developer Reflection AI Inc. today released an open-source safety benchmark and two new safeguards for its Beam model. Iris Cyber Probe watches for cyber misu",
-        "dwp_take": "Reflection AI released open-source safety tools called Beam, including real-time monitoring for cyber misuse and post-generation content review, while advocating to NIST for open standards. This matters because digital workplace platforms are rapidly integrating AI agents, and without solid safety guardrails we're one prompt away from a compliance nightmare or worse. Honestly, it's refreshing to see someone actually thinking about safety before shipping product, though I'll believe the \"open standards\" pitch when I see it stick around for more than a quarter.",
-        "date": "2026-11-30T12:48:45.834711+00:00"
+        "excerpt": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+        "dwp_take": "Aries Global just grabbed half a billion dollars in non-dilutive funding to buy up software companies and AI-ify them into submission. This matters because your enterprise tools are about to get the acquisition and retrofit treatment, which could mean better features or could mean integration chaos depending on execution. Here's the thing: throwing money at \"AI overhauls\" doesn't fix bad UX or bloated workflows, so let's see if they actually improve the products people use daily or just add GPT wrappers to everything.",
+        "date": "2026-12-01T14:15:14.942592+00:00"
       },
       {
-        "title": "Riverlane joins the quantum unicorn club with $140M in funding at a $1.2B valuation",
-        "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
-        "source": "SiliconAngle",
+        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Quantum computers are one of the few technologies with the potential to match the impact of artificial intelligence on the global economy, but they also remain notoriously fragile and prone to catastr",
-        "dwp_take": "Riverlane, a British startup focused on quantum error correction, just raised $140 million at a $1.2 billion valuation, joining the unicorn club. This matters to digital workplace folks because quantum computing will eventually reshape how we process information, store data, and solve complex problems at scale across organizations. Honestly though, we're still years away from quantum computers that do anything useful for most businesses, so maybe don't panic about updating your workplace tech stack just yet.",
-        "date": "2026-11-30T12:48:49.366395+00:00"
+        "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "dwp_take": "OpenAI is asking for speed bumps on AI development, but only the kind that don't actually slow anyone down. This matters because workplace leaders are trying to figure out what AI governance actually looks like in practice, and right now they're getting paired down wishes instead of real frameworks. It's like watching two kids argue about who wants to clean their room more while neither one picks up a sock.",
+        "date": "2026-12-01T14:15:18.525479+00:00"
       },
       {
-        "title": "Cryptography researchers form new group amid rising speculation about AI\u2019s ability to break encryption",
-        "url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
-        "source": "SiliconAngle",
+        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Some of the world\u2019s most prominent cryptographers have formed a new organization that plans to review recent progress in cryptography-breaking research and advise people on the most appropriate way to",
-        "dwp_take": "Top cryptographers just formed a new group to track AI breakthroughs in encryption-breaking and manage disclosure of security vulnerabilities. This matters to digital workplace folks because if AI can crack encryption, your \"secure\" file sharing, password vaults, and confidential communications become about as protective as a wet paper bag. Look, we've been telling companies for years that security is boring until it isn't, and now we might have added a whole new category of \"oh crap\" to worry about.",
-        "date": "2026-11-30T12:48:53.101682+00:00"
+        "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+        "dwp_take": "Nvidia is implementing stricter internal controls on chip sales and requiring new employees to undergo additional vetting to prevent their products from reaching restricted countries. This matters because many organizations rely on Nvidia infrastructure for their digital workplace AI tools, and supply chain restrictions directly impact which vendors and solutions actually make it to market. Here's the thing though: if Nvidia's worried about smuggling, imagine what your average IT department is dealing with trying to figure out which cloud services are actually compliant in their jurisdiction.",
+        "date": "2026-12-01T14:15:22.215430+00:00"
       }
     ],
     "tools-tech": [
       {
-        "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
-        "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
+        "title": "Amazon\u2019s Microsoft Office rival lets AI edit alongside you \u2013 with its own cursor",
+        "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
         "source": "ZDNet",
         "category": "tools-tech",
-        "excerpt": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
-        "dwp_take": "ZDNet reports that AI is moving so fast it's leaving business leaders disoriented, and they've identified five adaptation strategies to help organizations keep up. For digital workplace pros, this matters because we're the ones who actually have to implement these changes while keeping employees productive and not completely terrified. Here's the thing: \"future shock\" is just another way of saying \"we didn't plan ahead,\" and after three decades watching this play out, the companies that survive are the ones who experiment early and communicate constantly, not the ones waiting for the perfect AI strategy to materialize.",
-        "date": "2026-11-30T12:48:57.565539+00:00"
+        "excerpt": "AWS Quick brings Amazon\u2019s AI ambitions into documents, spreadsheets, and presentations.",
+        "dwp_take": "Amazon launched AWS Quick, an AI-powered editing tool that works inside documents, spreadsheets, and presentations with its own cursor, positioning it as a competitor to Microsoft Office. For digital workplace professionals, this matters because it signals that AI co-editing is becoming table stakes, not a nice-to-have feature, which means your organization needs to evaluate whether your current suite actually keeps pace. Honestly, watching Amazon play catch-up in productivity tools is like watching someone show up to a knife fight with a spoon made of cloud services, but hey, competition forces Microsoft to actually innovate beyond putting a Copilot logo on everything.",
+        "date": "2026-12-01T14:15:26.257978+00:00"
       },
       {
-        "title": "IT leaders need a plan for the data center backlash",
-        "url": "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html",
+        "title": "AWS brings \u2018AI-native\u2019 office editing tools to its Quick assistant",
+        "url": "https://www.computerworld.com/article/4255080/aws-brings-ai-native-office-editing-tools-to-its-quick-assistant.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "US voters have spoken: they don\u2019t like the data center boom. For IT leaders, that could mean a strain on AI compute capacity as new construction hits a speed bump. Candidates who won in the midterm el",
-        "dwp_take": "US voters rejected the data center boom in recent elections, and newly elected officials are promising to slow construction, which could crimp AI compute capacity and drive up costs for enterprises. This matters because digital workplace pros can't assume unlimited computing resources for the AI tools and automation they're betting on to improve employee experience and productivity. Here's the thing though: maybe getting forced to justify AI ROI instead of just throwing unlimited compute at every problem isn't the worst outcome for anyone's budget.",
-        "date": "2026-11-30T12:49:02.736440+00:00"
+        "excerpt": "Amazon Web Services is adding word processing, spreadsheet, and presentation tools to its Quick AI assistant. These editors are unlikely to displace established productivity suites such as Microsoft O",
+        "dwp_take": "Amazon added native word processing, spreadsheet, and presentation editors directly into its Quick AI assistant. This matters because it signals that productivity work is increasingly happening inside AI assistants rather than standalone apps, which means your tech stack decisions just got more complicated. Honestly, AWS is playing the long game here: they're not trying to beat Microsoft or Google today, they're building stickiness for teams already knee-deep in AWS infrastructure, and that's actually smart strategy.",
+        "date": "2026-12-01T14:15:30.302479+00:00"
+      },
+      {
+        "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+        "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
+        "source": "Computerworld",
+        "category": "tools-tech",
+        "excerpt": "Anthropic has paused the general release of new frontier models and delayed pretraining of its next model by at least six weeks, CEO Dario Amodei wrote in a blog post, while calling for federal legisl",
+        "dwp_take": "Anthropic hit the brakes on releasing new frontier AI models and is demanding the government step in with actual regulatory authority to approve or block AI releases before they happen. This matters because your organization's AI strategy just got more uncertain, and whatever AI tools you're betting on might face unexpected regulatory hurdles that could delay or reshape deployments. I respect Anthropic's move to pump the brakes, but let's be honest: asking the government to approve AI training runs is like asking your IT department to approve every email before it's sent, well-intentioned but practically messy.",
+        "date": "2026-12-01T14:15:34.218066+00:00"
+      },
+      {
+        "title": "How Copilot customers are navigating the shift to usage-based billing",
+        "url": "https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html",
+        "source": "Computerworld",
+        "category": "tools-tech",
+        "excerpt": "With the launch of Copilot Cowork this summer, Microsoft signaled its intent to make usage-based billing a core part of the business model for its AI assistant. Cowork can autonomously carry out multi",
+        "dwp_take": "Microsoft is shifting Copilot from fixed subscription pricing to a usage-based model where customers pay for actual AI consumption through Copilot Credits on top of their base fees. This matters because it fundamentally changes how organizations budget for AI tooling and could make cost forecasting a nightmare if employees go wild with autonomous task execution. After thirty years watching software licensing schemes, I can tell you this is Microsoft betting that organizations will accept surprise bills the same way they accepted surprise Teams notifications, which is to say, not well.",
+        "date": "2026-12-01T14:15:38.110847+00:00"
       }
     ],
     "digital-culture": [
       {
-        "title": "We need to protect sport\u2019s other rights holders",
-        "url": "https://www.fastcompany.com/91646759/we-need-to-protect-sports-other-rights-holders-human-rights-sport?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Say \u2018no\u2019 to your AI three times",
+        "url": "https://www.fastcompany.com/91649312/say-no-to-your-ai-three-times?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "The migrant workers who build stadiums and the 11-year-old in a local club who endures body-shaming from a coach who decides whether she plays are not exceptional. Examples like this run through the s",
-        "dwp_take": "Fast Company ran a piece highlighting how the sports industry systematically neglects the rights and welfare of vulnerable people, from migrant stadium workers to young athletes facing abuse from coaches. This matters to digital workplace pros because sports organizations increasingly use digital platforms to manage operations, communications, and culture, yet many are still using outdated systems that obscure rather than expose misconduct and exploitation. Here's the thing: you can't build a healthy digital workplace culture with a band-aid strategy when the foundation is rotten, and sports organizations need to get serious about using their tech stack to protect people, not just move money around faster.",
-        "date": "2026-11-30T12:49:07.030984+00:00"
-      },
-      {
-        "title": "What Fudgie the Whale taught me about leadership",
-        "url": "https://www.fastcompany.com/91631011/what-fudgie-the-whale-taught-me-about-leadership-leadership-first-jobs-management-advice?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "At 15, I landed every kid\u2019s dream job. The Carvel right across the street from where I grew up in Floral Park, Queens, was hiring, and I would be paid to scoop ice cream. I spent six years at that sho",
-        "dwp_take": "A Fast Company writer reflected on their teenage ice cream shop job at Carvel and what it taught them about leadership. For digital workplace pros, this matters because frontline service roles actually teach genuine management skills like customer focus, team coordination, and handling pressure that many corporate leadership programs completely miss. Here's the thing: most of us pretend that real leadership wisdom comes from MBA programs and executive retreats, when in reality it comes from someone telling you to smile while your hands are covered in hot fudge and there are five angry customers waiting.",
-        "date": "2026-11-30T12:49:10.962184+00:00"
-      },
-      {
-        "title": "\u2018Like Being Friends With Your Drug Dealer\u2019:    Inside AA for AI",
-        "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-        "source": "Wired",
-        "category": "digital-culture",
-        "excerpt": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-        "dwp_take": "People are literally joining 12-step programs because they can't stop using AI tools like Claude and ChatGPT, and they're framing it as genuine addiction. This matters to digital workplace folks because we're the ones rolling out these tools to workforces while ignoring the behavioral patterns emerging around them, and we're not equipped to handle dependency issues. Here's the thing: if your productivity tool needs an intervention program, maybe we should spend less time building \"AI-first\" cultures and more time asking why people feel compelled to use them compulsively in the first place.",
-        "date": "2026-11-30T12:49:18.911750+00:00"
+        "excerpt": "It\u2019s the kind of headline that sends a shiver down your spine: A major law firm apologized for court filings riddled with AI-generated hallucinations. By now, it\u2019s common knowledge that LLMs like Chat",
+        "dwp_take": "A law firm got caught submitting court documents full of made-up case citations generated by ChatGPT, forcing a public apology. This matters because every digital workplace is now deploying AI tools, and if lawyers can't be bothered to verify outputs, your employees certainly won't either. The real lesson here isn't about AI being bad, it's about humans being lazy, and that's a workplace culture problem no chatbot can solve.",
+        "date": "2026-12-01T14:15:41.943685+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Samsung Galaxy Z Flip8 Cheat Sheet: Price, Specs, Features, and More",
-        "url": "https://www.techrepublic.com/article/news-samsung-galaxy-z-flip8-cheat-sheet/",
+        "title": "Get Secure Cloud Storage on a 2TB Lifetime Plan with Internxt for $90",
+        "url": "https://www.techrepublic.com/article/internxt-cloud-storage-lifetime-subscription-2tb-plan/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Explore Samsung Galaxy Z Flip8 specs, pricing, cover screen, cameras, battery life, and Galaxy AI, plus practical advice on whether to buy or upgrade. The post Samsung Galaxy Z Flip8 Cheat Sheet: Pric",
-        "dwp_take": "Samsung released the Galaxy Z Flip8 with updated specs, pricing, camera improvements, and their Galaxy AI features integrated into a foldable form factor. For digital workplace pros evaluating mobile devices for field teams or remote workers, foldables are finally becoming practical enough to consider as legitimate productivity tools rather than toys. That said, most organizations will keep buying regular phones until foldables stop costing more than a decent laptop and actually survive a year of real work without the hinge giving up.",
-        "date": "2026-11-30T12:49:22.970941+00:00"
+        "excerpt": "This secure storage platform uses open source code, zero-knowledge file systems, and end-to-end encryption to keep your online data truly private. The post Get Secure Cloud Storage on a 2TB Lifetime P",
+        "dwp_take": "Internxt is offering a lifetime 2TB cloud storage plan for $90, built on open source code with end-to-end encryption and zero-knowledge architecture. For workplace professionals handling sensitive documents and client data, this matters because it's a genuinely private alternative to mainstream cloud providers that vacuum up your metadata. At ninety bucks for life, it's either a steal or the kind of deal where you're wondering what you're not being told, but the open source angle at least lets you peek under the hood.",
+        "date": "2026-12-01T14:15:46.412897+00:00"
       },
       {
-        "title": "PS5 vs Xbox Series X vs Nintendo Switch 2: Which Should You Buy?",
-        "url": "https://www.techrepublic.com/article/news-ps5-vs-xbox-series-x-vs-nintendo-switch-2/",
+        "title": "Microsoft PowerShell Cheat Sheet 2027: Everything You Need",
+        "url": "https://www.techrepublic.com/article/news-powershell-cheat-sheet/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Compare the PS5, Xbox Series X, and Nintendo Switch 2 on performance, game libraries, subscriptions, and ownership costs to find the best console for you. The post PS5 vs Xbox Series X vs Nintendo Swi",
-        "dwp_take": "TechRepublic published a buyer's guide comparing three gaming consoles across performance, game libraries, subscriptions, and total cost of ownership. This matters to digital workplace professionals because understanding consumer tech purchasing decisions mirrors the same evaluation framework we use when deploying workplace tools: total cost, feature set, ecosystem lock-in, and user adoption patterns. Honestly, if your company evaluates software the way gamers choose consoles, you're probably overpaying for something nobody actually wants to use.",
-        "date": "2026-11-30T12:49:26.940385+00:00"
+        "excerpt": "Learn how Microsoft PowerShell works, what you can automate with it, and how Windows PowerShell 5.1 and PowerShell 7 differ in features and compatibility. The post Microsoft PowerShell Cheat Sheet 202",
+        "dwp_take": "TechRepublic published an updated PowerShell cheat sheet covering automation capabilities and the differences between Windows PowerShell 5.1 and PowerShell 7. This matters because automation skills directly impact how efficiently your IT teams can manage users, devices, and environments across your organization. Honestly, if your admins aren't using PowerShell in 2027, they're basically doing their job with a typewriter and a stack of sticky notes.",
+        "date": "2026-12-01T14:15:49.937620+00:00"
       },
       {
-        "title": "\u2018This technology is going to save the recruiters so much time\u2019: How Anew Health\u2019s HR is cutting through the noise with Workday AI agents",
-        "url": "https://www.itpro.com/it-leadership/digital-transformation/this-technology-is-going-to-save-the-recruiters-so-much-time-how-anew-healths-hr-is-cutting-through-the-noise-with-workday-ai-agents",
-        "source": "ITPro",
+        "title": "Samsung\u2019s Galaxy AI Beta Offers a First Look at Its Private Cloud",
+        "url": "https://www.techrepublic.com/article/news-samsung-galaxy-ai-private-cloud/",
+        "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Anew Health was struggling to fill its vacancies, now agents are helping the company fill 90% of job openings within 30 days as part of a broader, AI-enabled digital transformation with Workday",
-        "dwp_take": "Anew Health deployed Workday AI agents to automate parts of their recruitment process and now fills 90% of job openings within 30 days, up from their previous slower pace. For digital workplace pros, this matters because it shows AI automation is finally delivering measurable hiring outcomes instead of just generating buzz in vendor presentations. The irony is rich though: we've spent years hearing that AI would revolutionize HR, and it turns out the real win isn't replacing recruiters but giving them back time to actually recruit.",
-        "date": "2026-11-30T12:49:30.999387+00:00"
+        "excerpt": "A One UI 9.5 beta test offers a first look at Samsung\u2019s private cloud for Galaxy AI. See what the demo showed and how to check your Galaxy privacy settings. The post Samsung\u2019s Galaxy AI Beta Offers a ",
+        "dwp_take": "Samsung is letting beta testers kick the tires on Galaxy AI running through its own private cloud infrastructure instead of relying solely on third party servers. This matters because it shows a serious vendor finally building privacy into AI from the ground up rather than bolting it on later, which is exactly what enterprises have been demanding. The real test will be whether Samsung can actually keep this promise without it becoming another marketing checkbox while your data still gets shipped to seventeen different places nobody's heard of.",
+        "date": "2026-12-01T14:15:53.717888+00:00"
       },
       {
-        "title": "Sovereignty takes center stage as UK firms grapple with AI and regulatory concerns",
-        "url": "https://www.itpro.com/it-infrastructure/sovereignty-takes-center-stage-as-uk-firms-grapple-with-ai-and-regulatory-concerns",
-        "source": "ITPro",
+        "title": "Microsoft Fixes Word, Excel, and Outlook Bug: How to Update",
+        "url": "https://www.techrepublic.com/article/news-microsoft-365-office-blank-dialog-fix/",
+        "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "British enterprises are bolstering sovereignty capabilities and opening up a lead over global counterparts",
-        "dwp_take": "UK firms are investing in sovereign AI infrastructure and data residency to meet stricter regulatory requirements and reduce dependence on US cloud providers. This matters because digital workplace leaders now have to factor geopolitical risk into their tech stack decisions, meaning your collaboration tools, AI assistants, and data storage can't be chosen on features alone anymore. Here's the thing though: most organizations don't actually understand their data flows well enough to know if they're sovereign or not, so this could get messier before it gets cleaner.",
-        "date": "2026-11-30T12:49:34.925566+00:00"
+        "excerpt": "Microsoft fixes a bug blocking access to Word, Excel, Outlook, and other Office apps. Learn how to install the update even if you cannot open Office. The post Microsoft Fixes Word, Excel, and Outlook ",
+        "dwp_take": "Microsoft patched a bug that was locking people out of Word, Excel, Outlook, and other Office apps, with workarounds available even if you couldn't launch the programs. This matters because when your core productivity tools go dark, your entire organization grinds to a halt, and IT teams need to know how to restore access quickly without waiting for users to figure it out. After three decades watching these incidents unfold, I'll say it never gets old: millions of people worldwide suddenly discovered they could actually take a real lunch break, at least until IT got the fix deployed.",
+        "date": "2026-12-01T14:15:57.804420+00:00"
       }
     ]
   }

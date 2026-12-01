@@ -1,149 +1,5 @@
 [
   {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-    "dwp_take": "Anthropic built Claude Ship to let AI agents review and approve code changes without human involvement, supposedly to speed up development workflows. For digital workplace folks, this means your engineering teams are about to have real conversations about what actually requires human judgment versus what's just rubber-stamping repetitive tasks. The honest take: this either becomes a genuinely useful tool that frees developers to do real work, or it becomes another way to ship bugs faster while everyone blames the AI.",
-    "date": "2026-11-24T13:10:38.161398+00:00"
-  },
-  {
-    "title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "Amazon is acquiring Decart\u2019s AI optimization technology and research team in a reported $7.5 billion deal.",
-    "dwp_take": "Amazon just dropped seven and a half billion dollars to buy Decart's AI optimization tech and their research team. This matters because every enterprise wrestling with AI infrastructure costs needs to watch what Amazon does next, since they'll likely bake this into AWS offerings that will shape how companies actually deploy AI at scale. Here's the thing though: buying brilliant engineers and their IP is easy, but convincing your massive internal teams to actually use new tech instead of their own pet projects is where most mega-acquisitions quietly die.",
-    "date": "2026-11-24T13:10:41.956527+00:00"
-  },
-  {
-    "title": "10Web turns social media profiles into working commercial websites",
-    "url": "https://siliconangle.com/2026/11/24/10web-turns-social-media-profiles-into-working-commercial-websites/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "Artificial intelligence website builder 10Web Inc. is introducing a new feature that it claims can automatically turn content from Instagram, TikTok, Etsy, Google Business Profiles and more than 30 ot",
-    "dwp_take": "10Web's new \"Start from Anything\" feature uses AI to automatically convert social media profiles and other sources into functional websites and e-commerce stores for small businesses. This matters because it lowers the barrier for distributed teams and remote workers who need quick, professional web presence without hiring developers or learning complex tools. Here's the thing though: most small business owners still can't tell the difference between a website that *works* and one that just *looks* fine, so whether this actually solves real problems or just creates more abandoned web properties remains to be seen.",
-    "date": "2026-11-24T13:10:46.778089+00:00"
-  },
-  {
-    "title": "Verra raises $5M to help consulting firms forget their institutional amnesia",
-    "url": "https://siliconangle.com/2026/11/24/verra-raises-5m-to-help-consulting-firms-forget-their-institutional-amnesia/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "Verra, an artificial intelligence startup building the institutional memory layer for consulting firms, said today it has raised $5 million in seed funding to help those companies overcome their amnes",
-    "dwp_take": "Verra just grabbed $5 million to build AI-powered institutional memory software for consulting firms so their knowledge actually stays in one place instead of walking out the door with departing partners. This matters because consulting firms literally sell expertise, yet they hemorrhage it constantly through poor knowledge management and siloed information systems. Here's the thing though: if your institutional knowledge is so scattered that you need a $5 million AI startup to find it, you've got bigger problems than software can fix.",
-    "date": "2026-11-24T13:10:50.465985+00:00"
-  },
-  {
-    "title": "Microsoft has an old, but new, idea for PC upgrades: Cloud PCs",
-    "url": "https://www.computerworld.com/article/4252292/microsoft-has-an-old-but-new-idea-for-pc-upgrades-cloud-pcs.html",
-    "source": "Computerworld",
-    "category": "tools-tech",
-    "excerpt": "Prohibitive prices have put many enterprises\u2019 PC upgrades on hold, but Microsoft has another idea: upgrade to its \u201ccloud PCs.\u201d Cloud PCs are a reference to Windows 365, which delivers a familiar, full",
-    "dwp_take": "Microsoft is pushing Windows 365 Cloud PCs as a cost-effective alternative to buying new hardware, letting companies run full Windows 11 desktops from the cloud on cheaper devices. For digital workplace pros, this matters because it could finally let us stop chasing the endless hardware upgrade treadmill and shift spending to subscriptions instead. The irony is delicious: Microsoft is essentially telling enterprises \"stop buying expensive computers\" while quietly hoping we'll spend just as much on their cloud subscriptions instead.",
-    "date": "2026-11-24T13:10:55.621260+00:00"
-  },
-  {
-    "title": "Encryption has a new problem: AI is getting better at proving the impossible",
-    "url": "https://www.computerworld.com/article/4252348/encryption-has-a-new-problem-ai-is-getting-better-at-proving-the-impossible.html",
-    "source": "Computerworld",
-    "category": "tools-tech",
-    "excerpt": "AI has solved yet another math problem that stumped humans for more than 150 years, ratcheting up questions about the efficacy, or even relevancy, of cryptography in the age of AI. Aided by Claude, ma",
-    "dwp_take": "Google DeepMind and Anthropic's Claude just helped crack the Riemann Hypothesis, a 150-year-old math problem that underpins modern encryption. This matters because the cryptography protecting your company's confidential files, employee data, and financial records all depend on math problems being actually hard to solve. If AI keeps proving \"impossible\" math solvable, your workplace security strategy might be built on increasingly shaky ground, so maybe don't get too comfortable with that encryption investment just yet.",
-    "date": "2026-11-24T13:10:59.427366+00:00"
-  },
-  {
-    "title": "Nvidia CEO boomerang reinforces IT worries about AI risk exposure",
-    "url": "https://www.computerworld.com/article/4252259/nvidia-ceo-boomerang-reinforces-it-worries-about-ai-risk-exposure-2.html",
-    "source": "Computerworld",
-    "category": "tools-tech",
-    "excerpt": "Today\u2019s move by the Nvidia board of directors is raising enterprise CIO concerns about AI overreliance on one vendor, along with the question of whether boards can still effectively manage their CEOs,",
-    "dwp_take": "Nvidia's board flip-flopped on Jensen Huang's departure, announcing his reinstatement as CEO just days after saying he was out for good. This matters to digital workplace pros because it highlights how quickly vendor leadership changes can create chaos for enterprises that have bet heavily on a single AI platform, plus it raises real questions about governance and decision-making quality at the C-suite level. Honestly, if the people running a major tech company can't make a decision and stick with it for more than a week, that should make any CIO nervous about where their AI strategy is headed.",
-    "date": "2026-11-24T13:11:03.232601+00:00"
-  },
-  {
-    "title": "AI agent security concerns kick-start confidential computing",
-    "url": "https://www.computerworld.com/article/4245310/ai-agent-security-concerns-kick-start-confidential-computing.html",
-    "source": "Computerworld",
-    "category": "tools-tech",
-    "excerpt": "As incident after incident reveals AI agents running wild and causing security concerns, confidential computing is emerging as a way to lock down AI models in a secure vault. The technology has been s",
-    "dwp_take": "Companies are finally getting serious about confidential computing as a security layer for AI agents, after too many headline-grabbing incidents of AI doing things nobody asked it to do. This matters because digital workplace leaders are now deploying AI tools into production environments where they handle real employee data and business processes, so having a technical circuit breaker becomes essential rather than optional. Honestly, it took AI agents breaking things in spectacular fashion for people to realize that \"trust but verify\" doesn't cut it when your model can send emails or delete files on its own.",
-    "date": "2026-11-24T13:11:07.040732+00:00"
-  },
-  {
-    "title": "Who gets to decide what \u2018bad things\u2019 we should accept about AI?",
-    "url": "https://www.fastcompany.com/91647666/who-gets-to-decide-what-bad-things-we-should-accept-about-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "There has been intense debate about the threat AI poses to humanity and what should be done about it. The voices have piled on: a former Anthropic researcher who said AI companies are \u201cgambling with o",
-    "dwp_take": "A bunch of smart people are arguing about whether AI is going to ruin us and who actually gets to make that call, while politicians race each other to build bigger AI and investors yell that everyone's being dramatic. This matters to digital workplace pros because we're about to deploy this stuff into every corner of how work gets done, and the guardrails being built right now will directly affect what lands on your infrastructure. The real joke is that we're debating \"acceptable risk\" with technology that's already moving faster than the debate itself.",
-    "date": "2026-11-24T13:11:11.360325+00:00"
-  },
-  {
-    "title": "Will AI take your job? 3 principles for making yourself harder to replace",
-    "url": "https://www.fastcompany.com/91643471/will-ai-take-your-job-3-principles?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "The Navier-Stokes equations, first formulated in the early 19th century, are widely used today to help design airplanes, create computer graphics, and even predict the weather. Yet for almost two cent",
-    "dwp_take": "Fast Company ran a piece about making yourself AI-proof by applying three core principles to stay relevant as automation advances. This matters because digital workplace pros are ground zero for AI disruption, and understanding how to position yourself matters more than ever. Here's the thing though: the best job security has always been doing irreplaceable work that requires judgment and human connection, which hasn't changed since before ChatGPT showed up at the party.",
-    "date": "2026-11-24T13:11:14.892464+00:00"
-  },
-  {
-    "title": "Women\u2019s AI leadership is bigger than the data shows",
-    "url": "https://www.fastcompany.com/91643313/womens-ai-leadership-bigger-than-data-shows?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "Every study on women in AI seems to say the same thing. Women are disproportionately impacted yet are hugely underrepresented in AI roles, not making the decisions that have such an impact on the worl",
-    "dwp_take": "Women make up just 26% of AI hires in the U.S. while holding half of non-AI jobs, according to LinkedIn's latest research. This matters because digital workplace leaders are building the tools and systems that shape how millions of people work, and decisions made without diverse perspectives tend to create blind spots nobody catches until they're expensive problems. The irony is that companies spend millions on DEI initiatives while quietly building the future with half the talent pool, then act surprised when their AI systems behave like they were designed by people who all think alike.",
-    "date": "2026-11-24T13:11:18.697737+00:00"
-  },
-  {
-    "title": "The midterm elections revealed an AI backlash. Here\u2019s what it means for CEOs",
-    "url": "https://www.fastcompany.com/91645300/the-midterm-elections-revealed-an-ai-backlash-heres-what-it-means-for-ceos?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "Hello and welcome to Modern CEO! I\u2019m Stephanie Mehta, CEO and chief content officer of Mansueto Ventures. Each week this newsletter explores inclusive approaches to leadership drawn from conversations",
-    "dwp_take": "Voters across the country signaled concern about AI's unchecked advancement during midterm elections, with AI regulation becoming an actual issue people cared about. For digital workplace leaders, this means the golden age of \"move fast and break things\" with AI tools is officially over, and you'll need to think harder about governance, transparency, and employee buy-in before rolling out your next chatbot. Here's the reality check nobody wanted to hear: your employees are voters too, and they're watching to see if you're using AI to actually help them work better or just to automate their jobs away while pretending it's progress.",
-    "date": "2026-11-24T13:11:22.669365+00:00"
-  },
-  {
-    "title": "Apple May Delay or Scrap Its OLED iMac, Report Says",
-    "url": "https://www.techrepublic.com/article/news-apple-oled-imac-delay/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Apple may delay or cancel its OLED iMac, according to a supply chain report. Here\u2019s what Mac buyers should check before their next desktop refresh. The post Apple May Delay or Scrap Its OLED iMac, Rep",
-    "dwp_take": "Apple is apparently pumping the brakes on its OLED iMac, either delaying or killing the product entirely based on supply chain chatter. This matters because plenty of knowledge workers are still running aging desktop setups and counting on Apple's next refresh cycle to justify a hardware refresh to their finance teams. Here's the thing though: if you're waiting for the perfect Mac to arrive, you'll be waiting forever, and your current machine probably still works fine for Slack, email, and spreadsheets.",
-    "date": "2026-11-24T13:11:26.675087+00:00"
-  },
-  {
-    "title": "GTA 6 Hits $3.79B on Day One as Comcast Sets a Traffic Record",
-    "url": "https://www.techrepublic.com/article/news-gta-6-launch-sales-comcast-traffic/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Rockstar estimates $3.79 billion in first-day GTA 6 retail sales. At peak, the console launch accounted for 24% of traffic on Comcast\u2019s network. The post GTA 6 Hits $3.79B on Day One as Comcast Sets a",
-    "dwp_take": "Grand Theft Auto 6 generated nearly $3.8 billion in day-one sales and consumed a quarter of Comcast's entire network capacity at its peak. This matters because digital workplace professionals need to understand how consumer entertainment now rivals enterprise traffic in scale, forcing IT teams to plan for massive bandwidth spikes from personal device usage on corporate networks. If your company's VPN melts because everyone's playing GTA 6 at lunch, you've got a people problem your infrastructure team can't solve with more bandwidth.",
-    "date": "2026-11-24T13:11:30.521659+00:00"
-  },
-  {
-    "title": "Students Sue Omnilert Over False AI Gun Alert in Baltimore County",
-    "url": "https://www.techrepublic.com/article/news-omnilert-false-ai-gun-alert-lawsuit/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Four current and former students sued Omnilert and Baltimore County after a canceled AI gun alert led to an armed police response at a Maryland high school. The post Students Sue Omnilert Over False A",
-    "dwp_take": "A faulty AI alert system triggered by Omnilert sent armed police to a Baltimore County high school over a threat that didn't exist, sparking a lawsuit from students. This matters because organizations relying on AI for security alerts need bulletproof validation systems, especially when law enforcement response is automatic. Here's the thing: if your alerting system can't tell the difference between a real threat and noise, you're not adding security, you're adding chaos and legal liability.",
-    "date": "2026-11-24T13:11:34.190753+00:00"
-  },
-  {
-    "title": "GM Plans Apple Wallet Car Keys for Tahoe and Yukon in December",
-    "url": "https://www.techrepublic.com/article/news-gm-apple-wallet-car-keys-december/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "GM plans to bring Apple Wallet car keys to more Cadillac, Chevrolet, and GMC vehicles in December. Check eligible model years, devices, and setup requirements. The post GM Plans Apple Wallet Car Keys ",
-    "dwp_take": "General Motors is rolling out Apple Wallet car keys to Tahoe and Yukon models this December, expanding digital key access beyond their existing Cadillac lineup. This matters because it signals how consumer tech is creeping into enterprise workflows, which means your workplace mobility strategy needs to account for employees who expect seamless digital authentication everywhere, not just at the office. The irony is that some companies still can't get their badge systems working reliably, yet GM is betting people will trust their phone to unlock a forty-thousand-dollar vehicle.",
-    "date": "2026-11-24T13:11:38.058203+00:00"
-  },
-  {
     "title": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to US industrial might \u2014 not a champion",
     "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
     "source": "TechCrunch",
@@ -961,5 +817,122 @@
     "excerpt": "British enterprises are bolstering sovereignty capabilities and opening up a lead over global counterparts",
     "dwp_take": "UK firms are investing in sovereign AI infrastructure and data residency to meet stricter regulatory requirements and reduce dependence on US cloud providers. This matters because digital workplace leaders now have to factor geopolitical risk into their tech stack decisions, meaning your collaboration tools, AI assistants, and data storage can't be chosen on features alone anymore. Here's the thing though: most organizations don't actually understand their data flows well enough to know if they're sovereign or not, so this could get messier before it gets cleaner.",
     "date": "2026-11-30T12:49:34.925566+00:00"
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "dwp_take": "AWS just made Claude available to run in customer data centers instead of only in the cloud, which is a big shift for Anthropic's model deployment strategy. For digital workplace pros, this matters because it opens the door to AI assistants that handle sensitive corporate data without leaving your infrastructure, which solves a real compliance headache that's been blocking AI adoption in regulated industries. Here's the thing though: just because you can run Claude on-premises doesn't mean you should unless you've actually got the security and governance chops to manage it, because a powerful AI model in your data center is only as good as the humans watching it.",
+    "date": "2026-12-01T14:15:10.876330+00:00"
+  },
+  {
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "dwp_take": "Aries Global just grabbed half a billion dollars in non-dilutive funding to buy up software companies and AI-ify them into submission. This matters because your enterprise tools are about to get the acquisition and retrofit treatment, which could mean better features or could mean integration chaos depending on execution. Here's the thing: throwing money at \"AI overhauls\" doesn't fix bad UX or bloated workflows, so let's see if they actually improve the products people use daily or just add GPT wrappers to everything.",
+    "date": "2026-12-01T14:15:14.942592+00:00"
+  },
+  {
+    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "dwp_take": "OpenAI is asking for speed bumps on AI development, but only the kind that don't actually slow anyone down. This matters because workplace leaders are trying to figure out what AI governance actually looks like in practice, and right now they're getting paired down wishes instead of real frameworks. It's like watching two kids argue about who wants to clean their room more while neither one picks up a sock.",
+    "date": "2026-12-01T14:15:18.525479+00:00"
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "dwp_take": "Nvidia is implementing stricter internal controls on chip sales and requiring new employees to undergo additional vetting to prevent their products from reaching restricted countries. This matters because many organizations rely on Nvidia infrastructure for their digital workplace AI tools, and supply chain restrictions directly impact which vendors and solutions actually make it to market. Here's the thing though: if Nvidia's worried about smuggling, imagine what your average IT department is dealing with trying to figure out which cloud services are actually compliant in their jurisdiction.",
+    "date": "2026-12-01T14:15:22.215430+00:00"
+  },
+  {
+    "title": "Amazon\u2019s Microsoft Office rival lets AI edit alongside you \u2013 with its own cursor",
+    "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+    "source": "ZDNet",
+    "category": "tools-tech",
+    "excerpt": "AWS Quick brings Amazon\u2019s AI ambitions into documents, spreadsheets, and presentations.",
+    "dwp_take": "Amazon launched AWS Quick, an AI-powered editing tool that works inside documents, spreadsheets, and presentations with its own cursor, positioning it as a competitor to Microsoft Office. For digital workplace professionals, this matters because it signals that AI co-editing is becoming table stakes, not a nice-to-have feature, which means your organization needs to evaluate whether your current suite actually keeps pace. Honestly, watching Amazon play catch-up in productivity tools is like watching someone show up to a knife fight with a spoon made of cloud services, but hey, competition forces Microsoft to actually innovate beyond putting a Copilot logo on everything.",
+    "date": "2026-12-01T14:15:26.257978+00:00"
+  },
+  {
+    "title": "AWS brings \u2018AI-native\u2019 office editing tools to its Quick assistant",
+    "url": "https://www.computerworld.com/article/4255080/aws-brings-ai-native-office-editing-tools-to-its-quick-assistant.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "Amazon Web Services is adding word processing, spreadsheet, and presentation tools to its Quick AI assistant. These editors are unlikely to displace established productivity suites such as Microsoft O",
+    "dwp_take": "Amazon added native word processing, spreadsheet, and presentation editors directly into its Quick AI assistant. This matters because it signals that productivity work is increasingly happening inside AI assistants rather than standalone apps, which means your tech stack decisions just got more complicated. Honestly, AWS is playing the long game here: they're not trying to beat Microsoft or Google today, they're building stickiness for teams already knee-deep in AWS infrastructure, and that's actually smart strategy.",
+    "date": "2026-12-01T14:15:30.302479+00:00"
+  },
+  {
+    "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+    "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "Anthropic has paused the general release of new frontier models and delayed pretraining of its next model by at least six weeks, CEO Dario Amodei wrote in a blog post, while calling for federal legisl",
+    "dwp_take": "Anthropic hit the brakes on releasing new frontier AI models and is demanding the government step in with actual regulatory authority to approve or block AI releases before they happen. This matters because your organization's AI strategy just got more uncertain, and whatever AI tools you're betting on might face unexpected regulatory hurdles that could delay or reshape deployments. I respect Anthropic's move to pump the brakes, but let's be honest: asking the government to approve AI training runs is like asking your IT department to approve every email before it's sent, well-intentioned but practically messy.",
+    "date": "2026-12-01T14:15:34.218066+00:00"
+  },
+  {
+    "title": "How Copilot customers are navigating the shift to usage-based billing",
+    "url": "https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "With the launch of Copilot Cowork this summer, Microsoft signaled its intent to make usage-based billing a core part of the business model for its AI assistant. Cowork can autonomously carry out multi",
+    "dwp_take": "Microsoft is shifting Copilot from fixed subscription pricing to a usage-based model where customers pay for actual AI consumption through Copilot Credits on top of their base fees. This matters because it fundamentally changes how organizations budget for AI tooling and could make cost forecasting a nightmare if employees go wild with autonomous task execution. After thirty years watching software licensing schemes, I can tell you this is Microsoft betting that organizations will accept surprise bills the same way they accepted surprise Teams notifications, which is to say, not well.",
+    "date": "2026-12-01T14:15:38.110847+00:00"
+  },
+  {
+    "title": "Say \u2018no\u2019 to your AI three times",
+    "url": "https://www.fastcompany.com/91649312/say-no-to-your-ai-three-times?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "It\u2019s the kind of headline that sends a shiver down your spine: A major law firm apologized for court filings riddled with AI-generated hallucinations. By now, it\u2019s common knowledge that LLMs like Chat",
+    "dwp_take": "A law firm got caught submitting court documents full of made-up case citations generated by ChatGPT, forcing a public apology. This matters because every digital workplace is now deploying AI tools, and if lawyers can't be bothered to verify outputs, your employees certainly won't either. The real lesson here isn't about AI being bad, it's about humans being lazy, and that's a workplace culture problem no chatbot can solve.",
+    "date": "2026-12-01T14:15:41.943685+00:00"
+  },
+  {
+    "title": "Get Secure Cloud Storage on a 2TB Lifetime Plan with Internxt for $90",
+    "url": "https://www.techrepublic.com/article/internxt-cloud-storage-lifetime-subscription-2tb-plan/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "This secure storage platform uses open source code, zero-knowledge file systems, and end-to-end encryption to keep your online data truly private. The post Get Secure Cloud Storage on a 2TB Lifetime P",
+    "dwp_take": "Internxt is offering a lifetime 2TB cloud storage plan for $90, built on open source code with end-to-end encryption and zero-knowledge architecture. For workplace professionals handling sensitive documents and client data, this matters because it's a genuinely private alternative to mainstream cloud providers that vacuum up your metadata. At ninety bucks for life, it's either a steal or the kind of deal where you're wondering what you're not being told, but the open source angle at least lets you peek under the hood.",
+    "date": "2026-12-01T14:15:46.412897+00:00"
+  },
+  {
+    "title": "Microsoft PowerShell Cheat Sheet 2027: Everything You Need",
+    "url": "https://www.techrepublic.com/article/news-powershell-cheat-sheet/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Learn how Microsoft PowerShell works, what you can automate with it, and how Windows PowerShell 5.1 and PowerShell 7 differ in features and compatibility. The post Microsoft PowerShell Cheat Sheet 202",
+    "dwp_take": "TechRepublic published an updated PowerShell cheat sheet covering automation capabilities and the differences between Windows PowerShell 5.1 and PowerShell 7. This matters because automation skills directly impact how efficiently your IT teams can manage users, devices, and environments across your organization. Honestly, if your admins aren't using PowerShell in 2027, they're basically doing their job with a typewriter and a stack of sticky notes.",
+    "date": "2026-12-01T14:15:49.937620+00:00"
+  },
+  {
+    "title": "Samsung\u2019s Galaxy AI Beta Offers a First Look at Its Private Cloud",
+    "url": "https://www.techrepublic.com/article/news-samsung-galaxy-ai-private-cloud/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "A One UI 9.5 beta test offers a first look at Samsung\u2019s private cloud for Galaxy AI. See what the demo showed and how to check your Galaxy privacy settings. The post Samsung\u2019s Galaxy AI Beta Offers a ",
+    "dwp_take": "Samsung is letting beta testers kick the tires on Galaxy AI running through its own private cloud infrastructure instead of relying solely on third party servers. This matters because it shows a serious vendor finally building privacy into AI from the ground up rather than bolting it on later, which is exactly what enterprises have been demanding. The real test will be whether Samsung can actually keep this promise without it becoming another marketing checkbox while your data still gets shipped to seventeen different places nobody's heard of.",
+    "date": "2026-12-01T14:15:53.717888+00:00"
+  },
+  {
+    "title": "Microsoft Fixes Word, Excel, and Outlook Bug: How to Update",
+    "url": "https://www.techrepublic.com/article/news-microsoft-365-office-blank-dialog-fix/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Microsoft fixes a bug blocking access to Word, Excel, Outlook, and other Office apps. Learn how to install the update even if you cannot open Office. The post Microsoft Fixes Word, Excel, and Outlook ",
+    "dwp_take": "Microsoft patched a bug that was locking people out of Word, Excel, Outlook, and other Office apps, with workarounds available even if you couldn't launch the programs. This matters because when your core productivity tools go dark, your entire organization grinds to a halt, and IT teams need to know how to restore access quickly without waiting for users to figure it out. After three decades watching these incidents unfold, I'll say it never gets old: millions of people worldwide suddenly discovered they could actually take a real lunch break, at least until IT got the fix deployed.",
+    "date": "2026-12-01T14:15:57.804420+00:00"
   }
 ]
