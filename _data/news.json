@@ -1,156 +1,119 @@
 {
-  "generated": "2026-12-04T03:50:13.338019+00:00",
+  "generated": "2026-12-05T11:25:55.552469+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "dwp_take": "Emergent and Replit are stuffing Google Ads into their AI coding platforms to monetize user bases and chase growth dollars. This matters because if these tools become ad-laden, developers lose focus and your team's productivity takes a hit when they're using these platforms for actual work. Here's the thing: when you're trying to solve a gnarly coding problem, the last thing you need is an ad for discount hosting popping up. This is how good tools become annoying tools.",
-        "date": "2026-12-04T03:49:13.991025+00:00"
-      },
-      {
-        "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-        "dwp_take": "Jensen Huang stepped down as Nvidia CEO in 1997 after admitting he violated the company's code of conduct through an affair with a senior employee, though he clarifies the board didn't force him out. This matters to digital workplace leaders because it shows how seriously established tech companies took ethics policies even in the 1990s, and it underscores that executive accountability existed before it became fashionable. The real takeaway: when your CEO voluntarily admits to breaking the rules rather than getting pushed out, that's either the most honorable resignation in tech history or the most carefully worded one, depending on your cynicism level.",
-        "date": "2026-12-04T03:49:18.095218+00:00"
-      },
-      {
-        "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-        "dwp_take": "Aikido, a European cybersecurity startup, just hit a $4 billion valuation after quadrupling its worth, making it Europe's most valuable security company in the space. For digital workplace leaders, this matters because it signals that application security and cloud protection are finally getting the investment attention they deserve, which means better tools and more competition driving innovation in your security stack. Here's the thing though: a valuation spike doesn't mean the product got better overnight, so do your own testing before you get seduced by the headline.",
-        "date": "2026-12-04T03:49:21.839758+00:00"
-      },
-      {
-        "title": "Three holes and a truck: What the PGA Tour\u2019s AI playbook can teach enterprise IT",
-        "url": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
+        "title": "TSMC to invest $100B more in US chip infrastructure",
+        "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Ahead of this week\u2019s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showc",
-        "dwp_take": "AWS and the PGA Tour built an AI system together that tracks golf shots and player performance in real time, which they're now packaging as lessons for enterprise IT leaders. Digital workplace pros should care because it shows how to operationalize AI at scale, turn messy real-world data into actionable insights, and actually make stakeholders adopt the technology instead of letting it collect dust. Honestly, if enterprise IT can learn anything from golf, it's that sometimes the simplest use case wins: just track what matters, make it visible, and people will pay attention.",
-        "date": "2026-12-04T03:49:26.948685+00:00"
+        "excerpt": "Taiwan Semiconductor Manufacturing Co. today announced plans to invest an additional $100 billion in its U.S. operations. Chief Executive C.C. Wei detailed the initiative during a groundbreaking cerem",
+        "dwp_take": "TSMC is plowing another $100 billion into US chip manufacturing, expanding their Arizona operations with a fifth fabrication plant on a massive 2,000-acre campus. For digital workplace folks, this means your organization's supply chain just got more resilient and potentially less hostage to geopolitical drama. Here's the thing though: all those shiny new fabs still need humans to design, build, and maintain them, so if you're not thinking about how to attract and retain talent in Phoenix right now, your competitors already are.",
+        "date": "2026-12-05T11:25:10.758082+00:00"
+      },
+      {
+        "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+        "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about ",
+        "dwp_take": "F5 is dropping $700 million to buy Zenity, a company that stops AI agents from going rogue with your business data. This matters because enterprises are deploying AI agents everywhere without really knowing how to keep them from leaking confidential information or making unauthorized decisions. Honestly, the fact that this security layer needs to exist at all tells you everything you need to know about how fast we've shipped AI into production without thinking through the guardrails first.",
+        "date": "2026-12-05T11:25:14.469947+00:00"
+      },
+      {
+        "title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
+        "url": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Among the clearest AWS re:Invent takeaways this year: Agents have replaced human developers as the cloud\u2019s most important new customers. Enterprises, however, won\u2019t turn those agents loose until they ",
+        "dwp_take": "AWS is positioning AI agents as the next major customer segment for cloud services, but only if enterprises can verify these agents won't go rogue. This matters because digital workplace leaders need to understand that security and auditability aren't nice-to-haves anymore, they're the gatekeepers to actual AI adoption. Here's the thing though: we've heard \"provable security\" promises before, and enterprises will still demand three layers of human oversight because nobody wants to explain a runaway AI agent to the board.",
+        "date": "2026-12-05T11:25:18.325553+00:00"
+      },
+      {
+        "title": "Agentic coding outruns the processes meant to govern it",
+        "url": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Agentic coding is flooding enterprise pipelines with machine-written software faster than decades-old governance processes can absorb it. For banks, federal agencies and other regulated organizations,",
+        "dwp_take": "AI coding agents are churning out software so fast that traditional code review and governance workflows can't keep up, leaving enterprises scrambling to figure out where to put the brakes. For digital workplace leaders, this matters because when development speed outpaces quality controls, you end up with security gaps, compliance nightmares, and unstable systems that actually slow down productivity in the long run. Here's the thing: speed without governance is just a faster way to break things, and I've seen enough \"move fast and fix it later\" disasters to know that philosophy works great until it doesn't, usually around 3am on a Sunday.",
+        "date": "2026-12-05T11:25:22.264729+00:00"
       }
     ],
-    "tools-tech": [
-      {
-        "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows \u2013 try it for yourself",
-        "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-        "source": "ZDNet",
-        "category": "tools-tech",
-        "excerpt": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here\u2019s how to have GPTZero\u2019s Chrome tool scan content as you scroll.",
-        "dwp_take": "GPTZero analyzed posts across major social platforms and found that LinkedIn is drowning in AI-generated content, with 42% of posts likely created by machines rather than humans. This matters because digital workplace professionals rely on these platforms for authentic networking, thought leadership, and industry insights, so you're increasingly wading through algorithmic slush. Here's the thing though: if you need a Chrome extension to figure out whether your connection's profound take on synergy is real or machine-generated, we've already lost something important about how we communicate at work.",
-        "date": "2026-12-04T03:49:31.046428+00:00"
-      },
-      {
-        "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide",
-        "url": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "Salesforce on Thursday rolled out two new agent infrastructure capabilities, following recent similar moves from AWS, IBM and Microsoft. The stated goal is to make it easier for corporate data to be s",
-        "dwp_take": "Salesforce launched Agent Identity and Agent Memory tools designed to give AI agents faster, safer access to enterprise data across systems. For digital workplace leaders, this matters because it touches the core tension we all live with: enabling productivity while maintaining security and compliance. Here's the thing though: \"easier access\" and \"safer access\" have never actually been the same thing, and somebody's eventually going to regret how convenient this becomes.",
-        "date": "2026-12-04T03:49:35.312389+00:00"
-      },
-      {
-        "title": "AWS: To rein in AI costs, don\u2019t seek the cutting edge",
-        "url": "https://www.computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "You don\u2019t always need the best frontier models for productive AI. Sometimes a good-enough AI model will do the job. That was one of the many AI cost-cutting messages AWS executives delivered at the co",
-        "dwp_take": "AWS told customers this week that chasing the latest frontier AI models is burning money unnecessarily and that cheaper, older models often work just fine for real business problems. This matters because digital workplace leaders are under pressure to implement AI everywhere while CFOs are having heart palpitations over the bills, so knowing when to cheap out versus when to splurge is actually valuable strategy. After three decades in this space, I can tell you this is basically the enterprise tech version of \"you don't need the fancy coffee maker,\" except the fancy coffee maker costs six figures a month and nobody can explain what it does differently.",
-        "date": "2026-12-04T03:49:39.513788+00:00"
-      },
-      {
-        "title": "Mac security, agentic AI, and why governance has to come first",
-        "url": "https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "AI is reshaping the Apple and wider security landscape for attackers and defenders alike, but Hexnode CEO Apu Pavithran doesn\u2019t think we\u2019re in a stalemate. He believes the advantage goes to whoever ha",
-        "dwp_take": "Mac security vulnerabilities are expanding as AI agents become more sophisticated, and security leaders are warning that speed without governance is a recipe for disaster. Digital workplace pros need to understand that AI governance isn't a luxury checkbox anymore, it's the actual perimeter defense. The irony is thick here: we've spent three decades trying to slow down technology adoption for safety reasons, and now the people moving fastest are the ones most likely to get pwned by their own agents.",
-        "date": "2026-12-04T03:49:43.066422+00:00"
-      }
-    ],
+    "tools-tech": [],
     "digital-culture": [
       {
-        "title": "If you can honestly say yes to these 5 questions, your relational intelligence is higher than you think",
-        "url": "https://www.fastcompany.com/91652748/relational-intelligence-tech-5-questions?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Job hopping used to be the best way to get a raise. Now workers are trying this instead",
+        "url": "https://www.fastcompany.com/91653403/job-hopping-used-to-be-the-best-way-to-get-a-raise-now-workers-are-trying-this-instead?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Workplace drama has been around since the first two humans disagreed about how to get something done. Add deadlines, competing personalities, and a boss who thinks listening is optional, and you\u2019ve go",
-        "dwp_take": "Fast Company is basically saying that relational intelligence, your ability to read people and navigate workplace dynamics, matters more now that AI is handling the technical stuff. This is genuinely important for digital workplace pros because you can't automate your way out of a team that doesn't trust each other or communicate well. Here's the thing though: if you need five questions to figure out whether you're good with people, you probably already know the answer, and it's not what you're hoping for.",
-        "date": "2026-12-04T03:49:47.118972+00:00"
+        "excerpt": "Switching jobs has long been one of the most straightforward ways to earn more. But in the current labor market, Americans eager for a pay bump may be resorting to a less appealing strategy: working l",
+        "dwp_take": "Workers are trading job switches for overtime because the labor market has cooled and cost of living keeps climbing. This matters because it signals a shift in how people think about compensation and career moves, which affects recruitment, retention, and workplace culture strategies. Here's the kicker: companies are essentially getting a raise themselves by extracting more hours instead of competing for talent, which is a short-term win that usually creates long-term problems.",
+        "date": "2026-12-05T11:25:28.268454+00:00"
       },
       {
-        "title": "Is the creator economy coming for your office job?",
-        "url": "https://www.fastcompany.com/91652434/is-the-creator-economy-coming-for-your-office-job?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "A new study provides hope for people like Chris Hemsworth (and me) who may have a genetic predisposition for Alzheimer\u2019s",
+        "url": "https://www.fastcompany.com/91653155/new-study-provides-hope-people-like-chris-hemsworth-me-who-may-have-genetic-predisposition-alzheimers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "The distinction between salaried employees and independent creators is blurring. On Wednesday, Business Insider announced it was cutting roughly a quarter of its staff and planning to let some of its ",
-        "dwp_take": "Business Insider is laying off about 25 percent of its staff while offering remaining journalists a cut of profits from content they create, blurring the line between traditional employment and independent contracting. This matters because it signals how companies are restructuring compensation models and worker relationships, which could reshape how organizations think about collaboration platforms, knowledge management, and employee engagement tools. Honestly, this feels less like the creator economy coming for office jobs and more like a company trying to have layoffs and profit-sharing for the price of one layoff.",
-        "date": "2026-12-04T03:49:50.842592+00:00"
+        "excerpt": "In 2022, Chris Hemsworth featured in Limitless, a docuseries intended to show how to live a healthier, happier life. In 2025, he featured in A Road Trip to Remember, a documentary about his father\u2019s e",
+        "dwp_take": "Researchers are finding new hope for people genetically predisposed to Alzheimer's, with celebrities like Chris Hemsworth bringing attention to preventative strategies after his father's diagnosis. For digital workplace leaders, this matters because cognitive health directly impacts productivity, and understanding genetic risks helps us build more compassionate wellness programs that actually address employee concerns instead of generic step-counting challenges. Here's the thing: if your wellness initiative doesn't mention brain health alongside fitness, you're already behind, and frankly, most corporate wellness programs are still stuck in 2015.",
+        "date": "2026-12-05T11:25:32.107305+00:00"
       },
       {
-        "title": "Employers are rejecting real candidates because they think their applications are AI-generated",
-        "url": "https://www.fastcompany.com/91651591/employers-are-rejecting-real-candidates-because-they-think-their-applications-are-ai-generated?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Burnout isn\u2019t your fault. But these beliefs are probably making it worse",
+        "url": "https://www.fastcompany.com/91647335/burnout-isnt-your-fault-but-these-beliefs-are-probably-exacerbating-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Employers are increasingly suspicious that job applications have been written by bots. It\u2019s creating an authenticity problem in recruitment, with potentially strong candidates at risk of being overloo",
-        "dwp_take": "Employers are rejecting legitimate job applications because they suspect AI wrote them, even when humans actually did. This matters because it creates a catch-22 for job seekers who now have to sound \"imperfect enough\" to prove they're real, while also sounding polished enough to get hired. The irony is thick: we've built tools to filter out AI, so now candidates have to deliberately write worse applications just to seem trustworthy.",
-        "date": "2026-12-04T03:49:54.324757+00:00"
+        "excerpt": "You\u2019re about to finish your workday. You close your tabs and slide your water bottle into your gym bag. Then a Slack notification pings. A colleague needs help: \u201cTomorrow\u2019s deadline is impossible; can",
+        "dwp_take": "A Fast Company piece argues that burnout stems partly from the beliefs we hold about work, not just workload itself, and that recognizing these unhelpful mental patterns is the first step to managing exhaustion. This matters because digital workplace leaders often blame individuals for burnout when the real culprit is a toxic culture that rewards availability and punishes boundaries. Here's the thing though: knowing your beliefs are trash doesn't fix anything if your company fires people who leave at five o'clock.",
+        "date": "2026-12-05T11:25:35.991692+00:00"
       },
       {
-        "title": "5 ways to reclaim your attention from a world designed to take it from you",
-        "url": "https://www.fastcompany.com/91647332/how-to-reclaim-your-attention?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "I build the AI that replaces people\u2019s jobs. Here\u2019s what I\u2019d tell people worried about theirs",
+        "url": "https://www.fastcompany.com/91631308/i-build-the-ai-that-replaces-peoples-jobs-and-heres-what-id-tell-people-worried-about-theirs-technology-ai-unemployment?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "There\u2019s the life you have, and then there\u2019s the life you want. Successfully navigating your way from one to the other relies on controlling what you pay attention to. But that\u2019s not easy when the worl",
-        "dwp_take": "Fast Company's piece highlights how modern work environments systematically fragment our focus through technology and design choices that actively compete for our attention. This matters because digital workplace professionals are literally designing the systems that create these distractions, so understanding attention economics becomes a professional responsibility, not just self-help fluff. The irony is thick: we're building the very tools that make it harder for people to actually use them productively, which means the real competitive advantage now goes to whoever can architect focus instead of friction.",
-        "date": "2026-12-04T03:49:58.182702+00:00"
+        "excerpt": "First, a confession. I build the things that now do the work a person used to be paid to do. I know it, and I sit uncomfortably with it quite often. The AI assistant I built manages inboxes and calend",
+        "dwp_take": "An AI builder confessed to creating tools that automate work previously done by humans, specifically an AI system that manages email and calendar tasks. This matters to digital workplace pros because we're the ones implementing these systems and fielding the anxiety from staff who rightfully wonder if their role is next on the chopping block. The irony is thick here: someone building job-replacement tech feeling \"uncomfortable\" about it is basically the digital workplace equivalent of a cigarette company warning label, except the warning comes after the product ships.",
+        "date": "2026-12-05T11:25:39.975873+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Google Reveals AI Overviews and AI Mode Clicks: What It Means for Businesses",
-        "url": "https://www.techrepublic.com/article/news-google-ai-overviews-ai-mode-click-data/",
+        "title": "How to Audit Your Brand\u2019s AI Search Visibility: 7 Key Metrics",
+        "url": "https://www.techrepublic.com/article/how-to-audit-ai-search-visibility-7-key-metrics/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Google now reveals AI Overviews and AI Mode clicks. Experts from Ahrefs, Centium AI and Semrush explain what the new data means for businesses and SEO. The post Google Reveals AI Overviews and AI Mode",
-        "dwp_take": "Google is now showing businesses data on how often their content appears in AI Overviews and gets clicked from AI Mode results. This matters because digital workplace teams manage internal search, knowledge management, and content discoverability, so understanding how AI surfaces information directly impacts how employees find what they need. Here's the thing though: if your internal content strategy hasn't evolved past \"dump it in SharePoint and hope,\" this new visibility into AI-driven search won't save you, it'll just expose the problem faster.",
-        "date": "2026-12-04T03:50:02.244860+00:00"
+        "excerpt": "Learn how to audit your brand\u2019s AI search visibility with seven expert-backed metrics, practical measurement tips, and guidance on improving performance. The post How to Audit Your Brand\u2019s AI Search V",
+        "dwp_take": "TechRepublic published a guide on measuring how visible your brand is in AI search results using seven specific metrics. This matters because the digital workplace increasingly relies on AI-powered search to find information, so understanding your content's discoverability in these systems directly impacts how employees and customers actually find you. Here's the thing though: most organizations are still figuring out basic internal search, so auditing AI visibility feels like buying a yacht when you haven't learned to swim yet.",
+        "date": "2026-12-05T11:25:43.786656+00:00"
       },
       {
-        "title": "Claude Comes to Apple Watch: What Users Can Do From Their Wrist",
-        "url": "https://www.techrepublic.com/article/news-claude-apple-watch/",
+        "title": "Salesforce Plans Dec. 8 Rollout for AI Agent Registration",
+        "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Claude for Apple Watch lets users start or resume voice chats and approve connected actions. See what requires an iPhone and what IT teams should test. The post Claude Comes to Apple Watch: What Users",
-        "dwp_take": "Anthropic's Claude AI is now available on Apple Watch, letting users initiate voice conversations and approve actions straight from their wrist. This matters because every new device endpoint means another security surface to manage and yet another authentication point your IT team needs to think about during governance reviews. Look, I've been doing this for three decades and I still remember when we thought we'd finally gotten everyone off their BlackBerrys, so buckle up.",
-        "date": "2026-12-04T03:50:05.807365+00:00"
+        "excerpt": "Salesforce plans to open personal AI agent registration Dec. 8. See what IT admins should test before granting write access and how usage charges will work. The post Salesforce Plans Dec. 8 Rollout fo",
+        "dwp_take": "Salesforce is opening up personal AI agent registration on December 8th, which means users will soon be able to deploy custom AI agents within the platform. For digital workplace pros, this matters because it's going to create a whole new layer of governance headaches around access control, usage monitoring, and cost management that IT teams need to get ahead of now. Here's the thing: every time a vendor says \"personal AI agent,\" what they really mean is \"prepare for bill shock and shadow AI sprawl in your tenant.\"",
+        "date": "2026-12-05T11:25:47.642273+00:00"
       },
       {
-        "title": "Motorola Signature 27 India Launch: Pricing Leak, Specs and Availability",
-        "url": "https://www.techrepublic.com/article/news-motorola-signature-27-india-launch-price-specs-apac/",
+        "title": "Amazon Orders 120 Rocket Launches to Challenge Starlink",
+        "url": "https://www.techrepublic.com/article/news-amazon-leo-blue-origin-120-launches-starlink/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Motorola Signature 27 launches in India on Dec. 9. Explore its leaked \u20b91.2 lakh to \u20b91.3 lakh price, confirmed specs, availability, and flagship alternatives. The post Motorola Signature 27 India Launc",
-        "dwp_take": "Motorola is launching a new flagship phone in India on December 9th with a price tag between 1.2 and 1.3 lakh rupees. This matters to digital workplace folks because employee device strategy still hinges on understanding what flagship phones are landing in key markets and what people will actually want to use for work. Honestly, leaked pricing tells you more about market positioning than any focus group ever could, so if you're managing BYOD or device procurement in India, this is worth a quick scan.",
-        "date": "2026-12-04T03:50:09.590120+00:00"
+        "excerpt": "Amazon orders 120 Blue Origin launches to expand its Leo satellite network. See when they begin and what the deal means for Starlink users and businesses. The post Amazon Orders 120 Rocket Launches to",
+        "dwp_take": "Amazon just committed to 120 Blue Origin rocket launches to build out its Project Kuiper satellite internet network and directly compete with Starlink's low-earth orbit dominance. This matters to digital workplace folks because reliable satellite internet could finally solve connectivity gaps in remote work setups and rural offices where terrestrial networks have been laughably inadequate. Honestly, watching billionaires race to blanket the planet with satellites so your Zoom calls don't drop is either the future of work or the most expensive solution to a problem that should've been solved with better fiber infrastructure twenty years ago.",
+        "date": "2026-12-05T11:25:51.509086+00:00"
       },
       {
-        "title": "Facebook Messenger Comes to Apple CarPlay: How Chats and Calls Work",
-        "url": "https://www.techrepublic.com/article/news-facebook-messenger-apple-carplay/",
+        "title": "Googlebook\u2019s December Update Adds Network Drives and Easier Desktop Switching",
+        "url": "https://www.techrepublic.com/article/news-googlebook-december-update-smb-network-shares/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Facebook Messenger now works with Apple CarPlay. See how to find chats, make calls, and use Siri to hear or dictate messages from your car\u2019s dashboard. The post Facebook Messenger Comes to Apple CarPl",
-        "dwp_take": "Facebook Messenger integration with Apple CarPlay means employees can now access chats and make calls directly from their car dashboard using voice commands. For digital workplace pros, this is yet another endpoint to worry about in terms of security, compliance, and whether your employees are actually driving or typing out novel-length messages at a stoplight. Look, I've seen a lot of \"innovative\" ways to stay connected, and this one feels less like progress and more like someone at Meta asking \"but what if we made distracted driving slightly more convenient?\"",
-        "date": "2026-12-04T03:50:13.337904+00:00"
+        "excerpt": "Googlebook\u2019s December update adds SMB network shares, better virtual desks, and experimental Linux GPU acceleration. Here\u2019s what IT teams should test. The post Googlebook\u2019s December Update Adds Networ",
+        "dwp_take": "Googlebook just dropped network drive support and improved virtual desktop switching in their December update, which means your file sharing infrastructure got a little less painful. This matters because IT teams spend way too much time troubleshooting network access issues, and anything that smooths that path reduces tickets and keeps workers actually working instead of waiting. Linux GPU acceleration in experimental mode is the classic \"we're working on it\" move, which is fine, but I'm more interested in whether that SMB implementation actually solves real problems or just adds another layer for teams to configure and debug.",
+        "date": "2026-12-05T11:25:55.552364+00:00"
       }
     ]
   }
