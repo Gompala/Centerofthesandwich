@@ -1,119 +1,110 @@
 {
-  "generated": "2026-12-05T11:25:55.552469+00:00",
+  "generated": "2026-12-06T11:17:00.861545+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "TSMC to invest $100B more in US chip infrastructure",
-        "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
-        "source": "SiliconAngle",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Taiwan Semiconductor Manufacturing Co. today announced plans to invest an additional $100 billion in its U.S. operations. Chief Executive C.C. Wei detailed the initiative during a groundbreaking cerem",
-        "dwp_take": "TSMC is plowing another $100 billion into US chip manufacturing, expanding their Arizona operations with a fifth fabrication plant on a massive 2,000-acre campus. For digital workplace folks, this means your organization's supply chain just got more resilient and potentially less hostage to geopolitical drama. Here's the thing though: all those shiny new fabs still need humans to design, build, and maintain them, so if you're not thinking about how to attract and retain talent in Phoenix right now, your competitors already are.",
-        "date": "2026-12-05T11:25:10.758082+00:00"
+        "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "dwp_take": "OpenAI and Anthropic just told us that newly discovered holes in cryptography aren't something to panic about right now, despite federal agencies getting nervous about the findings. This matters because if the encryption protecting your company's data, communications, and AI systems gets compromised, your digital workplace becomes a liability waiting to happen. The real tell here is that two competing AI companies had to issue a joint statement to calm the room, which is basically corporate speak for \"we're watching this closely and you should too.\"",
+        "date": "2026-12-06T11:16:17.645121+00:00"
       },
       {
-        "title": "F5 to acquire AI agent security specialist Zenity for $700M",
-        "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+        "title": "AWS and the economics of expertise",
+        "url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about ",
-        "dwp_take": "F5 is dropping $700 million to buy Zenity, a company that stops AI agents from going rogue with your business data. This matters because enterprises are deploying AI agents everywhere without really knowing how to keep them from leaking confidential information or making unauthorized decisions. Honestly, the fact that this security layer needs to exist at all tells you everything you need to know about how fast we've shipped AI into production without thinking through the guardrails first.",
-        "date": "2026-12-05T11:25:14.469947+00:00"
+        "excerpt": "Artificial intelligence agents are a new kind of computing element \u2013 adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them ",
+        "dwp_take": "AWS is basically saying that AI agents work great for narrow tasks but fall apart when you try to orchestrate them across messy, real-world business processes. This matters to digital workplace pros because we're the ones stuck explaining to executives why their shiny AI agent pilot won't magically fix their broken interdepartmental workflows. After 30 years, I can tell you that throwing new tech at coordination problems is the digital workplace equivalent of using a hammer for every tool, and infrastructure gaps are just another way of saying \"we didn't think this through.\"",
+        "date": "2026-12-06T11:16:22.491633+00:00"
       },
       {
-        "title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
-        "url": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
+        "title": "Cloud 2.0 builds AI primitives as agents become developers",
+        "url": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Among the clearest AWS re:Invent takeaways this year: Agents have replaced human developers as the cloud\u2019s most important new customers. Enterprises, however, won\u2019t turn those agents loose until they ",
-        "dwp_take": "AWS is positioning AI agents as the next major customer segment for cloud services, but only if enterprises can verify these agents won't go rogue. This matters because digital workplace leaders need to understand that security and auditability aren't nice-to-haves anymore, they're the gatekeepers to actual AI adoption. Here's the thing though: we've heard \"provable security\" promises before, and enterprises will still demand three layers of human oversight because nobody wants to explain a runaway AI agent to the board.",
-        "date": "2026-12-05T11:25:18.325553+00:00"
+        "excerpt": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Ama",
+        "dwp_take": "Cloud providers are now building foundational AI tools that let AI agents operate like developers, automating infrastructure and application work at a pace that makes human developers look like they're working in molasses. This matters because your workplace tech stack is about to get a lot more autonomous, which means IT teams need to figure out governance and security fast or risk losing control of their own systems. The irony is that we spent thirty years teaching people to code, and now the cloud companies are teaching machines to do it better\u2014welcome to the future where your Slack bot is probably outdeploying your senior engineer.",
+        "date": "2026-12-06T11:16:26.530708+00:00"
       },
       {
-        "title": "Agentic coding outruns the processes meant to govern it",
-        "url": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
+        "title": "Cloud cost management turns into a GPU capacity problem",
+        "url": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Agentic coding is flooding enterprise pipelines with machine-written software faster than decades-old governance processes can absorb it. For banks, federal agencies and other regulated organizations,",
-        "dwp_take": "AI coding agents are churning out software so fast that traditional code review and governance workflows can't keep up, leaving enterprises scrambling to figure out where to put the brakes. For digital workplace leaders, this matters because when development speed outpaces quality controls, you end up with security gaps, compliance nightmares, and unstable systems that actually slow down productivity in the long run. Here's the thing: speed without governance is just a faster way to break things, and I've seen enough \"move fast and fix it later\" disasters to know that philosophy works great until it doesn't, usually around 3am on a Sunday.",
-        "date": "2026-12-05T11:25:22.264729+00:00"
+        "excerpt": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificial intelligence has turned it into a high-stakes wager, as companies sign multiyear deals for graphic",
+        "dwp_take": "Companies are locking into multi-year GPU and AI token deals while the technology landscape shifts every few months, turning cloud cost management from a straightforward optimization game into a crystal ball exercise. This matters because your finance and IT teams are now making bet-the-farm decisions on infrastructure that might be obsolete before the ink dries on the contract. Here's the kicker: we went from \"turn off that dev server\" to \"did we just commit $5 million to the wrong AI model,\" and honestly, your CFO's stress levels have never been higher.",
+        "date": "2026-12-06T11:16:30.463009+00:00"
       }
     ],
     "tools-tech": [],
     "digital-culture": [
       {
-        "title": "Job hopping used to be the best way to get a raise. Now workers are trying this instead",
-        "url": "https://www.fastcompany.com/91653403/job-hopping-used-to-be-the-best-way-to-get-a-raise-now-workers-are-trying-this-instead?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Offices are finally half full again. Workers are using them in a way employers didn\u2019t expect",
+        "url": "https://www.fastcompany.com/91653390/offices-are-finally-half-full-again-workers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Switching jobs has long been one of the most straightforward ways to earn more. But in the current labor market, Americans eager for a pay bump may be resorting to a less appealing strategy: working l",
-        "dwp_take": "Workers are trading job switches for overtime because the labor market has cooled and cost of living keeps climbing. This matters because it signals a shift in how people think about compensation and career moves, which affects recruitment, retention, and workplace culture strategies. Here's the kicker: companies are essentially getting a raise themselves by extracting more hours instead of competing for talent, which is a short-term win that usually creates long-term problems.",
-        "date": "2026-12-05T11:25:28.268454+00:00"
+        "excerpt": "Employers who\u2019ve required staff to spend more in-person time at work may have generated some employee unhappiness over reduced flexibility, but they\u2019ve also attained considerable results from the effo",
+        "dwp_take": "Offices have hit 50% occupancy again, and companies are redesigning them for collaborative work instead of assigned desks. This matters because it means the digital workplace strategy now has to account for a genuinely hybrid workforce with different spatial needs, not just remote workers who occasionally show up. The real plot twist here is that forcing people back to the office accidentally created the flexible workspace model everyone was theoretically supposed to want all along.",
+        "date": "2026-12-06T11:16:36.014522+00:00"
       },
       {
-        "title": "A new study provides hope for people like Chris Hemsworth (and me) who may have a genetic predisposition for Alzheimer\u2019s",
-        "url": "https://www.fastcompany.com/91653155/new-study-provides-hope-people-like-chris-hemsworth-me-who-may-have-genetic-predisposition-alzheimers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Plan for seasonality as a solopreneur",
+        "url": "https://www.fastcompany.com/91649275/plan-for-seasonality-solopreneur?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "In 2022, Chris Hemsworth featured in Limitless, a docuseries intended to show how to live a healthier, happier life. In 2025, he featured in A Road Trip to Remember, a documentary about his father\u2019s e",
-        "dwp_take": "Researchers are finding new hope for people genetically predisposed to Alzheimer's, with celebrities like Chris Hemsworth bringing attention to preventative strategies after his father's diagnosis. For digital workplace leaders, this matters because cognitive health directly impacts productivity, and understanding genetic risks helps us build more compassionate wellness programs that actually address employee concerns instead of generic step-counting challenges. Here's the thing: if your wellness initiative doesn't mention brain health alongside fitness, you're already behind, and frankly, most corporate wellness programs are still stuck in 2015.",
-        "date": "2026-12-05T11:25:32.107305+00:00"
+        "excerpt": "My first January as a full-time solopreneur, I panicked. My client work, which had been mostly steady for months, suddenly dried up. Now I\u2019ve learned: January is my lowest-earning month every year. My",
+        "dwp_take": "A solopreneur discovered that January consistently tanks their income because clients are on holiday recovery and budget planning mode. This matters because remote workers and digital workplace folks increasingly cobble together freelance income, so understanding your revenue cycles beats panic every time. The real lesson here is that seasonal dips aren't failures\u2014they're just your business's rhythm, and treating them like a predictable feature instead of a bug saves both your bank account and your sanity.",
+        "date": "2026-12-06T11:16:39.739018+00:00"
       },
       {
-        "title": "Burnout isn\u2019t your fault. But these beliefs are probably making it worse",
-        "url": "https://www.fastcompany.com/91647335/burnout-isnt-your-fault-but-these-beliefs-are-probably-exacerbating-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
+        "title": "Jensen Huang\u2019s Story Keeps Changing",
+        "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+        "source": "Wired",
         "category": "digital-culture",
-        "excerpt": "You\u2019re about to finish your workday. You close your tabs and slide your water bottle into your gym bag. Then a Slack notification pings. A colleague needs help: \u201cTomorrow\u2019s deadline is impossible; can",
-        "dwp_take": "A Fast Company piece argues that burnout stems partly from the beliefs we hold about work, not just workload itself, and that recognizing these unhelpful mental patterns is the first step to managing exhaustion. This matters because digital workplace leaders often blame individuals for burnout when the real culprit is a toxic culture that rewards availability and punishes boundaries. Here's the thing though: knowing your beliefs are trash doesn't fix anything if your company fires people who leave at five o'clock.",
-        "date": "2026-12-05T11:25:35.991692+00:00"
-      },
-      {
-        "title": "I build the AI that replaces people\u2019s jobs. Here\u2019s what I\u2019d tell people worried about theirs",
-        "url": "https://www.fastcompany.com/91631308/i-build-the-ai-that-replaces-peoples-jobs-and-heres-what-id-tell-people-worried-about-theirs-technology-ai-unemployment?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "First, a confession. I build the things that now do the work a person used to be paid to do. I know it, and I sit uncomfortably with it quite often. The AI assistant I built manages inboxes and calend",
-        "dwp_take": "An AI builder confessed to creating tools that automate work previously done by humans, specifically an AI system that manages email and calendar tasks. This matters to digital workplace pros because we're the ones implementing these systems and fielding the anxiety from staff who rightfully wonder if their role is next on the chopping block. The irony is thick here: someone building job-replacement tech feeling \"uncomfortable\" about it is basically the digital workplace equivalent of a cigarette company warning label, except the warning comes after the product ships.",
-        "date": "2026-12-05T11:25:39.975873+00:00"
+        "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+        "dwp_take": "Jensen Huang went before US senators and had to spend three hours defending himself against accusations that he's either being deliberately misleading or genuinely clueless about his own company's business practices. This matters to digital workplace folks because it's a reminder that even the most powerful tech leaders can find themselves in the hot seat when their public statements don't line up with reality, which is exactly the kind of credibility problem that tanks internal communications and employee trust. Here's the thing: if you can't keep your story straight in front of Congress, your all-hands meeting isn't going to sell it either.",
+        "date": "2026-12-06T11:16:45.181632+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "How to Audit Your Brand\u2019s AI Search Visibility: 7 Key Metrics",
-        "url": "https://www.techrepublic.com/article/how-to-audit-ai-search-visibility-7-key-metrics/",
+        "title": "Google Translate vs. AirPods Live Translation: Do You Really Need New Earbuds?",
+        "url": "https://www.techrepublic.com/article/news-google-translate-vs-airpods-live-translation/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Learn how to audit your brand\u2019s AI search visibility with seven expert-backed metrics, practical measurement tips, and guidance on improving performance. The post How to Audit Your Brand\u2019s AI Search V",
-        "dwp_take": "TechRepublic published a guide on measuring how visible your brand is in AI search results using seven specific metrics. This matters because the digital workplace increasingly relies on AI-powered search to find information, so understanding your content's discoverability in these systems directly impacts how employees and customers actually find you. Here's the thing though: most organizations are still figuring out basic internal search, so auditing AI visibility feels like buying a yacht when you haven't learned to swim yet.",
-        "date": "2026-12-05T11:25:43.786656+00:00"
+        "excerpt": "Google Translate works with the headphones you already own. See how it compares with AirPods Live Translation for travel, work, and two-way conversations. The post Google Translate vs. AirPods Live Tr",
+        "dwp_take": "Google Translate now offers real-time translation through your existing headphones, putting it in direct competition with Apple's new AirPods Live Translation feature. For distributed teams dealing with multilingual collaboration, this matters because real-time translation removes friction from daily communication and makes global hiring less logistically painful. Honestly, the real winner here is anyone who's tired of watching translation features get bundled into expensive new hardware when the software does most of the heavy lifting anyway.",
+        "date": "2026-12-06T11:16:49.191690+00:00"
       },
       {
-        "title": "Salesforce Plans Dec. 8 Rollout for AI Agent Registration",
-        "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/",
+        "title": "OpenAI Aborts Plan to Ditch Grok Build Following Cursor\u2019s Acquisition",
+        "url": "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Salesforce plans to open personal AI agent registration Dec. 8. See what IT admins should test before granting write access and how usage charges will work. The post Salesforce Plans Dec. 8 Rollout fo",
-        "dwp_take": "Salesforce is opening up personal AI agent registration on December 8th, which means users will soon be able to deploy custom AI agents within the platform. For digital workplace pros, this matters because it's going to create a whole new layer of governance headaches around access control, usage monitoring, and cost management that IT teams need to get ahead of now. Here's the thing: every time a vendor says \"personal AI agent,\" what they really mean is \"prepare for bill shock and shadow AI sprawl in your tenant.\"",
-        "date": "2026-12-05T11:25:47.642273+00:00"
+        "excerpt": "OpenAI will keep its models in Grok Build, formerly Cursor. See which GPT-6 models are listed, who can use them, and how third-party billing works. The post OpenAI Aborts Plan to Ditch Grok Build Foll",
+        "dwp_take": "OpenAI reversed course on dropping Grok Build after acquiring Cursor, deciding instead to maintain the tool and keep their models integrated into it. This matters because your employees are probably already using Cursor for coding tasks, and now you need to understand how OpenAI model access and third-party billing actually work in this new setup. After 30 years watching tech companies flip-flop on acquisitions, I've learned that \"we're keeping the product\" usually means \"we're still figuring out the billing model.\"",
+        "date": "2026-12-06T11:16:53.086076+00:00"
       },
       {
-        "title": "Amazon Orders 120 Rocket Launches to Challenge Starlink",
-        "url": "https://www.techrepublic.com/article/news-amazon-leo-blue-origin-120-launches-starlink/",
+        "title": "MiniMax M4 Costs Less per Output Token: What IT Should Check",
+        "url": "https://www.techrepublic.com/article/news-minimax-m4-huawei-chips-apac-china/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Amazon orders 120 Blue Origin launches to expand its Leo satellite network. See when they begin and what the deal means for Starlink users and businesses. The post Amazon Orders 120 Rocket Launches to",
-        "dwp_take": "Amazon just committed to 120 Blue Origin rocket launches to build out its Project Kuiper satellite internet network and directly compete with Starlink's low-earth orbit dominance. This matters to digital workplace folks because reliable satellite internet could finally solve connectivity gaps in remote work setups and rural offices where terrestrial networks have been laughably inadequate. Honestly, watching billionaires race to blanket the planet with satellites so your Zoom calls don't drop is either the future of work or the most expensive solution to a problem that should've been solved with better fiber infrastructure twenty years ago.",
-        "date": "2026-12-05T11:25:51.509086+00:00"
+        "excerpt": "MiniMax M4 runs on Huawei chips and costs $3.10 per million output tokens. See what IT teams should test for cost, latency, and deployment before a pilot. The post MiniMax M4 Costs Less per Output Tok",
+        "dwp_take": "MiniMax M4 is a new language model running on Huawei hardware that costs significantly less per token than competing options, forcing IT teams to actually do their homework on cost, speed, and deployment feasibility before jumping in. This matters because every dollar saved on AI inference adds up fast when you're running this stuff at scale across your organization, and cheaper doesn't always mean better for your specific use case. Here's the thing though: just because something costs $3.10 instead of $5 per million tokens doesn't mean it's worth the headache of evaluating a new vendor, especially when you've already got relationships and integrations baked in elsewhere.",
+        "date": "2026-12-06T11:16:57.265473+00:00"
       },
       {
-        "title": "Googlebook\u2019s December Update Adds Network Drives and Easier Desktop Switching",
-        "url": "https://www.techrepublic.com/article/news-googlebook-december-update-smb-network-shares/",
+        "title": "Holiday Job Scams: How IT and HR Can Help Verify Offers",
+        "url": "https://www.techrepublic.com/article/news-holiday-job-scams-verify-offers/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Googlebook\u2019s December update adds SMB network shares, better virtual desks, and experimental Linux GPU acceleration. Here\u2019s what IT teams should test. The post Googlebook\u2019s December Update Adds Networ",
-        "dwp_take": "Googlebook just dropped network drive support and improved virtual desktop switching in their December update, which means your file sharing infrastructure got a little less painful. This matters because IT teams spend way too much time troubleshooting network access issues, and anything that smooths that path reduces tickets and keeps workers actually working instead of waiting. Linux GPU acceleration in experimental mode is the classic \"we're working on it\" move, which is fine, but I'm more interested in whether that SMB implementation actually solves real problems or just adds another layer for teams to configure and debug.",
-        "date": "2026-12-05T11:25:55.552364+00:00"
+        "excerpt": "Holiday job scams can turn fake offers into identity theft. See how IT and HR can help candidates verify recruiters and report suspicious onboarding sites. The post Holiday Job Scams: How IT and HR Ca",
+        "dwp_take": "Job scammers are using fake offers to steal personal data during hiring season, and IT and HR teams need to work together to help candidates spot and report these schemes. This matters because fake onboarding sites can compromise both candidate information and your company's security infrastructure if someone slips through the cracks. Here's the thing though: if your IT and HR teams aren't already talking to each other about security, a holiday scam article probably won't fix that problem.",
+        "date": "2026-12-06T11:17:00.861445+00:00"
       }
     ]
   }
