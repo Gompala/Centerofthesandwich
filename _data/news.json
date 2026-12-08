@@ -1,119 +1,156 @@
 {
-  "generated": "2026-12-07T12:31:55.631068+00:00",
+  "generated": "2026-12-08T13:53:24.695901+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
-        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
-        "dwp_take": "Pangram's CEO is basically admitting that his company's AI detector isn't some magic bullet for spotting generated content, which is fair because no tool ever is. This matters because plenty of organizations are betting these detectors will solve their content authenticity problems in the digital workplace, from monitoring employee communications to vetting user-generated content. The real takeaway: if you're relying on any single AI detector to keep your workplace clean, you're already behind, and you need a human in the loop who actually knows what they're looking at.",
-        "date": "2026-12-07T12:31:09.625401+00:00"
+        "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+        "dwp_take": "Instinct and DoorDash partnered to let AI agents autonomously order and arrange food deliveries on your behalf. This matters to digital workplace pros because it signals how AI is creeping into every workflow touchpoint, including the ones nobody asked for yet. Look, I've seen 30 years of \"productivity tools\" that mainly distract us from actual work, and an AI that orders my lunch without asking feels like we've finally jumped the shark into the land of solutions searching for problems.",
+        "date": "2026-12-08T13:52:21.624421+00:00"
       },
       {
-        "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
-        "url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
-        "source": "SiliconAngle",
+        "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "The U.S. National Security Agency is mulling the possibility of imposing strict controls on artificial intelligence frontier labs\u2019 research into cryptography standards amid rising concerns that advanc",
-        "dwp_take": "The NSA is asking AI labs to pump the brakes on AI-powered encryption research because they're worried advanced AI models might eventually crack current encryption standards. This matters to digital workplace pros because if encryption gets compromised, every secure communication tool you rely on (email, file sharing, chat) becomes a liability. Here's the irony: we're asking the smartest people in the room to stop thinking about the problem that might actually need their brains the most.",
-        "date": "2026-12-07T12:31:13.981714+00:00"
+        "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "dwp_take": "Nvidia quietly negotiated with Beijing to let Chinese AI labs access technology that was supposed to be restricted under US export controls, which apparently helped DeepSeek develop competitive large language models. This matters because digital workplace pros rely on AI tools that compete globally, and when export rules get quietly rewritten behind closed doors, it destabilizes the entire ecosystem and makes it harder to plan tech strategy. Here's the thing: if the world's biggest chip company can't be trusted to follow the rules it publicly agreed to, why should anyone trust their AI roadmaps or security commitments?",
+        "date": "2026-12-08T13:52:25.631281+00:00"
       },
       {
-        "title": "F5 to acquire AI agent security specialist Zenity for $700M",
-        "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+        "title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+        "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about ",
-        "dwp_take": "F5 is dropping $700 million to buy Zenity, an AI security startup focused on keeping AI agents from going rogue with your company data. This matters because as enterprises rush to deploy AI agents in their workflows, the security gap around these systems is becoming a real liability that IT leaders can't ignore anymore. The $200 million premium price tag tells you everything you need to know: everyone's suddenly terrified of what happens when an AI agent decides your customer database looks interesting.",
-        "date": "2026-12-07T12:31:17.761416+00:00"
+        "excerpt": "If artificial intelligence and quantum computing are ever going to fulfill their immense potential, the world is going to need a load more lasers, and that means the industry can\u2019t keep building them ",
+        "dwp_take": "Beacon Photonics just scored $20 million to industrialize chip-scale laser manufacturing for AI and quantum computing applications. This matters because the hardware underpinning your future digital workplace (think faster processing, better security, actual quantum computing) depends on scaling manufacturing beyond hand-assembly. Look, I've watched enough startups chase shiny tech problems to know this is real infrastructure work, not vaporware, though whether they execute beats whether they raised the cash every single time.",
+        "date": "2026-12-08T13:52:30.528549+00:00"
       },
       {
-        "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-        "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+        "title": "HERE launches app store to bring asset managers\u2019 AI into their everyday applications",
+        "url": "https://siliconangle.com/2026/12/08/here-launches-app-store-to-bring-asset-managers-ai-into-their-everyday-applications/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "A pair of reports about Nvidia Corp. and OpenAI Group PBC set off a broad selloff in tech stocks today. The chipmaker\u2019s shares dropped almost 8% after sources told Semafor that it will \u201clikely\u201d miss a",
-        "dwp_take": "Nvidia's stock tanked nearly 8% after missing a regulatory deadline, triggering a broader tech selloff that caught everyone's attention. This matters to digital workplace folks because AI infrastructure costs and vendor stability directly impact your organization's ability to implement or scale AI tools and services. Here's the thing: everyone's been treating AI adoption like it's inevitable and free, but when the companies building the foundation start stumbling, those budget conversations get real uncomfortable real fast.",
-        "date": "2026-12-07T12:31:21.439070+00:00"
+        "excerpt": "Enterprise browser company HERE Enterprise Inc. today announced the launch of HERE for Capital Markets, a new app store for asset managers and hedge funds that brings their existing artificial intelli",
+        "dwp_take": "HERE Enterprise launched an app store specifically designed for asset managers and hedge funds to integrate their existing AI tools directly into everyday work applications. This matters because digital workplace pros are constantly battling the same problem: employees have powerful tools scattered everywhere, and nobody actually uses them because they're not where people work. HERE's bet is that if you put AI in front of people's faces inside the apps they already open every morning, adoption might actually happen instead of becoming another abandoned enterprise solution gathering dust.",
+        "date": "2026-12-08T13:52:34.293933+00:00"
       }
     ],
-    "tools-tech": [],
+    "tools-tech": [
+      {
+        "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas \u2013 with one request",
+        "url": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "He specifically said, \u2018I expect everybody to relax over the holidays. Including me.\u2019",
+        "dwp_take": "Linus Torvalds is pushing out Linux 7.4 before the holidays and explicitly asking the community to actually take time off instead of obsessing over it. This matters because it's a rare moment when a tech leader is openly pushing back against the always-on culture that's infected most workplaces, digital or otherwise. The irony is thick here: the guy who built the infrastructure most of us depend on is basically saying \"chill out,\" while half the people reading this are already mentally drafting their holiday Slack messages.",
+        "date": "2026-12-08T13:52:38.265085+00:00"
+      },
+      {
+        "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+        "url": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "Poor AI implementation could prompt a \u2018Gen Zexit\u2019 from the workforce. The solution? Try solving real problems for them.",
+        "dwp_take": "A new survey found that 58% of Gen Z frontline workers are planning to leave their jobs because of frustration with poorly implemented AI tools. This matters because frontline workers are already stretched thin and dealing with high turnover, so losing more people to bad technology adoption is a business problem that compounds fast. Here's the thing: companies keep bolting AI onto existing workflows without asking frontline workers what actually breaks their day, then act shocked when people vote with their feet instead of their enthusiasm.",
+        "date": "2026-12-08T13:52:42.079908+00:00"
+      },
+      {
+        "title": "AI just got way better at remote work \u2013 but don\u2019t freak out yet, CAIS researcher says",
+        "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
+        "dwp_take": "AI tools are getting noticeably better at handling remote work tasks, expanding beyond basic automation into more complex work scenarios. This matters because digital workplace leaders need to understand what's actually changing in their tech stacks and how to position their teams accordingly, rather than just reacting to headlines. The researcher's \"don't panic yet\" message is refreshing, though let's be honest: the real question isn't whether AI can do the work, it's whether your organization is ready to have hard conversations about what humans should actually be doing instead.",
+        "date": "2026-12-08T13:52:45.875322+00:00"
+      },
+      {
+        "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims \u2013 try it for yourself",
+        "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here\u2019s how to have GPTZero\u2019s Chrome tool scan content as you scroll.",
+        "dwp_take": "GPTZero claims that nearly half of all LinkedIn posts are now AI-generated, and they've released a Chrome extension that lets you detect bot-written content as you browse. This matters because if your digital workplace relies on LinkedIn for recruiting, thought leadership, or internal communications, you're potentially wading through a sea of algorithmic slop masquerading as human insight. Honestly, this explains why LinkedIn feels like reading a wall of motivational posters written by a malfunctioning autocomplete function these days.",
+        "date": "2026-12-08T13:52:49.595791+00:00"
+      }
+    ],
     "digital-culture": [
       {
-        "title": "By shrugging at Jensen Huang\u2019s return to Nvidia, Corporate America contributes to eroding trust",
-        "url": "https://www.fastcompany.com/91651959/by-shrugging-at-jensen-huangs-return-to-nvidia-corporate-america-contributes-to-eroding-trust?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "What teaching children to swim taught Shutterfly CEO Emily Whittaker about leadership",
+        "url": "https://www.fastcompany.com/91650489/what-teaching-children-to-swim-taught-shutterfly-ceo-emily-whittaker-about-leadership-leadership-ceo-advice?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Hello and welcome to Modern CEO! I\u2019m Stephanie Mehta, CEO and chief content officer of Mansueto Ventures. Each week this newsletter explores inclusive approaches to leadership drawn from conversations",
-        "dwp_take": "Jensen Huang returned to Nvidia after a brief absence and corporate America basically yawned about it. This matters because when leaders vanish and reappear without transparency, it signals to employees that the rules are different for executives than everyone else, which absolutely tanks internal trust. After thirty years watching this play out, I can tell you that nothing screams \"our values are negotiable\" quite like a CEO's mysterious sabbatical that nobody discusses.",
-        "date": "2026-12-07T12:31:27.744485+00:00"
+        "excerpt": "The first swimming lessons I taught took place on grass. I was a teenager working at Great Falls Swim & Tennis Club in Virginia, where I started as a lifeguard at 14 and became an assistant swim coach",
+        "dwp_take": "Shutterfly's CEO drew leadership lessons from her teenage experience teaching reluctant kids to swim, learning how to work with people who actively resist what you're trying to teach them. This matters because digital workplace leaders constantly face adoption resistance, whether it's new collaboration tools, processes, or ways of working that employees would rather avoid. Here's the thing though: most leadership articles gloss over the hard truth that some people will never want what you're selling, and that's actually fine if you focus on the ones who do.",
+        "date": "2026-12-08T13:52:53.612788+00:00"
       },
       {
-        "title": "AI can do more than make people more productive. It can turn workers into owners",
-        "url": "https://www.fastcompany.com/91631727/ai-can-do-more-than-make-people-more-productive-it-can-turn-workers-into-owners-technology-ai-employee-ownership?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "What decades of science reveal about the sources of happiness and unhappiness at work",
+        "url": "https://www.fastcompany.com/91648475/happiness-unhappiness-at-work-sources-science?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "The debate about AI and work tends to focus on one question: How many jobs will AI eliminate? There\u2019s no doubt artificial intelligence will change the way we work. But job loss is not the only possibl",
-        "dwp_take": "Fast Company is arguing that AI's real opportunity isn't just about keeping people employed, but structuring it so workers actually own a piece of the value that AI creates rather than just becoming more efficient cogs in someone else's machine. This matters because every digital workplace strategy built around \"AI-augmented productivity\" is basically a wealth transfer play if workers don't participate in the gains. Look, I've watched enough tech cycles to know that whoever frames the narrative around new tools usually wins, and right now we're letting \"efficiency\" do all the talking while ownership stays locked in the executive suite.",
-        "date": "2026-12-07T12:31:31.790404+00:00"
+        "excerpt": "There is a big industry focused on monitoring and improving employee well-being, most notably employee engagement. Such outcomes fall under the broad umbrella of happiness, or pleasant experiences and",
+        "dwp_take": "Fast Company looked at decades of research on what actually makes people happy or miserable at work, finding that the science doesn't match what most companies are doing about it. This matters because we're drowning in engagement surveys and chief happiness officers while ignoring what the research actually says works. Here's my take: if your company spent half as much money on fixing broken processes and unclear expectations as it does on happiness consultants, you'd probably have actual happy employees instead of just better survey scores.",
+        "date": "2026-12-08T13:52:57.451349+00:00"
       },
       {
-        "title": "Nearly half of dementia cases may be preventable. These 4 everyday habits protect against cognitive decline",
-        "url": "https://www.fastcompany.com/91653414/dementia-daily-habits-protect-cognitive-decline?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "What Hillary Clinton believes is \u2018hobbling the economy\u2019",
+        "url": "https://www.fastcompany.com/91654373/what-hillary-clinton-believes-is-hobbling-the-economy?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Keeping your brain healthy as you age doesn\u2019t require a radical overhaul. Instead, according to experts, it starts with how you sleep, how much you move, and basic everyday habits. JoAnn Manson, a pro",
-        "dwp_take": "Researchers at Harvard found that nearly half of dementia cases could be prevented through four basic lifestyle habits: good sleep, regular movement, social connection, and cognitive engagement. This matters to digital workplace folks because we spend eight hours a day staring at screens, often sacrificing sleep and movement for Slack notifications and back-to-back video calls. Here's the kicker: the best productivity hack isn't another collaboration tool or AI assistant, it's actually closing your laptop at a decent hour and going for a walk.",
-        "date": "2026-12-07T12:31:35.337904+00:00"
+        "excerpt": "We\u2019re in the midst of a childcare crisis: In 2024, the average cost of childcare in the US was over $13,000, a 29% increase since 2020. And according to a 2025 poll, about three-quarters of adults in ",
+        "dwp_take": "Hillary Clinton argued that America's childcare crisis, with average costs exceeding $13,000 annually and rising 29% since 2020, is a drag on economic productivity. For digital workplace leaders, this hits differently because remote and hybrid work promised flexibility, but it only works if people can actually afford childcare. Here's the thing: you can offer unlimited WFH days, but if your talent is hemorrhaging money on daycare or leaving the workforce entirely, your brilliant collaboration platform isn't solving the real problem.",
+        "date": "2026-12-08T13:53:01.302573+00:00"
       },
       {
-        "title": "Singles are turning to LinkedIn to verify their dates are real",
-        "url": "https://www.fastcompany.com/91651585/singles-are-turning-to-linkedin-to-verify-their-dates-are-real?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
+        "title": "Hinge\u2019s CEO Wants You to Get Offline",
+        "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+        "source": "Wired",
         "category": "digital-culture",
-        "excerpt": "Dating-app fatigue may be pushing singles towards an unlikely place to find love: LinkedIn. That might sound like a networking etiquette nightmare, but according to a new report from resume-building p",
-        "dwp_take": "People are using LinkedIn to initiate romantic connections, with 22% of surveyed US employees admitting they've sent or received flirtatious LinkedIn messages and 12% actually forming relationships through the platform. This matters because it reveals how professional networks are becoming de facto dating pools, which means your workplace collaboration tools and social boundaries are blurring in ways your IT and HR teams probably aren't prepared for. Look, LinkedIn was designed so you could stalk your ex's new job, not find your next spouse, but honestly this is just people being practical: at least you know their employment status is real.",
-        "date": "2026-12-07T12:31:39.481271+00:00"
+        "excerpt": "Jackie Jantos runs one of few dating apps still in growth mode. In this week\u2019s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+        "dwp_take": "Hinge's CEO is basically telling users that her own product works best when you actually leave it and meet people in person. This matters because it's a rare moment of honesty in tech: the person running the revenue engine admits the tool isn't the whole solution and never should be. It's refreshing to hear someone say \"our app is just a bridge, not the destination\" instead of promising that AI will solve loneliness or that more engagement time equals better outcomes.",
+        "date": "2026-12-08T13:53:09.016611+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "HONOR Magic9 Pro Max vs iPhone 18 Pro Max: Dual 200MP Cameras Take On Apple\u2019s Video Tools",
-        "url": "https://www.techrepublic.com/article/news-honor-magic9-vs-iphone-18-pro-apac-malaysia/",
+        "title": "Apple\u2019s App Store Idea: iPhone Apps Could Come With AI Agents",
+        "url": "https://www.techrepublic.com/article/news-apple-app-store-ai-agents/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "HONOR brings two 200MP cameras, ARRI filmmaking tools, and a nearly $240 price advantage in Malaysia to its challenge against Apple\u2019s flagship. The post HONOR Magic9 Pro Max vs iPhone 18 Pro Max: Dual",
-        "dwp_take": "HONOR's new Magic9 Pro Max is undercutting Apple's iPhone 18 Pro Max by nearly $240 while packing dual 200MP cameras and professional ARRI filmmaking software. For digital workplace professionals creating video content on mobile devices, this pricing and feature gap matters because it democratizes access to broadcast-quality tools that were previously iPhone-exclusive territory. Here's the thing though: spec sheets don't win wars, ecosystems do, and Apple's still got most of us locked in pretty tight.",
-        "date": "2026-12-07T12:31:43.404129+00:00"
+        "excerpt": "Apple has reportedly discussed an App Store for AI agents. Here\u2019s how app downloads could change and what IT teams should check on managed iPhones. The post Apple\u2019s App Store Idea: iPhone Apps Could C",
+        "dwp_take": "Apple is reportedly planning an App Store dedicated to AI agents that could run on iPhones, potentially changing how mobile apps get distributed and managed. For digital workplace leaders, this matters because it signals that AI companions will soon be as common as email clients, forcing IT teams to rethink mobile device management, security policies, and what \"app governance\" actually means in 2025. Here's the thing though: we barely have AI governance figured out in enterprises right now, and Apple wants to sell us an entire store full of them like it's no big deal.",
+        "date": "2026-12-08T13:53:13.124574+00:00"
       },
       {
-        "title": "8 Best Brainstorming Tools for Teams in 2026",
-        "url": "https://www.techrepublic.com/article/best-brainstorming-tools/",
+        "title": "OpenAI Cuts ChatGPT Enterprise Usage Costs by 50% for California Agencies",
+        "url": "https://www.techrepublic.com/article/news-california-chatgpt-enterprise-usage-discount/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Compare the best brainstorming tools, including Miro, Mural, and ClickUp. Explore AI features, collaboration, costs, and project workflows. The post 8 Best Brainstorming Tools for Teams in 2026 appear",
-        "dwp_take": "TechRepublic rounded up eight brainstorming tools for 2026, highlighting platforms like Miro, Mural, and ClickUp while comparing their AI features, collaboration capabilities, pricing, and workflow integration. For digital workplace leaders, knowing which tools actually stick with teams matters because brainstorming software adoption is notoriously low, so picking the wrong platform wastes budget and kills creative momentum. Here's my take: most teams don't need eight tools to brainstorm, they need better leadership that actually uses the one they've got.",
-        "date": "2026-12-07T12:31:47.275665+00:00"
+        "excerpt": "Eligible California agencies get 50% off ChatGPT Enterprise usage and pay no monthly per-user fee. See how the offer compares with California\u2019s Claude deal. The post OpenAI Cuts ChatGPT Enterprise Usa",
+        "dwp_take": "OpenAI just slashed ChatGPT Enterprise costs in half for California government agencies and eliminated monthly per-user fees, putting pressure on competitors like Anthropic who already cut deals with the state. This matters because public sector digital workplace teams are finally getting leverage to negotiate AI pricing, which means your enterprise AI budgets might actually be defensible now instead of a blank check to Silicon Valley. Honestly, it's refreshing to see these vendors compete on price rather than just hyperbole, though I'd still read the fine print on what \"eligible\" actually means before you celebrate.",
+        "date": "2026-12-08T13:53:17.118990+00:00"
       },
       {
-        "title": "MiniMax M4 Costs Less per Output Token: What IT Should Check",
-        "url": "https://www.techrepublic.com/article/news-minimax-m4-huawei-chips-apac-china/",
+        "title": "Some US Banks Sent Hashed Social Security Numbers to Reddit and X",
+        "url": "https://www.techrepublic.com/article/news-bank-application-forms-hashed-ssns-reddit-x/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "MiniMax M4 runs on Huawei chips and costs $3.10 per million output tokens. See what IT teams should test for cost, latency, and deployment before a pilot. The post MiniMax M4 Costs Less per Output Tok",
-        "dwp_take": "MiniMax M4 is a new language model running on Huawei chips that undercuts competitors on per-token pricing at $3.10 per million output tokens, which means IT teams need to evaluate it against their current AI stack. This matters because digital workplace leaders are under constant pressure to justify AI spending while delivering better tools to employees, and cheaper tokens that actually perform could meaningfully shift budget discussions. That said, I'd pump the brakes on the spreadsheet celebration until someone actually runs latency tests in your environment and confirms those cost savings don't come with the performance tax that usually shows up uninvited to these parties.",
-        "date": "2026-12-07T12:31:51.536952+00:00"
+        "excerpt": "Researchers found that forms at eight U.S. banks and credit unions sent hashed personal data, including Social Security numbers, before applicants hit Submit. The post Some US Banks Sent Hashed Social",
+        "dwp_take": "Eight major U.S. banks accidentally sent hashed Social Security numbers and other personal data to Reddit and X before users even submitted application forms. This matters because it shows how easily workplace tools and third-party integrations can leak sensitive data without anyone realizing it's happening. The real kicker is that hashing doesn't make this okay, and it's a brutal reminder that your compliance team needs to audit every pixel of your digital workplace infrastructure before it goes live.",
+        "date": "2026-12-08T13:53:20.671641+00:00"
       },
       {
-        "title": "Microsoft 365 device-code phishing campaign hits hundreds of organizations",
-        "url": "https://www.itpro.com/cyber-resilience/phishing/microsoft-365-device-code-phishing-campaign-hits-hundreds-of-organizations",
-        "source": "ITPro",
+        "title": "WhatsApp Adds Cross-App Group Chats in Europe: What Users Need to Know",
+        "url": "https://www.techrepublic.com/article/news-whatsapp-balsio-group-chats-europe-emea/",
+        "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Hackers are able to retain access to corporate Microsoft accounts even after password resets",
-        "dwp_take": "Hackers are running a phishing campaign that tricks employees into handing over device codes, which lets attackers maintain access to Microsoft 365 accounts even after victims reset their passwords. This matters because it means your standard password reset playbook is broken, and attackers can sit quietly in compromised accounts while you think you've solved the problem. After 30 years in this space, I'll tell you this is the kind of attack that keeps security teams up at night because the fix requires actually changing your incident response procedures, not just yelling at users to use stronger passwords.",
-        "date": "2026-12-07T12:31:55.630954+00:00"
+        "excerpt": "WhatsApp is rolling out group chats with Balsio in Europe. See who can join, how to enable third-party chats, and what the 20-person limit means for users. The post WhatsApp Adds Cross-App Group Chats",
+        "dwp_take": "WhatsApp is letting European users create group chats that include people on other messaging apps like Signal and Telegram, though it's capping these mixed groups at 20 participants. This matters because it finally breaks down the silos that have made corporate messaging fragmented, especially in regulated markets where employees often juggle multiple apps for compliance reasons. The 20-person limit is basically WhatsApp saying \"we're serious about interoperability, but let's not go crazy here,\" which is refreshingly honest compared to the usual tech industry bluster.",
+        "date": "2026-12-08T13:53:24.695796+00:00"
       }
     ]
   }
