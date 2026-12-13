@@ -1,104 +1,5 @@
 [
   {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "dwp_take": "OpenAI and Anthropic just told us that newly discovered holes in cryptography aren't something to panic about right now, despite federal agencies getting nervous about the findings. This matters because if the encryption protecting your company's data, communications, and AI systems gets compromised, your digital workplace becomes a liability waiting to happen. The real tell here is that two competing AI companies had to issue a joint statement to calm the room, which is basically corporate speak for \"we're watching this closely and you should too.\"",
-    "date": "2026-12-06T11:16:17.645121+00:00"
-  },
-  {
-    "title": "AWS and the economics of expertise",
-    "url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "Artificial intelligence agents are a new kind of computing element \u2013 adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them ",
-    "dwp_take": "AWS is basically saying that AI agents work great for narrow tasks but fall apart when you try to orchestrate them across messy, real-world business processes. This matters to digital workplace pros because we're the ones stuck explaining to executives why their shiny AI agent pilot won't magically fix their broken interdepartmental workflows. After 30 years, I can tell you that throwing new tech at coordination problems is the digital workplace equivalent of using a hammer for every tool, and infrastructure gaps are just another way of saying \"we didn't think this through.\"",
-    "date": "2026-12-06T11:16:22.491633+00:00"
-  },
-  {
-    "title": "Cloud 2.0 builds AI primitives as agents become developers",
-    "url": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Ama",
-    "dwp_take": "Cloud providers are now building foundational AI tools that let AI agents operate like developers, automating infrastructure and application work at a pace that makes human developers look like they're working in molasses. This matters because your workplace tech stack is about to get a lot more autonomous, which means IT teams need to figure out governance and security fast or risk losing control of their own systems. The irony is that we spent thirty years teaching people to code, and now the cloud companies are teaching machines to do it better\u2014welcome to the future where your Slack bot is probably outdeploying your senior engineer.",
-    "date": "2026-12-06T11:16:26.530708+00:00"
-  },
-  {
-    "title": "Cloud cost management turns into a GPU capacity problem",
-    "url": "https://siliconangle.com/2026/12/04/new-price-gpu-access-two-year-terms-upfront-awsreinvent/",
-    "source": "SiliconAngle",
-    "category": "ai-at-work",
-    "excerpt": "Cloud cost management used to mean trimming idle instances and negotiating discounts. Now, artificial intelligence has turned it into a high-stakes wager, as companies sign multiyear deals for graphic",
-    "dwp_take": "Companies are locking into multi-year GPU and AI token deals while the technology landscape shifts every few months, turning cloud cost management from a straightforward optimization game into a crystal ball exercise. This matters because your finance and IT teams are now making bet-the-farm decisions on infrastructure that might be obsolete before the ink dries on the contract. Here's the kicker: we went from \"turn off that dev server\" to \"did we just commit $5 million to the wrong AI model,\" and honestly, your CFO's stress levels have never been higher.",
-    "date": "2026-12-06T11:16:30.463009+00:00"
-  },
-  {
-    "title": "Offices are finally half full again. Workers are using them in a way employers didn\u2019t expect",
-    "url": "https://www.fastcompany.com/91653390/offices-are-finally-half-full-again-workers?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "Employers who\u2019ve required staff to spend more in-person time at work may have generated some employee unhappiness over reduced flexibility, but they\u2019ve also attained considerable results from the effo",
-    "dwp_take": "Offices have hit 50% occupancy again, and companies are redesigning them for collaborative work instead of assigned desks. This matters because it means the digital workplace strategy now has to account for a genuinely hybrid workforce with different spatial needs, not just remote workers who occasionally show up. The real plot twist here is that forcing people back to the office accidentally created the flexible workspace model everyone was theoretically supposed to want all along.",
-    "date": "2026-12-06T11:16:36.014522+00:00"
-  },
-  {
-    "title": "Plan for seasonality as a solopreneur",
-    "url": "https://www.fastcompany.com/91649275/plan-for-seasonality-solopreneur?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "My first January as a full-time solopreneur, I panicked. My client work, which had been mostly steady for months, suddenly dried up. Now I\u2019ve learned: January is my lowest-earning month every year. My",
-    "dwp_take": "A solopreneur discovered that January consistently tanks their income because clients are on holiday recovery and budget planning mode. This matters because remote workers and digital workplace folks increasingly cobble together freelance income, so understanding your revenue cycles beats panic every time. The real lesson here is that seasonal dips aren't failures\u2014they're just your business's rhythm, and treating them like a predictable feature instead of a bug saves both your bank account and your sanity.",
-    "date": "2026-12-06T11:16:39.739018+00:00"
-  },
-  {
-    "title": "Jensen Huang\u2019s Story Keeps Changing",
-    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "source": "Wired",
-    "category": "digital-culture",
-    "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "dwp_take": "Jensen Huang went before US senators and had to spend three hours defending himself against accusations that he's either being deliberately misleading or genuinely clueless about his own company's business practices. This matters to digital workplace folks because it's a reminder that even the most powerful tech leaders can find themselves in the hot seat when their public statements don't line up with reality, which is exactly the kind of credibility problem that tanks internal communications and employee trust. Here's the thing: if you can't keep your story straight in front of Congress, your all-hands meeting isn't going to sell it either.",
-    "date": "2026-12-06T11:16:45.181632+00:00"
-  },
-  {
-    "title": "Google Translate vs. AirPods Live Translation: Do You Really Need New Earbuds?",
-    "url": "https://www.techrepublic.com/article/news-google-translate-vs-airpods-live-translation/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Google Translate works with the headphones you already own. See how it compares with AirPods Live Translation for travel, work, and two-way conversations. The post Google Translate vs. AirPods Live Tr",
-    "dwp_take": "Google Translate now offers real-time translation through your existing headphones, putting it in direct competition with Apple's new AirPods Live Translation feature. For distributed teams dealing with multilingual collaboration, this matters because real-time translation removes friction from daily communication and makes global hiring less logistically painful. Honestly, the real winner here is anyone who's tired of watching translation features get bundled into expensive new hardware when the software does most of the heavy lifting anyway.",
-    "date": "2026-12-06T11:16:49.191690+00:00"
-  },
-  {
-    "title": "OpenAI Aborts Plan to Ditch Grok Build Following Cursor\u2019s Acquisition",
-    "url": "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "OpenAI will keep its models in Grok Build, formerly Cursor. See which GPT-6 models are listed, who can use them, and how third-party billing works. The post OpenAI Aborts Plan to Ditch Grok Build Foll",
-    "dwp_take": "OpenAI reversed course on dropping Grok Build after acquiring Cursor, deciding instead to maintain the tool and keep their models integrated into it. This matters because your employees are probably already using Cursor for coding tasks, and now you need to understand how OpenAI model access and third-party billing actually work in this new setup. After 30 years watching tech companies flip-flop on acquisitions, I've learned that \"we're keeping the product\" usually means \"we're still figuring out the billing model.\"",
-    "date": "2026-12-06T11:16:53.086076+00:00"
-  },
-  {
-    "title": "MiniMax M4 Costs Less per Output Token: What IT Should Check",
-    "url": "https://www.techrepublic.com/article/news-minimax-m4-huawei-chips-apac-china/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "MiniMax M4 runs on Huawei chips and costs $3.10 per million output tokens. See what IT teams should test for cost, latency, and deployment before a pilot. The post MiniMax M4 Costs Less per Output Tok",
-    "dwp_take": "MiniMax M4 is a new language model running on Huawei hardware that costs significantly less per token than competing options, forcing IT teams to actually do their homework on cost, speed, and deployment feasibility before jumping in. This matters because every dollar saved on AI inference adds up fast when you're running this stuff at scale across your organization, and cheaper doesn't always mean better for your specific use case. Here's the thing though: just because something costs $3.10 instead of $5 per million tokens doesn't mean it's worth the headache of evaluating a new vendor, especially when you've already got relationships and integrations baked in elsewhere.",
-    "date": "2026-12-06T11:16:57.265473+00:00"
-  },
-  {
-    "title": "Holiday Job Scams: How IT and HR Can Help Verify Offers",
-    "url": "https://www.techrepublic.com/article/news-holiday-job-scams-verify-offers/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Holiday job scams can turn fake offers into identity theft. See how IT and HR can help candidates verify recruiters and report suspicious onboarding sites. The post Holiday Job Scams: How IT and HR Ca",
-    "dwp_take": "Job scammers are using fake offers to steal personal data during hiring season, and IT and HR teams need to work together to help candidates spot and report these schemes. This matters because fake onboarding sites can compromise both candidate information and your company's security infrastructure if someone slips through the cracks. Here's the thing though: if your IT and HR teams aren't already talking to each other about security, a holiday scam article probably won't fix that problem.",
-    "date": "2026-12-06T11:17:00.861445+00:00"
-  },
-  {
     "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "source": "TechCrunch",
@@ -898,5 +799,95 @@
     "excerpt": "Meta's Edits app now offers 10GB of free cloud storage and a $4.99 monthly subscription with 200GB. Here's how the plans compare and where compatibility and AI limitations remain. The post Meta Edits ",
     "dwp_take": "Meta just launched a paid tier for its Edits app that gives you 200GB of cloud storage for five bucks a month, with a free tier offering 10GB. For workplace folks managing files and collaboration, this is worth watching since cloud storage strategy is becoming table stakes for productivity tools. The real question is whether anyone will actually switch from Google Drive or OneDrive for an editing app, but hey, at least Meta is finally charging for something instead of just collecting your data.",
     "date": "2026-12-12T17:38:43.276595+00:00"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "dwp_take": "Researchers discovered that playing video games like Tetris can actually disrupt AI-based cyberattacks by consuming computational resources and attention that bad actors might otherwise use for malicious purposes. This matters to digital workplace pros because it highlights how workplace security isn't just about firewalls and passwords anymore, it's about understanding how attackers think and finding unconventional defenses. Look, if I told you thirty years ago that the solution to cyber threats involved high scores and falling blocks, I'd have been laughed out of the room, but here we are.",
+    "date": "2026-12-13T16:56:14.116781+00:00"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+    "dwp_take": "Former safety researchers from OpenAI and Anthropic are lobbying lawmakers to regulate frontier AI development, saying competitive pressure inside their old companies made safety work impossible. This matters to digital workplace folks because it's the clearest signal yet that AI safety culture breaks down the moment business pressure rises, which should terrify anyone building AI tools into their workflows. Here's the thing: when the people who literally studied this stuff decide their former employers can't be trusted, maybe that's the moment we stop treating AI as some inevitable workplace revolution and start asking harder questions about what we're actually building into our systems.",
+    "date": "2026-12-13T16:56:18.448462+00:00"
+  },
+  {
+    "title": "Google\u2019s newest speech transcription models are faster and make fewer mistakes",
+    "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Tr",
+    "dwp_take": "Google released faster, more accurate speech-to-text AI models that improve on their existing transcription capabilities. This matters because digital workplaces rely heavily on meeting transcripts, accessibility features, and async documentation, so better accuracy means fewer \"did they really say that?\" moments in your records. After thirty years watching tech, I can tell you that incremental improvements to transcription are genuinely useful, even if Google's naming scheme suggests they hired someone's nephew to handle the press release.",
+    "date": "2026-12-13T16:56:23.137223+00:00"
+  },
+  {
+    "title": "ZaiNar reels in $190M to track robots\u2019 location with wireless networks",
+    "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "ZaiNar Inc., a startup with software that enables wireless networks to track the location of robots and other systems, has raised $190 million in funding. Prominent venture capitalist Steve Jurvetson ",
+    "dwp_take": "ZaiNar just landed $190 million to build wireless tracking software for robots and autonomous systems across industrial operations. This matters because digital workplace leaders are increasingly managing hybrid human and robot workforces, and you can't optimize what you can't see or locate. With that kind of capital backing location intelligence, don't be surprised when your boss asks why your employee hot-desking app isn't tracking people with the same precision ZaiNar's tracking machines.",
+    "date": "2026-12-13T16:56:26.969922+00:00"
+  },
+  {
+    "title": "Overwhelmed by AI? Start with these 3 time-saving tricks",
+    "url": "https://www.fastcompany.com/91657295/overwhelmed-by-ai-start-with-these-3-time-saving-tricks?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "If you\u2019re an AI super user, this post isn\u2019t for you. Carry on with writing those prompts and running those tasks. But if you are constantly hearing about AI and have no idea where to begin, you\u2019re in ",
+    "dwp_take": "Fast Company ran a piece about basic AI time-saving tactics for people who feel lost in the AI conversation rather than those already fluent with the tools. This matters because most of your workforce falls into that overwhelmed camp, and helping them find actual productivity wins builds adoption faster than mandating enterprise AI strategies. Here's the thing though: a time management coach's observations are nice, but what really moves the needle is letting people experiment with AI on their own terms instead of waiting for someone to hand them three approved tricks.",
+    "date": "2026-12-13T16:56:31.410647+00:00"
+  },
+  {
+    "title": "As employer burnout costs soar, EY gets at the heart of worker well-being with Vitality Index",
+    "url": "https://www.worklife.news/talent/as-employer-burnout-costs-soar-ey-gets-at-the-heart-of-worker-well-being-with-vitality-index/?utm_campaign=worklifedis&utm_medium=rss&utm_source=general-rss",
+    "source": "WorkLife",
+    "category": "digital-culture",
+    "excerpt": "The tool is designed to help employers measure and boost workforce well-being.",
+    "dwp_take": "EY launched the Vitality Index, a measurement tool aimed at helping employers track and improve worker well-being as burnout costs continue climbing. For digital workplace leaders, this matters because well-being directly impacts adoption of new tools, collaboration platforms, and overall digital transformation success. That said, another dashboard measuring another metric won't fix burnout if the core issue remains unchanged: people are still doing too much with too little support, now just measured more precisely.",
+    "date": "2026-12-13T16:56:35.389974+00:00"
+  },
+  {
+    "title": "SpaceX\u2019s $50 Billion Arizona AI Data Center Clears a Key Hurdle: What Comes Next",
+    "url": "https://www.techrepublic.com/article/news-spacex-arizona-ai-data-center/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "SpaceX won land-use approval for its proposed Arizona AI data center. Here\u2019s what still needs to happen before construction can start and power is available. The post SpaceX\u2019s $50 Billion Arizona AI D",
+    "dwp_take": "SpaceX just got the green light to move forward on a 50 billion dollar AI data center in Arizona after clearing local land-use approval. For digital workplace pros, this matters because massive compute infrastructure projects like this one will shape where companies can actually build the AI-powered collaboration tools and services we're all betting our budgets on. That said, watching Elon's team navigate Arizona zoning feels like watching someone try to assemble IKEA furniture with a flamethrower, so let's see if they actually get the power connected before we start cheering.",
+    "date": "2026-12-13T16:56:39.699063+00:00"
+  },
+  {
+    "title": "Experimental WSM Project Runs Mac Apps on Windows",
+    "url": "https://www.techrepublic.com/article/news-windows-subsystem-macos-apps/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Windows Subsystem for macOS runs Mac apps on Windows in a virtual machine. See what Xcode requires and where hardware and Apple\u2019s license limit use. The post Experimental WSM Project Runs Mac Apps on ",
+    "dwp_take": "Microsoft has built an experimental Windows Subsystem for macOS that lets you run Mac applications directly on Windows machines through virtualization. This matters because it could finally crack the code on cross-platform compatibility, reducing the headaches IT departments face when managing mixed Mac and Windows environments. That said, don't expect this to be a silver bullet anytime soon, especially with Apple's licensing restrictions and the fact that Microsoft has been chasing this particular dragon for years with mixed results at best.",
+    "date": "2026-12-13T16:56:43.420725+00:00"
+  },
+  {
+    "title": "ElevenAI on Mac: Bot-Free Meeting Notes for Zoom, Teams, and Meet",
+    "url": "https://www.techrepublic.com/article/news-elevenai-meeting-notes-mac/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "ElevenAI takes meeting notes on Mac without a bot joining the call. Here\u2019s what IT should check about recording consent, cloud storage, and AI access. The post ElevenAI on Mac: Bot-Free Meeting Notes ",
+    "dwp_take": "ElevenAI released a Mac app that automatically transcribes and summarizes Zoom, Teams, and Meet calls without requiring a bot to join the meeting. This matters because meeting transcription is table stakes now, and IT departments need to evaluate whether local processing, cloud storage policies, and consent workflows actually align with their governance standards or just feel like they do. The irony is that \"bot-free\" sounds better until you realize you're running AI processing on someone's laptop, which opens its own can of worms around data residency and what happens when that Mac gets sold or wiped.",
+    "date": "2026-12-13T16:56:47.393925+00:00"
+  },
+  {
+    "title": "Huawei\u2019s New Lineup Spans a Wide Foldable and a 6.9mm Watch",
+    "url": "https://www.techrepublic.com/article/news-huawei-pura-x-max-watch-air-global-launch/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Huawei unveiled eight devices, including the Pura X Max foldable, 6.9 mm Watch Air, MatePad Air Z, earbuds and a Wi-Fi 7 router. See what buyers should check. The post Huawei\u2019s New Lineup Spans a Wide",
+    "dwp_take": "Huawei just dropped eight new devices including a wide foldable phone, an impressively thin watch, and some supporting hardware that rounds out their ecosystem. For digital workplace folks, this matters because foldables and ultra-thin wearables are creeping into enterprise mobility conversations, and IT teams need to start thinking about support, security, and management implications now. Honestly, the real question isn't whether these gadgets are cool, it's whether your company's MDM platform can actually handle them when executives start demanding them on the corporate network.",
+    "date": "2026-12-13T16:56:51.292837+00:00"
   }
 ]

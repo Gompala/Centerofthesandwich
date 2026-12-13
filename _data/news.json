@@ -1,147 +1,101 @@
 {
-  "generated": "2026-12-12T17:38:43.276689+00:00",
+  "generated": "2026-12-13T16:56:51.292947+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
-        "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
-        "source": "SiliconAngle",
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC\u2019s Fable 5.2 across nine benchmarks. The tests spanne",
-        "dwp_take": "OpenAI rolled out GPT-6.3 Astra, claiming it outperforms Anthropic's competing model on most benchmarks while running more efficiently and handling video processing better. This matters because better AI models mean your knowledge workers get sharper tools for coding, analysis, and document work, which directly impacts productivity and how you deploy enterprise AI. The real question though is whether anyone actually needs a model this powerful for internal email summaries and meeting notes, or if we're just watching vendors play benchmark ping-pong while IT budgets scream.",
-        "date": "2026-12-12T17:37:44.660855+00:00"
+        "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "dwp_take": "Researchers discovered that playing video games like Tetris can actually disrupt AI-based cyberattacks by consuming computational resources and attention that bad actors might otherwise use for malicious purposes. This matters to digital workplace pros because it highlights how workplace security isn't just about firewalls and passwords anymore, it's about understanding how attackers think and finding unconventional defenses. Look, if I told you thirty years ago that the solution to cyber threats involved high scores and falling blocks, I'd have been laughed out of the room, but here we are.",
+        "date": "2026-12-13T16:56:14.116781+00:00"
       },
       {
-        "title": "Anthropic shares AI risk update based on data from internal \u2018Model 7\u2019",
-        "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
-        "source": "SiliconAngle",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Anthropic PBC has shared an update about the risks posed by its artificial intelligence models and the steps that it\u2019s taking to address them. The update took the form of two lengthy reports published",
-        "dwp_take": "Anthropic published two risk reports and a 45-page paper on predicting AI advances, sharing safety data from their Model 7 system. This matters to digital workplace pros because AI safety and predictability directly impact whether we can confidently deploy these tools in enterprise environments without creating compliance nightmares. Honestly, if an AI company needs 45 pages just to explain what their own model might do next, that's either impressive transparency or a sign we're all building with slightly more mystery than we'd like to admit.",
-        "date": "2026-12-12T17:37:48.536298+00:00"
+        "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+        "dwp_take": "Former safety researchers from OpenAI and Anthropic are lobbying lawmakers to regulate frontier AI development, saying competitive pressure inside their old companies made safety work impossible. This matters to digital workplace folks because it's the clearest signal yet that AI safety culture breaks down the moment business pressure rises, which should terrify anyone building AI tools into their workflows. Here's the thing: when the people who literally studied this stuff decide their former employers can't be trusted, maybe that's the moment we stop treating AI as some inevitable workplace revolution and start asking harder questions about what we're actually building into our systems.",
+        "date": "2026-12-13T16:56:18.448462+00:00"
       },
       {
-        "title": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
-        "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+        "title": "Google\u2019s newest speech transcription models are faster and make fewer mistakes",
+        "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Karman Industries Inc., a startup harnessing supercritical carbon dioxide for data center cooling, today announced that it has raised $320 million in funding. Interlagos and Riot Ventures led the Seri",
-        "dwp_take": "Karman Industries just closed a $320 million Series B round backed by Google and Microsoft to scale up their supercritical CO2 cooling technology for data centers. This matters because digital workplace infrastructure is increasingly dependent on AI and cloud services, which means keeping those data centers from melting down is now a venture-funded moonshot. When the giants themselves are betting serious money on keeping their servers cool, you know we're hitting the limits of yesterday's infrastructure, and someone's going to make a fortune on the fix.",
-        "date": "2026-12-12T17:37:52.613370+00:00"
+        "excerpt": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Tr",
+        "dwp_take": "Google released faster, more accurate speech-to-text AI models that improve on their existing transcription capabilities. This matters because digital workplaces rely heavily on meeting transcripts, accessibility features, and async documentation, so better accuracy means fewer \"did they really say that?\" moments in your records. After thirty years watching tech, I can tell you that incremental improvements to transcription are genuinely useful, even if Google's naming scheme suggests they hired someone's nephew to handle the press release.",
+        "date": "2026-12-13T16:56:23.137223+00:00"
       },
       {
-        "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
-        "url": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
+        "title": "ZaiNar reels in $190M to track robots\u2019 location with wireless networks",
+        "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Enterprise artificial intelligence spending has quietly outgrown the traditional cloud billing model, leaving financial operations (FinOps) teams with blind spots across model providers, gateways and ",
-        "dwp_take": "Companies are discovering that their traditional cloud billing approach doesn't actually track where all their AI money is going because modern deployments involve multiple providers and autonomous systems that operate outside the old invoice framework. For digital workplace leaders, this matters because you're probably already deploying AI tools without realizing you've got financial visibility gaps that could blow up your budget faster than a rogue chatbot. The real kicker is that most organizations are still using 2015 cost management practices to govern 2025 technology, which is basically trying to track a spaceship with a calculator.",
-        "date": "2026-12-12T17:37:56.979269+00:00"
+        "excerpt": "ZaiNar Inc., a startup with software that enables wireless networks to track the location of robots and other systems, has raised $190 million in funding. Prominent venture capitalist Steve Jurvetson ",
+        "dwp_take": "ZaiNar just landed $190 million to build wireless tracking software for robots and autonomous systems across industrial operations. This matters because digital workplace leaders are increasingly managing hybrid human and robot workforces, and you can't optimize what you can't see or locate. With that kind of capital backing location intelligence, don't be surprised when your boss asks why your employee hot-desking app isn't tracking people with the same precision ZaiNar's tracking machines.",
+        "date": "2026-12-13T16:56:26.969922+00:00"
       }
     ],
-    "tools-tech": [
-      {
-        "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
-        "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-        "source": "ZDNet",
-        "category": "tools-tech",
-        "excerpt": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
-        "dwp_take": "Microsoft dropped an emergency patch for Windows after discovering active exploitation of a security hole in Internet Information Services that could let attackers inject code remotely. This matters because if your workplace runs IIS (and plenty do for internal apps and services), you're sitting ducks until you patch, which means IT teams are probably scrambling right now instead of doing literally anything else today. The fact that we're still finding these kinds of vulnerabilities in foundational Windows services after all these years is genuinely embarrassing for everyone involved.",
-        "date": "2026-12-12T17:38:01.362058+00:00"
-      },
-      {
-        "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
-        "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "Microsoft is about to quietly turn Defender\u2019s real-time AI agent guardrails in Copilot Studio from blockers into bystanders, unless enterprises act. The existing agent onboarding experience in Copilot",
-        "dwp_take": "Microsoft is sunsetting real-time safety guardrails in Copilot Studio and switching to audit-only mode unless customers manually reapply protections by December 23, 2026. For digital workplace leaders, this is a critical reminder that AI safety defaults don't stay safe on their own and that vendor roadmaps can shift your security posture without asking permission. The real kicker: they're calling audit mode a \"feature\" when what they really mean is \"we're watching but not stopping anything anymore.\"",
-        "date": "2026-12-12T17:38:05.797016+00:00"
-      },
-      {
-        "title": "Google unveils Gemini \u2018mini\u2019 agents for personal and team tasks",
-        "url": "https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "Google this week unveiled specialized \u201ccoworker\u201d agents known as Gemini \u201cminis\u201d that users can create to perform personal or shared tasks across Workspace apps. Minis \u201ccan help with tasks like onboard",
-        "dwp_take": "Google released Gemini \"mini\" agents that let users build AI coworkers to handle specific tasks across Workspace apps without coding. For digital workplace leaders, this matters because it democratizes automation and potentially cuts down on repetitive work that currently bogs down teams. The real question is whether people will actually use these things or if they'll join the pile of promising AI features that languish in settings menus because nobody has time to figure them out.",
-        "date": "2026-12-12T17:38:09.392973+00:00"
-      },
-      {
-        "title": "HP rolls out new tools and services to manage AI",
-        "url": "https://www.computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "HP on Wednesday announced a series of products and services that it says will \u201chelp organizations proactively manage intelligent work environments,\u201d mostly by detecting and monitoring unknown agents, ",
-        "dwp_take": "HP just launched AI Command, a new monitoring tool within their WXP platform designed to detect rogue AI agents and manage approved ones in your work environment. This matters because most organizations are flying blind on AI usage right now, and without visibility you're basically hoping your employees aren't training proprietary data to ChatGPT. Here's the thing though: another vendor tool to monitor another vendor's platform isn't the real problem\u2014it's that we're building workplace tech so complicated we need specialized AI just to manage the other AI.",
-        "date": "2026-12-12T17:38:13.352049+00:00"
-      }
-    ],
+    "tools-tech": [],
     "digital-culture": [
       {
-        "title": "What to do if you\u2019re sexually harassed at an office holiday party",
-        "url": "https://www.fastcompany.com/91656621/what-to-do-if-youre-sexually-harassed-at-an-office-holiday-party?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Overwhelmed by AI? Start with these 3 time-saving tricks",
+        "url": "https://www.fastcompany.com/91657295/overwhelmed-by-ai-start-with-these-3-time-saving-tricks?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "For some people, holiday parties can be a time to unwind and share a few drinks with co-workers without talking about work. For others, it can be anxiety inducing. This is especially true for employee",
-        "dwp_take": "Alcohol, proximity, and lowered professional guardrails at holiday parties create conditions where some people test boundaries they wouldn't dare test in the office, and Fast Company's piece tackles what to do when that happens. Digital workplace pros need to understand this because the \"party exception\" mentality erodes the inclusive culture everyone claims to build during regular work hours, and HR policies that go dormant after five PM are policies that don't actually work. Here's the truth: if your company culture only behaves itself when there's a dress code and fluorescent lights, you've got a culture problem, not a party problem.",
-        "date": "2026-12-12T17:38:17.916748+00:00"
+        "excerpt": "If you\u2019re an AI super user, this post isn\u2019t for you. Carry on with writing those prompts and running those tasks. But if you are constantly hearing about AI and have no idea where to begin, you\u2019re in ",
+        "dwp_take": "Fast Company ran a piece about basic AI time-saving tactics for people who feel lost in the AI conversation rather than those already fluent with the tools. This matters because most of your workforce falls into that overwhelmed camp, and helping them find actual productivity wins builds adoption faster than mandating enterprise AI strategies. Here's the thing though: a time management coach's observations are nice, but what really moves the needle is letting people experiment with AI on their own terms instead of waiting for someone to hand them three approved tricks.",
+        "date": "2026-12-13T16:56:31.410647+00:00"
       },
       {
-        "title": "The entry-level job market is abysmal. This is making it even worse",
-        "url": "https://www.fastcompany.com/91657189/the-entry-level-job-market-is-abysmal-this-is-making-it-even-worse?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
+        "title": "As employer burnout costs soar, EY gets at the heart of worker well-being with Vitality Index",
+        "url": "https://www.worklife.news/talent/as-employer-burnout-costs-soar-ey-gets-at-the-heart-of-worker-well-being-with-vitality-index/?utm_campaign=worklifedis&utm_medium=rss&utm_source=general-rss",
+        "source": "WorkLife",
         "category": "digital-culture",
-        "excerpt": "The brutal job market for early-career workers may be partly attributable to AI\u2014but not because artificial intelligence is replacing entry-level jobs. In a new working paper, Arjun Ramani and Whitney ",
-        "dwp_take": "AI-powered resume screening and application filtering systems are blocking qualified junior talent from even getting human eyes on their applications, explaining about twenty percent of the hiring slowdown for entry-level roles since 2023. This matters because digital workplace teams depend on fresh talent pipelines, and when AI gatekeepers get too aggressive, you're losing potential good hires to algorithmic false negatives. The irony is thick: we built tools to reduce hiring friction and ended up creating a wall that keeps the people who could actually do the work from ever knocking on the door.",
-        "date": "2026-12-12T17:38:22.048523+00:00"
-      },
-      {
-        "title": "A new report shows the \u200cAI \u200crevolution \u200cis creating a two-tier workforce. Even executives admit it",
-        "url": "https://www.fastcompany.com/91654017/a-new-report-shows-the-ai-revolution-is-creating-a-two-tier-workforce-even-executives-admit-it-technology-ai-inequality?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "What if the biggest risk of artificial intelligence isn\u2019t that it will replace workers, but that it will create a workplace where some employees move further ahead while others fall even further behin",
-        "dwp_take": "Microsoft and other tech companies released research showing AI adoption is widening the skills gap between workers rather than democratizing opportunity as promised. This matters because it means your upskilling strategy just became your retention strategy, and the companies that treat AI training as optional will watch their mid-tier talent get poached by those who don't. After three decades watching technology rollouts, I can tell you we've seen this movie before with email, mobile, and cloud, and the ending is always the same: those who learn fast win, everyone else gets left explaining why they're not on Slack.",
-        "date": "2026-12-12T17:38:26.209245+00:00"
+        "excerpt": "The tool is designed to help employers measure and boost workforce well-being.",
+        "dwp_take": "EY launched the Vitality Index, a measurement tool aimed at helping employers track and improve worker well-being as burnout costs continue climbing. For digital workplace leaders, this matters because well-being directly impacts adoption of new tools, collaboration platforms, and overall digital transformation success. That said, another dashboard measuring another metric won't fix burnout if the core issue remains unchanged: people are still doing too much with too little support, now just measured more precisely.",
+        "date": "2026-12-13T16:56:35.389974+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Caviar Unveils an $81,000 Samsung Galaxy With an 18K Gold Back",
-        "url": "https://www.techrepublic.com/article/news-caviar-samsung-galaxy-18k-gold/",
+        "title": "SpaceX\u2019s $50 Billion Arizona AI Data Center Clears a Key Hurdle: What Comes Next",
+        "url": "https://www.techrepublic.com/article/news-spacex-arizona-ai-data-center/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Caviar made two custom Samsung Galaxy phones, including an $81,000 model with an 18-karat gold back. Here\u2019s what to check before buying a modified phone. The post Caviar Unveils an $81,000 Samsung Gal",
-        "dwp_take": "A luxury phone customizer called Caviar has created an $81,000 Samsung Galaxy with an 18-karat gold back. This matters to digital workplace folks because it highlights the growing gap between what employees actually need for productivity and what gadget makers are pushing as must-haves. Honestly, if your organization is considering this for executive devices, you've got bigger problems than your tech budget to worry about.",
-        "date": "2026-12-12T17:38:31.872359+00:00"
+        "excerpt": "SpaceX won land-use approval for its proposed Arizona AI data center. Here\u2019s what still needs to happen before construction can start and power is available. The post SpaceX\u2019s $50 Billion Arizona AI D",
+        "dwp_take": "SpaceX just got the green light to move forward on a 50 billion dollar AI data center in Arizona after clearing local land-use approval. For digital workplace pros, this matters because massive compute infrastructure projects like this one will shape where companies can actually build the AI-powered collaboration tools and services we're all betting our budgets on. That said, watching Elon's team navigate Arizona zoning feels like watching someone try to assemble IKEA furniture with a flamethrower, so let's see if they actually get the power connected before we start cheering.",
+        "date": "2026-12-13T16:56:39.699063+00:00"
       },
       {
-        "title": "Google Lets US Shoppers Buy Straight From YouTube Ads",
-        "url": "https://www.techrepublic.com/article/news-youtube-ads-google-pay-checkout/",
+        "title": "Experimental WSM Project Runs Mac Apps on Windows",
+        "url": "https://www.techrepublic.com/article/news-windows-subsystem-macos-apps/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Google is rolling out checkout in eligible US YouTube ads on phones and TVs. See how Google Pay works and what retailers should check before testing it. The post Google Lets US Shoppers Buy Straight F",
-        "dwp_take": "Google is letting US shoppers buy products directly through YouTube ads on mobile and TV without leaving the app. This matters because it collapses the journey from discovery to purchase, which means your internal comms and employee shopping habits are about to shift whether you planned for it or not. If your company sells anything, you're either adapting to this or watching competitors vacuum up impulse buys from your own workforce during lunch breaks.",
-        "date": "2026-12-12T17:38:35.588586+00:00"
+        "excerpt": "Windows Subsystem for macOS runs Mac apps on Windows in a virtual machine. See what Xcode requires and where hardware and Apple\u2019s license limit use. The post Experimental WSM Project Runs Mac Apps on ",
+        "dwp_take": "Microsoft has built an experimental Windows Subsystem for macOS that lets you run Mac applications directly on Windows machines through virtualization. This matters because it could finally crack the code on cross-platform compatibility, reducing the headaches IT departments face when managing mixed Mac and Windows environments. That said, don't expect this to be a silver bullet anytime soon, especially with Apple's licensing restrictions and the fact that Microsoft has been chasing this particular dragon for years with mixed results at best.",
+        "date": "2026-12-13T16:56:43.420725+00:00"
       },
       {
-        "title": "Vivo V80 FE vs Vivo V80: Is 3\u00d7 Zoom Worth Paying More For?",
-        "url": "https://www.techrepublic.com/article/news-vivo-v80-fe-vs-vivo-v80-apac/",
+        "title": "ElevenAI on Mac: Bot-Free Meeting Notes for Zoom, Teams, and Meet",
+        "url": "https://www.techrepublic.com/article/news-elevenai-meeting-notes-mac/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Compare the Vivo V80 FE and Vivo V80 in Pakistan and the Philippines. See what the 3\u00d7 zoom, ultrawide camera and storage options mean for your purchase. The post Vivo V80 FE vs Vivo V80: Is 3\u00d7 Zoom Wo",
-        "dwp_take": "Vivo released two phone models with different camera capabilities, with the V80 offering 3x zoom and ultrawide features versus the more basic V80 FE. This matters because employees increasingly use phones for workplace photography, documentation, and video calls, so camera quality directly impacts productivity in field-heavy roles. Honestly though, most office workers will take the cheaper phone and just complain about blurry meeting screenshots like they always do.",
-        "date": "2026-12-12T17:38:39.399626+00:00"
+        "excerpt": "ElevenAI takes meeting notes on Mac without a bot joining the call. Here\u2019s what IT should check about recording consent, cloud storage, and AI access. The post ElevenAI on Mac: Bot-Free Meeting Notes ",
+        "dwp_take": "ElevenAI released a Mac app that automatically transcribes and summarizes Zoom, Teams, and Meet calls without requiring a bot to join the meeting. This matters because meeting transcription is table stakes now, and IT departments need to evaluate whether local processing, cloud storage policies, and consent workflows actually align with their governance standards or just feel like they do. The irony is that \"bot-free\" sounds better until you realize you're running AI processing on someone's laptop, which opens its own can of worms around data residency and what happens when that Mac gets sold or wiped.",
+        "date": "2026-12-13T16:56:47.393925+00:00"
       },
       {
-        "title": "Meta Edits Plus Subscription Adds 200GB Cloud Storage",
-        "url": "https://www.techrepublic.com/article/news-meta-edits-plus-200gb-cloud-storage/",
+        "title": "Huawei\u2019s New Lineup Spans a Wide Foldable and a 6.9mm Watch",
+        "url": "https://www.techrepublic.com/article/news-huawei-pura-x-max-watch-air-global-launch/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Meta's Edits app now offers 10GB of free cloud storage and a $4.99 monthly subscription with 200GB. Here's how the plans compare and where compatibility and AI limitations remain. The post Meta Edits ",
-        "dwp_take": "Meta just launched a paid tier for its Edits app that gives you 200GB of cloud storage for five bucks a month, with a free tier offering 10GB. For workplace folks managing files and collaboration, this is worth watching since cloud storage strategy is becoming table stakes for productivity tools. The real question is whether anyone will actually switch from Google Drive or OneDrive for an editing app, but hey, at least Meta is finally charging for something instead of just collecting your data.",
-        "date": "2026-12-12T17:38:43.276595+00:00"
+        "excerpt": "Huawei unveiled eight devices, including the Pura X Max foldable, 6.9 mm Watch Air, MatePad Air Z, earbuds and a Wi-Fi 7 router. See what buyers should check. The post Huawei\u2019s New Lineup Spans a Wide",
+        "dwp_take": "Huawei just dropped eight new devices including a wide foldable phone, an impressively thin watch, and some supporting hardware that rounds out their ecosystem. For digital workplace folks, this matters because foldables and ultra-thin wearables are creeping into enterprise mobility conversations, and IT teams need to start thinking about support, security, and management implications now. Honestly, the real question isn't whether these gadgets are cool, it's whether your company's MDM platform can actually handle them when executives start demanding them on the corporate network.",
+        "date": "2026-12-13T16:56:51.292837+00:00"
       }
     ]
   }
