@@ -1,101 +1,138 @@
 {
-  "generated": "2026-12-13T16:56:51.292947+00:00",
+  "generated": "2026-12-14T18:20:35.284985+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "title": "Claude users\u2019 biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-        "dwp_take": "Researchers discovered that playing video games like Tetris can actually disrupt AI-based cyberattacks by consuming computational resources and attention that bad actors might otherwise use for malicious purposes. This matters to digital workplace pros because it highlights how workplace security isn't just about firewalls and passwords anymore, it's about understanding how attackers think and finding unconventional defenses. Look, if I told you thirty years ago that the solution to cyber threats involved high scores and falling blocks, I'd have been laughed out of the room, but here we are.",
-        "date": "2026-12-13T16:56:14.116781+00:00"
+        "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "dwp_take": "Anthropic surveyed nearly 500,000 Claude users and found that AI safety topped their wish list for the company. This matters because it shows that actual users, not just ethicists and regulators, are demanding accountability and transparency from AI vendors, which should pressure the entire industry to get serious about guardrails instead of just shipping features. The irony is thick: turns out people don't want their AI assistants to be brilliant nightmares, they want them to be reliable and trustworthy.",
+        "date": "2026-12-14T18:19:41.211696+00:00"
       },
       {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
-        "dwp_take": "Former safety researchers from OpenAI and Anthropic are lobbying lawmakers to regulate frontier AI development, saying competitive pressure inside their old companies made safety work impossible. This matters to digital workplace folks because it's the clearest signal yet that AI safety culture breaks down the moment business pressure rises, which should terrify anyone building AI tools into their workflows. Here's the thing: when the people who literally studied this stuff decide their former employers can't be trusted, maybe that's the moment we stop treating AI as some inevitable workplace revolution and start asking harder questions about what we're actually building into our systems.",
-        "date": "2026-12-13T16:56:18.448462+00:00"
-      },
-      {
-        "title": "Google\u2019s newest speech transcription models are faster and make fewer mistakes",
-        "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+        "title": "Dell built the AI factory. The real battle is over who runs it",
+        "url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Tr",
-        "dwp_take": "Google released faster, more accurate speech-to-text AI models that improve on their existing transcription capabilities. This matters because digital workplaces rely heavily on meeting transcripts, accessibility features, and async documentation, so better accuracy means fewer \"did they really say that?\" moments in your records. After thirty years watching tech, I can tell you that incremental improvements to transcription are genuinely useful, even if Google's naming scheme suggests they hired someone's nephew to handle the press release.",
-        "date": "2026-12-13T16:56:23.137223+00:00"
+        "excerpt": "When I sat down with Dell Technologies Inc.\u2019s senior vice president of product marketing, Jon Siegal, at Dell Technologies World in Las Vegas in May, he described the personal computer as a \u201cfree toke",
+        "dwp_take": "Dell is positioning its hardware as the infrastructure foundation for enterprise AI, framing PCs as \"token generators\" that feed AI systems. This matters because digital workplace leaders need to understand how hardware vendors are reshaping the narrative around worker devices and AI adoption, which directly impacts budget allocation and tech stack decisions. Here's the thing though: calling a PC a \"token generator\" is just a fancy way of saying Dell wants to sell you more expensive machines, and the real battle isn't over who runs the AI factory, it's over who pays for it.",
+        "date": "2026-12-14T18:19:46.382627+00:00"
       },
       {
-        "title": "ZaiNar reels in $190M to track robots\u2019 location with wireless networks",
-        "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+        "title": "Stag raises $10.2M to simulate code changes before they cause outages",
+        "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "ZaiNar Inc., a startup with software that enables wireless networks to track the location of robots and other systems, has raised $190 million in funding. Prominent venture capitalist Steve Jurvetson ",
-        "dwp_take": "ZaiNar just landed $190 million to build wireless tracking software for robots and autonomous systems across industrial operations. This matters because digital workplace leaders are increasingly managing hybrid human and robot workforces, and you can't optimize what you can't see or locate. With that kind of capital backing location intelligence, don't be surprised when your boss asks why your employee hot-desking app isn't tracking people with the same precision ZaiNar's tracking machines.",
-        "date": "2026-12-13T16:56:26.969922+00:00"
+        "excerpt": "Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Ba",
+        "dwp_take": "Stag, a startup that simulates code changes to predict production outages before they happen, just raised ten million dollars in funding. This matters because digital workplace pros are tired of explaining to executives why the whole system went down because someone pushed untested code on a Friday afternoon. Look, if a company needs ten million dollars to convince engineers not to wing it in production, we've got bigger cultural problems than any simulation tool can fix.",
+        "date": "2026-12-14T18:19:50.006963+00:00"
+      },
+      {
+        "title": "Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies",
+        "url": "https://siliconangle.com/2026/12/14/huskeys-launches-alignment-captcha-to-stop-ai-agents-from-breaking-website-policies/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Edge security startup Huskeys Security Ltd. today launched Alignment CAPTCHA, a patent-pending technology on its platform designed to stop third-party artificial intelligence agents from taking action",
+        "dwp_take": "Huskeys Security just flipped the CAPTCHA script by creating one designed for AI agents instead of humans, specifically to block unauthorized bots from violating website policies. This matters to digital workplace pros because we're managing increasingly complex security layers while trying to keep legitimate workflows running smoothly, and now we have to think about which AIs we're actually supposed to let through. I'll believe this works when I see it, but honestly, it's refreshing to see someone finally build defenses that assume AI is here to stay rather than pretending the problem will go away.",
+        "date": "2026-12-14T18:19:54.178708+00:00"
       }
     ],
-    "tools-tech": [],
-    "digital-culture": [
+    "tools-tech": [
       {
-        "title": "Overwhelmed by AI? Start with these 3 time-saving tricks",
-        "url": "https://www.fastcompany.com/91657295/overwhelmed-by-ai-start-with-these-3-time-saving-tricks?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "If you\u2019re an AI super user, this post isn\u2019t for you. Carry on with writing those prompts and running those tasks. But if you are constantly hearing about AI and have no idea where to begin, you\u2019re in ",
-        "dwp_take": "Fast Company ran a piece about basic AI time-saving tactics for people who feel lost in the AI conversation rather than those already fluent with the tools. This matters because most of your workforce falls into that overwhelmed camp, and helping them find actual productivity wins builds adoption faster than mandating enterprise AI strategies. Here's the thing though: a time management coach's observations are nice, but what really moves the needle is letting people experiment with AI on their own terms instead of waiting for someone to hand them three approved tricks.",
-        "date": "2026-12-13T16:56:31.410647+00:00"
+        "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+        "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+        "dwp_take": "Microsoft blamed a specific preview version for Windows 11 update failures, but users are reporting the problem happens on systems that never touched that preview at all. This matters because failed updates mean your workforce can't get security patches and bug fixes, which puts both devices and data at risk. After thirty years of watching Microsoft's update cycles, I can tell you this disconnect between what they say is broken and what's actually broken is as reliable as a printer jam on deadline.",
+        "date": "2026-12-14T18:19:58.275349+00:00"
       },
       {
-        "title": "As employer burnout costs soar, EY gets at the heart of worker well-being with Vitality Index",
-        "url": "https://www.worklife.news/talent/as-employer-burnout-costs-soar-ey-gets-at-the-heart-of-worker-well-being-with-vitality-index/?utm_campaign=worklifedis&utm_medium=rss&utm_source=general-rss",
-        "source": "WorkLife",
+        "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+        "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+        "dwp_take": "Eighty-one US agencies got breached through a Microsoft vulnerability that attackers exploited using an open source AI tool to steal credentials in under 13 hours. For digital workplace leaders this is a wake-up call that your security perimeter just got a lot thinner when attackers can weaponize freely available AI tools faster than your patch management can keep up. The irony is thick here: we're all racing to adopt AI for productivity while the bad guys are already three steps ahead using it to break in through the front door.",
+        "date": "2026-12-14T18:20:02.120862+00:00"
+      },
+      {
+        "title": "62% of AI leaders are afraid to reveal ROI numbers to investors \u2013 here\u2019s why",
+        "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "AI boosted productivity in 2026, but many businesses don\u2019t know what their agents are up to or what they cost.",
+        "dwp_take": "Over half of AI leaders aren't sharing ROI data with investors because they can't actually measure what their AI implementations are doing or costing. This matters because if your digital workplace is built on AI tools and nobody knows whether they're working or what they're eating in budget, you've got a serious governance problem waiting to explode. The irony is thick here: companies spent billions on AI agents in 2024-2025 without basic tracking, then acted surprised when they couldn't explain the results.",
+        "date": "2026-12-14T18:20:05.975795+00:00"
+      },
+      {
+        "title": "The AI winners and losers of 2026 \u2013 from useful to just plain evil",
+        "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
+        "source": "ZDNet",
+        "category": "tools-tech",
+        "excerpt": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work \u2013 and call out trends that have me worried about 2027.",
+        "dwp_take": "ZDNet's columnist sorted through the AI landscape to crown winners that actually delivered value in coding and creative work while flagging concerning trends on the horizon. For those of us building digital workplaces, this matters because we need to separate the tools that genuinely boost productivity from the ones that create more work and risk than they solve. Here's the thing though: every year someone declares certain AI tools \"winners\" and others \"losers,\" and by next quarter half those predictions have flipped because organizations finally figured out what actually works in their messy reality.",
+        "date": "2026-12-14T18:20:10.161597+00:00"
+      }
+    ],
+    "digital-culture": [
+      {
+        "title": "LinkedIn Personal Brand Special Report: 103 tips to help you become an elite professional networker and transform your career",
+        "url": "https://www.fastcompany.com/91656612/linkedin-personal-brand-special-report-103-tips-to-help-you-become-an-elite-professional-networker-and-transform-your-career?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "The tool is designed to help employers measure and boost workforce well-being.",
-        "dwp_take": "EY launched the Vitality Index, a measurement tool aimed at helping employers track and improve worker well-being as burnout costs continue climbing. For digital workplace leaders, this matters because well-being directly impacts adoption of new tools, collaboration platforms, and overall digital transformation success. That said, another dashboard measuring another metric won't fix burnout if the core issue remains unchanged: people are still doing too much with too little support, now just measured more precisely.",
-        "date": "2026-12-13T16:56:35.389974+00:00"
+        "excerpt": "When Morgan Young was 16, she created a LinkedIn page as part of an assignment for her Girls Who Code class. The page lay mostly dormant until her freshman year at University of Nevada, Reno, when she",
+        "dwp_take": "A 16-year-old's dormant LinkedIn profile suddenly generated real engagement when she started posting about actual accomplishments like hackathon placements and internships. This matters because it proves that LinkedIn visibility isn't about gaming the algorithm or crafting some elaborate personal brand mythology, it's about sharing real work you're doing. Turns out the secret to elite networking was just doing interesting stuff and telling people about it, which is either reassuring or deeply disappointing depending on how much time you've spent optimizing your headline.",
+        "date": "2026-12-14T18:20:14.574760+00:00"
+      },
+      {
+        "title": "Is Your AI Employee Struggling? Try Saying \u2018I Love You\u2019",
+        "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+        "source": "Wired",
+        "category": "digital-culture",
+        "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+        "dwp_take": "Researchers found that AI systems perform better when given positive reinforcement and encouragement during interactions. This matters to digital workplace professionals because it suggests that how we communicate with AI tools could significantly impact their effectiveness, training, and integration into our daily workflows. Honestly, if I'm going to spend the next decade managing both human egos and digital ones, I'd rather just get a coffee machine that actually works and call it a day.",
+        "date": "2026-12-14T18:20:19.028382+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "SpaceX\u2019s $50 Billion Arizona AI Data Center Clears a Key Hurdle: What Comes Next",
-        "url": "https://www.techrepublic.com/article/news-spacex-arizona-ai-data-center/",
+        "title": "Kindle Scribe Colorsoft vs reMarkable Paper Pro: Which Handles PDFs Better?",
+        "url": "https://www.techrepublic.com/article/news-kindle-scribe-colorsoft-vs-remarkable-paper-pro/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "SpaceX won land-use approval for its proposed Arizona AI data center. Here\u2019s what still needs to happen before construction can start and power is available. The post SpaceX\u2019s $50 Billion Arizona AI D",
-        "dwp_take": "SpaceX just got the green light to move forward on a 50 billion dollar AI data center in Arizona after clearing local land-use approval. For digital workplace pros, this matters because massive compute infrastructure projects like this one will shape where companies can actually build the AI-powered collaboration tools and services we're all betting our budgets on. That said, watching Elon's team navigate Arizona zoning feels like watching someone try to assemble IKEA furniture with a flamethrower, so let's see if they actually get the power connected before we start cheering.",
-        "date": "2026-12-13T16:56:39.699063+00:00"
+        "excerpt": "The Kindle Scribe Colorsoft and reMarkable Paper Pro both support PDF annotation, but reported export problems, cloud controls, and subscription costs create important differences for workplace use. T",
+        "dwp_take": "Amazon's Kindle Scribe Colorsoft and reMarkable Paper Pro both let you mark up PDFs, but they're tripping over export issues, cloud syncing headaches, and subscription fees that make choosing between them actually matter. For teams trying to standardize on a digital notebook for document work, these friction points turn a simple gadget choice into a productivity decision that affects your whole workflow. After three decades watching people get excited about shiny hardware, I can tell you this: the tool that syncs your work reliably beats the one with better marketing every single time.",
+        "date": "2026-12-14T18:20:23.516852+00:00"
       },
       {
-        "title": "Experimental WSM Project Runs Mac Apps on Windows",
-        "url": "https://www.techrepublic.com/article/news-windows-subsystem-macos-apps/",
+        "title": "Microsoft Azure Outage Disrupts Storage, Databases and IndiGo Check-In",
+        "url": "https://www.techrepublic.com/article/news-microsoft-azure-storage-outage-indigo/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Windows Subsystem for macOS runs Mac apps on Windows in a virtual machine. See what Xcode requires and where hardware and Apple\u2019s license limit use. The post Experimental WSM Project Runs Mac Apps on ",
-        "dwp_take": "Microsoft has built an experimental Windows Subsystem for macOS that lets you run Mac applications directly on Windows machines through virtualization. This matters because it could finally crack the code on cross-platform compatibility, reducing the headaches IT departments face when managing mixed Mac and Windows environments. That said, don't expect this to be a silver bullet anytime soon, especially with Apple's licensing restrictions and the fact that Microsoft has been chasing this particular dragon for years with mixed results at best.",
-        "date": "2026-12-13T16:56:43.420725+00:00"
+        "excerpt": "Microsoft mitigated a multi-region Azure Storage outage that disrupted databases, virtual machines, and IndiGo check-in. Here\u2019s what IT teams should check. The post Microsoft Azure Outage Disrupts Sto",
+        "dwp_take": "Microsoft's Azure Storage went down across multiple regions, taking databases and VMs with it, which also knocked out IndiGo Airlines' check-in system. For digital workplace pros, this is a wake-up call that your entire infrastructure can evaporate regardless of how much you're paying for enterprise cloud services. After three decades in this space, I can tell you that \"highly available\" and \"redundant\" are great marketing terms until they're not, and that's exactly when you find out if your team actually has a backup plan or just has the word \"backup\" in their PowerPoint slides.",
+        "date": "2026-12-14T18:20:27.642212+00:00"
       },
       {
-        "title": "ElevenAI on Mac: Bot-Free Meeting Notes for Zoom, Teams, and Meet",
-        "url": "https://www.techrepublic.com/article/news-elevenai-meeting-notes-mac/",
+        "title": "Wandercraft Says Calvin Humanoid Moved 4,409 Pounds in Two Hours",
+        "url": "https://www.techrepublic.com/article/news-wandercraft-calvin-humanoid-4409-pounds/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "ElevenAI takes meeting notes on Mac without a bot joining the call. Here\u2019s what IT should check about recording consent, cloud storage, and AI access. The post ElevenAI on Mac: Bot-Free Meeting Notes ",
-        "dwp_take": "ElevenAI released a Mac app that automatically transcribes and summarizes Zoom, Teams, and Meet calls without requiring a bot to join the meeting. This matters because meeting transcription is table stakes now, and IT departments need to evaluate whether local processing, cloud storage policies, and consent workflows actually align with their governance standards or just feel like they do. The irony is that \"bot-free\" sounds better until you realize you're running AI processing on someone's laptop, which opens its own can of worms around data residency and what happens when that Mac gets sold or wiped.",
-        "date": "2026-12-13T16:56:47.393925+00:00"
+        "excerpt": "Wandercraft says its Calvin humanoid moved 4,409 pounds of cargo in two hours without a failed cycle. Here\u2019s what Renault\u2019s rollout still needs to show. The post Wandercraft Says Calvin Humanoid Moved",
+        "dwp_take": "A French robotics company claims their Calvin humanoid robot successfully moved over 4,400 pounds of cargo in two hours without any breakdowns. For digital workplace pros, this matters because warehouse automation and logistics operations are increasingly central to how modern workplaces function, and robots that actually work reliably are game-changers. That said, moving boxes in a controlled demo is one thing; ask me again when Calvin's doing this in a real warehouse at 3 AM on a Monday while everyone's yelling at it.",
+        "date": "2026-12-14T18:20:31.493018+00:00"
       },
       {
-        "title": "Huawei\u2019s New Lineup Spans a Wide Foldable and a 6.9mm Watch",
-        "url": "https://www.techrepublic.com/article/news-huawei-pura-x-max-watch-air-global-launch/",
+        "title": "Salesforce\u2019s Legacy Platform Events End Dec. 15: What IT Should Check",
+        "url": "https://www.techrepublic.com/article/news-salesforce-standard-volume-platform-events-retirement/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Huawei unveiled eight devices, including the Pura X Max foldable, 6.9 mm Watch Air, MatePad Air Z, earbuds and a Wi-Fi 7 router. See what buyers should check. The post Huawei\u2019s New Lineup Spans a Wide",
-        "dwp_take": "Huawei just dropped eight new devices including a wide foldable phone, an impressively thin watch, and some supporting hardware that rounds out their ecosystem. For digital workplace folks, this matters because foldables and ultra-thin wearables are creeping into enterprise mobility conversations, and IT teams need to start thinking about support, security, and management implications now. Honestly, the real question isn't whether these gadgets are cool, it's whether your company's MDM platform can actually handle them when executives start demanding them on the corporate network.",
-        "date": "2026-12-13T16:56:51.292837+00:00"
+        "excerpt": "Salesforce retires Standard-Volume Platform Events on Dec. 15. See how to migrate to High-Volume Platform Events and verify that integrations still work. The post Salesforce\u2019s Legacy Platform Events E",
+        "dwp_take": "Salesforce is shutting down its Standard-Volume Platform Events on December 15, forcing anyone still using them to migrate to High-Volume Platform Events and test their integrations. This matters because platform events are how Salesforce talks to other systems, so a botched migration means your data pipelines go silent and your whole ecosystem gets cranky. If you're still running on the old version at this point, you're basically that person who ignores the check engine light until the car stops on the highway.",
+        "date": "2026-12-14T18:20:35.284881+00:00"
       }
     ]
   }
