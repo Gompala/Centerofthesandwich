@@ -907,5 +907,140 @@
     "excerpt": "OpenAI\u2019s Skydive lets eligible ChatGPT users control Mac apps by voice or text. See how the rollout, permissions and shared usage limits affect IT teams. The post OpenAI Launches Skydive for Mac: What",
     "dwp_take": "OpenAI released Skydive, a tool that lets ChatGPT users control Mac applications through voice or text commands, with IT teams now needing to manage rollout, permissions, and usage limits. This matters because every new AI-powered automation tool that touches your Mac fleet introduces security questions, access control nightmares, and the inevitable \"wait, who can see what now?\" conversations with your legal team. Skydive is basically handing users a skeleton key to their applications, which is thrilling for productivity nerds and terrifying for anyone responsible for keeping company data from walking out the door.",
     "date": "2026-12-15T22:31:20.794936+00:00"
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "dwp_take": "Allstate got hammered by AI-powered cyberattacks that knocked out their systems, and they're only now coming clean about it publicly. This matters because it shows that even massive enterprises with serious security budgets can get caught flat-footed by AI-enhanced threats, and it should make every digital workplace leader rethink their incident response playbooks. The real comedy here is Allstate saying they don't expect material financial impact when they're still investigating. Tell that to the customers trying to file claims during an outage.",
+    "date": "2026-12-16T13:53:32.024737+00:00"
+  },
+  {
+    "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+    "url": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "SuperDial Inc., an artificial intelligence startup that\u2019s trying to automate the Byzantine administrative hurdles of the U.S. healthcare system, said today it has raised $38.5 million in Series B fund",
+    "dwp_take": "SuperDial just raised 38.5 million bucks to use AI for automating the nightmare conversations between healthcare providers and insurance companies. This matters to digital workplace folks because it shows how workflow automation is moving into industries where manual back and forth still burns thousands of employee hours every year. Look, if an AI startup can find this much money to fix healthcare's broken phone tag problem, your organization's finance team probably has ten equally stupid processes you're ignoring.",
+    "date": "2026-12-16T13:53:36.198342+00:00"
+  },
+  {
+    "title": "Copley raises $5M to let B2B marketers control the performance of their campaign efforts",
+    "url": "https://siliconangle.com/2026/12/16/copley-raises-5m-to-let-b2b-marketers-control-the-performance-of-their-campaign-efforts/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Copley Software Inc., an artificial intelligence-enabled software platform for business marketers, today announced a $5 million oversubscribed seed round led by Flybridge to launch its new ABM Agent, ",
+    "dwp_take": "Copley Software just closed a $5 million seed round to expand their AI platform that helps B2B marketers manage campaign performance and demand generation. For digital workplace teams, this matters because marketing and sales operations increasingly rely on these AI tools to coordinate across departments and move leads through systems faster. Look, another AI marketing tool getting funded is about as surprising as finding Slack notifications in your inbox, but the real question is whether it actually reduces the email chains between marketing and sales or just creates new ones.",
+    "date": "2026-12-16T13:53:40.221715+00:00"
+  },
+  {
+    "title": "Hostinger unveils hourly, pay-as-you-go access to Nvidia\u2019s GPUs for solo developers",
+    "url": "https://siliconangle.com/2026/12/16/hostinger-unveils-hourly-pay-as-you-go-access-to-nvidias-gpus-for-solo-developers/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "The Lithuanian web hosting giant Hostinger said today that it\u2019s betting on the belief that less is more for the vast majority of the world\u2019s artificial intelligence developers. Most of them don\u2019t need",
+    "dwp_take": "Hostinger is now offering hourly, pay-as-you-go access to Nvidia GPUs instead of forcing developers to commit to expensive long-term contracts or massive clusters. For digital workplace teams building internal AI tools, this matters because it finally makes experimenting with GPU-intensive work affordable for smaller teams and side projects. After thirty years watching enterprise tech, I'll say this: democratizing AI compute access is genuinely interesting, though I'll believe the pricing is actually reasonable once I see the first invoice.",
+    "date": "2026-12-16T13:53:44.200182+00:00"
+  },
+  {
+    "title": "Android 17 Upgrade Report Card: And then there were three",
+    "url": "https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "I\u2019ve been carefully measuring how different device-makers handle Android upgrades for a long time now \u2014 a (cough, cough) really long time now \u2014 and while certain trends have remained the same since th",
+    "dwp_take": "Google's latest Android 17 upgrade report shows the field of major device manufacturers has consolidated down to just three players worth tracking for enterprise deployment. This matters because IT teams betting on Android diversity for their mobile strategy now have fewer real options to evaluate and negotiate with, which frankly simplifies procurement but limits healthy competition. After three decades watching tech consolidation, I'll say it plainly: fewer players means less pressure to innovate on update speed and security, so your enterprise Android roadmap just got a lot more predictable and potentially a lot more expensive.",
+    "date": "2026-12-16T13:53:49.929365+00:00"
+  },
+  {
+    "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+    "url": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-th",
+    "dwp_take": "A new phishing kit called Hostile Harbor can hijack Microsoft 365 accounts in eighteen seconds by intercepting MFA prompts and using them to gain persistence even after password resets. This matters because every digital workplace professional managing Microsoft 365 tenants is now dealing with an attack vector that bypasses the supposedly protective layer of multi-factor authentication. The irony is brutal: we've spent years telling everyone to enable MFA, and now attackers have weaponized it into a faster route to account takeover than the old methods ever were.",
+    "date": "2026-12-16T13:53:53.862604+00:00"
+  },
+  {
+    "title": "In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026",
+    "url": "https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "John Gallant, a veteran of tech publishing and longtime editor of Network World, passed away on Dec. 12. It feels impossible to capture just how exceptional John was, but we\u2019ll do our best. John began",
+    "dwp_take": "John Gallant, a foundational figure in tech journalism who helped launch Network World in 1986 and spent four decades covering enterprise technology, passed away on December 12th at age 68. For digital workplace professionals, Gallant mattered because he chronicled the actual evolution of how we work, not the marketing version of it, holding vendors and enterprises accountable when they oversold solutions. The guy saw workplace tech go from token ring networks to whatever AI chaos we're in now, which means he earned the right to be cranky about hype, and honestly, we could use more cranky voices like his right now.",
+    "date": "2026-12-16T13:53:58.016371+00:00"
+  },
+  {
+    "title": "Semiconductor and tech infrastructure jobs boost US tech employment in November",
+    "url": "https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "Employment in the US tech sector grew in November, boosted by semiconductor and tech manufacturing, despite an overall employment slowdown. Tech industry employment grew by 4,900 jobs in November, acc",
+    "dwp_take": "The US tech sector added 4,900 jobs in November, driven by semiconductor and manufacturing roles, even as the broader economy shed 6,000 jobs overall. This matters because it signals where organizations are actually investing in infrastructure and hardware, which directly impacts what digital workplace tools and support your company will actually be able to afford and deploy. Here's the thing though: manufacturing jobs don't pay for your Slack workspace, so don't mistake semiconductor momentum for a sign that collaboration platform budgets are about to explode.",
+    "date": "2026-12-16T13:54:02.219924+00:00"
+  },
+  {
+    "title": "CEOs are the new politicians. That\u2019s a problem",
+    "url": "https://www.fastcompany.com/91657200/ceos-are-the-new-politicians-thats-a-problem?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "Bosses aren\u2019t inherently political. But in modern times, as leading a company seems to come with more power and influence than ever before, bosses are increasingly resembling political figures. That m",
+    "dwp_take": "CEOs are increasingly wielding political power and influence that rivals government officials, particularly tech leaders shaping AI policy. Digital workplace pros need to understand this shift because executive visibility and stance on social issues now directly impacts company culture, employee engagement, and whether your best talent stays or walks. Here's the thing: when your CEO becomes a polarizing political figure, your Slack channels become a minefield and HR's workload triples overnight.",
+    "date": "2026-12-16T13:54:06.269635+00:00"
+  },
+  {
+    "title": "RTO should focus less on the number of in-office days\u2014and more on this, research says",
+    "url": "https://www.fastcompany.com/91657944/rto-should-focus-less-on-number-of-in-office-days-and-more-on-this-research-says?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "Are employees more productive at home or in the office? Business leaders and economists have been grappling with this question since the pandemic prompted a massive increase in remote work nearly seve",
+    "dwp_take": "A new NBER study suggests that RTO mandates should stop obsessing over how many days employees sit in an office and instead focus on what actually matters for productivity. This matters because most organizations are still making return-to-office decisions based on seat time rather than outcomes, which means they're potentially wasting money on real estate while missing the real drivers of performance. Here's the thing: if your RTO strategy is basically \"butts in seats on Tuesday,\" you've already lost the plot, and this research just confirms what most of us figured out years ago.",
+    "date": "2026-12-16T13:54:10.400765+00:00"
+  },
+  {
+    "title": "What are companies getting wrong about AI? Here\u2019s what a survey of 21,500 workers found",
+    "url": "https://www.fastcompany.com/91657880/what-are-companies-getting-wrong-about-ai-heres-what-a-survey-of-21500-workers-found?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+    "source": "Fast Company",
+    "category": "digital-culture",
+    "excerpt": "In 2026, AI became almost ubiquitous in the workplace. The benefits, however, remain uneven. That\u2019s according to EY\u2019s 2026 Work Reimagined study, which found that AI adoption among employees rose from",
+    "dwp_take": "EY's survey of 21,500 workers found that while AI adoption skyrocketed to 95% in 2026, most companies are still fumbling the actual integration into workflows. This matters because there's a massive gap between having AI tools available and knowing how to use them effectively, which means billions spent on tools that aren't delivering promised productivity gains. Here's the kicker: companies love buying the shiny new thing, but they hate doing the unglamorous work of training people and rethinking processes to make it actually useful.",
+    "date": "2026-12-16T13:54:14.384428+00:00"
+  },
+  {
+    "title": "Windows 11 and Windows Server 2025 Get Emergency Hotpatches: Check Before Your Next Restart",
+    "url": "https://www.techrepublic.com/article/news-windows-emergency-hotpatches-startup-failure/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "A restart can expose a driver signature error. Microsoft's emergency hotpatches address the issue on eligible Windows 11 and Windows Server 2025 devices. The post Windows 11 and Windows Server 2025 Ge",
+    "dwp_take": "Microsoft dropped emergency hotpatches for Windows 11 and Server 2025 to fix a driver signature error that could brick your system after a restart. This matters because unplanned downtime is the enemy of productivity, and IT teams need to know which devices are vulnerable before they roll out patches. After thirty years in this space, I can tell you that \"emergency hotpatch\" is corporate speak for \"we really hope you weren't planning to restart today,\" so check your environment first.",
+    "date": "2026-12-16T13:54:22.319432+00:00"
+  },
+  {
+    "title": "Xiaomi 18 Pro vs. 18 Pro Max: Is the \u20b19,000 Upgrade Worth It Before Prices Rise?",
+    "url": "https://www.techrepublic.com/article/news-xiaomi-18-pro-vs-pro-max-apac-philippines/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "The Xiaomi 18 Pro Max costs \u20b19,000 more in the Philippines, but its larger battery did not last longer in one independent test. The post Xiaomi 18 Pro vs. 18 Pro Max: Is the \u20b19,000 Upgrade Worth It Be",
+    "dwp_take": "Xiaomi's 18 Pro Max costs nine grand more than the standard Pro model in the Philippines, but independent testing shows the bigger battery doesn't actually deliver longer battery life. For digital workplace folks buying devices for their teams or themselves, this is a straight cost versus benefit question where the benefit apparently doesn't show up. I'd skip the Max and pocket the savings, unless you really need that extra screen real estate for spreadsheets.",
+    "date": "2026-12-16T13:54:26.117498+00:00"
+  },
+  {
+    "title": "Safari Can Now Ask Sites Not to Sell Your Data. Will They Listen?",
+    "url": "https://www.techrepublic.com/article/news-safari-global-privacy-control/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Safari's new Global Privacy Control switch sends a request not to sell or share your data. Here's why some websites may still track you. The post Safari Can Now Ask Sites Not to Sell Your Data. Will T",
+    "dwp_take": "Safari just added a Global Privacy Control switch that tells websites not to sell or share your data, though compliance remains voluntary. This matters to digital workplace pros because employee data privacy and vendor management are now hitting mainstream tools, meaning you'll need to understand what your SaaS vendors are actually doing with employee information. The real question isn't whether Safari asked nicely, it's whether anyone's actually listening, which spoiler alert, they probably aren't without legal teeth behind it.",
+    "date": "2026-12-16T13:54:29.875324+00:00"
+  },
+  {
+    "title": "11 Cybersecurity Courses, From Basics to AI Threats, for $23",
+    "url": "https://www.techrepublic.com/article/advanced-cybersecurity-defense-mastery-bundle/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "This beginner-to-advanced bundle walks through VAPT, threat hunting, SOC work, and AI security in 26+ hours. The post 11 Cybersecurity Courses, From Basics to AI Threats, for $23 appeared first on Tec",
+    "dwp_take": "Someone's selling a massive cybersecurity bundle covering everything from penetration testing to AI threats for twenty-three bucks, which is basically the price of two coffees. This matters because digital workplace pros need security literacy to protect their organizations, and these kinds of affordable learning options make it actually possible instead of requiring a second mortgage. Honestly, at that price point, the real question isn't whether the content is good, it's whether you have enough time to actually finish it before the next crisis hits your Slack channel.",
+    "date": "2026-12-16T13:54:33.997862+00:00"
   }
 ]
