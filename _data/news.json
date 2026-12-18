@@ -1,129 +1,120 @@
 {
-  "generated": "2026-12-17T09:09:28.535061+00:00",
+  "generated": "2026-12-18T09:03:35.822437+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability",
-        "dwp_take": "A handful of former researchers at OpenAI and Anthropic have gone on record saying their employers cut corners on safety testing to move faster and stay ahead of competitors. This matters because if the AI tools we're integrating into our enterprise platforms aren't actually safe by design, we're inheriting serious governance and compliance risks that our security teams will eventually have to explain to auditors and executives. The irony is rich: we spent the last five years arguing that AI needs guardrails, and now it turns out the guardrails might have been more decorative than load-bearing.",
-        "date": "2026-12-17T09:08:31.986267+00:00"
+        "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "dwp_take": "Indian deep tech startups are hitting a wall with venture capitalists who suddenly got cold feet, with first-time funding deals dropping more than half last year. This matters because digital workplace innovation increasingly depends on deep tech breakthroughs in AI, security, and infrastructure, and when funding dries up in major markets, the entire ecosystem feels it. The irony is thick here: VCs spent years preaching about the next big thing, then scattered like pigeons the moment things got actually hard.",
+        "date": "2026-12-18T09:02:48.678531+00:00"
       },
       {
-        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-        "dwp_take": "Cyera just hit unicorn status on steroids, raising a billion dollars for software that watches what AI agents do before they cause chaos. This matters because every organization deploying AI assistants now has a real tool to keep those digital employees from going rogue and tanking your data security or compliance posture. Here's the thing though: if we need a billion-dollar company just to prevent AI agents from misbehaving, maybe we should ask harder questions about whether we're building these systems right in the first place.",
-        "date": "2026-12-17T09:08:36.060228+00:00"
+        "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "dwp_take": "Mercor's CEO came forward to explain why customers hit pause on their projects following a security incident, after someone claiming to be a competitor made allegations that turned out to be false. This matters because security incidents still spook buyers even after they're resolved, and startups in the digital workplace space need to communicate clearly about what happened and what they fixed. The whole thing reads like a reminder that in a crowded market, one security scare can tank momentum faster than you can say \"we've improved our authentication protocols.\"",
+        "date": "2026-12-18T09:02:52.502083+00:00"
       },
       {
-        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
         "source": "TechCrunch",
         "category": "ai-at-work",
-        "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-        "dwp_take": "Cognition just bought Zellic, marking their second cybersecurity acquisition in two months as they beef up their AI coding agent Devin with security capabilities. For digital workplace folks, this matters because secure code generation is becoming table stakes, not a nice-to-have, especially as more orgs deploy AI-assisted development tools across their teams. Cognition's playing chess while most vendors are still figuring out checkers, which is either reassuring or terrifying depending on whether you've already locked in your AI coding strategy.",
-        "date": "2026-12-17T09:08:39.971081+00:00"
+        "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "dwp_take": "Scott Lutnick is pushing for a software kill switch on advanced chips destined for export, essentially allowing manufacturers to remotely disable hardware that gets smuggled into restricted countries like China. This matters because it touches on supply chain security and the geopolitical chess match around AI compute, which increasingly lives in your corporate data centers and cloud infrastructure. Honestly, it's a clever idea in theory, but the moment you give anyone a remote off switch for your hardware, you've got a dependency you can't unsee, and that keeps me up at night from a resilience standpoint.",
+        "date": "2026-12-18T09:02:56.781050+00:00"
       },
       {
-        "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
-        "url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+        "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+        "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Apple Inc. has locked down its supply of essential memory chips for the foreseeable future, inking an $8.5 billion deal with the semiconductor firm Micron Technology Inc. to procure them from its U.S.",
-        "dwp_take": "Apple just committed 8.5 billion dollars to buying memory chips from Micron's Virginia factory, locking in U.S.-made supply for years to come. For digital workplace pros, this matters because supply chain stability directly impacts hardware refresh cycles, device availability, and ultimately whether your organization can actually equip people with the tools they need to work. The real story here is that even tech giants are tired of the supply chain roulette wheel, so they're just buying their way to peace of mind, which frankly is the most Apple move possible.",
-        "date": "2026-12-17T09:08:45.087395+00:00"
+        "excerpt": "Perplexity AI Inc. is pushing further into artificial intelligence agents and away from its conversational search roots with the launch of Perplexity for Engineering, a new coding agent capable of ope",
+        "dwp_take": "Perplexity launched a new AI coding agent that works across local, remote, and cloud environments, directly competing with Claude Code and Cursor. This matters because your teams are about to get pitched yet another AI tool that promises to speed up development, and you'll need to figure out if it actually solves problems or just adds another tab to an already crowded browser. The real question isn't whether Perplexity can code, it's whether anyone actually needs a fourth option when most shops are still figuring out how to use the first three without breaking production.",
+        "date": "2026-12-18T09:03:02.123892+00:00"
       }
     ],
     "tools-tech": [
       {
-        "title": "Gmail won\u2019t let you \u201cSend as\u201d another email address anymore \u2013 but there\u2019s a workaround",
-        "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
-        "source": "ZDNet",
-        "category": "tools-tech",
-        "excerpt": "Here\u2019s what you need to know about Google\u2019s upcoming changes to Gmail.",
-        "dwp_take": "Google is removing the \"Send as\" feature that let users send emails from alternative email addresses within Gmail, though a workaround exists for workspace administrators. This matters because plenty of organizations rely on this for managing multiple email identities, delegated sending, and maintaining client-facing consistency without switching accounts. Look, if Google keeps nickel-and-diming features like this, we're going to see more companies hedging their bets with alternative email platforms, which honestly might not be the worst outcome for competition.",
-        "date": "2026-12-17T09:08:49.584208+00:00"
-      },
-      {
-        "title": "Bot traffic grew 94% in 2026, says Cloudflare \u2013 but the internet isn\u2019t dead yet",
-        "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-        "source": "ZDNet",
-        "category": "tools-tech",
-        "excerpt": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
-        "dwp_take": "Cloudflare's data shows bot traffic nearly doubled last year, with AI training crawlers now competing with search engines for bandwidth and Claude pulling ahead of ChatGPT in agent requests. For digital workplace pros, this means your internal networks and content systems are getting hammered by bots you didn't invite, which affects performance, security, and costs in ways most organizations haven't budgeted for yet. The good news is the internet still works, the bad news is you're probably paying to feed AI companies' training data while your Slack messages take three seconds to load.",
-        "date": "2026-12-17T09:08:53.676092+00:00"
-      },
-      {
-        "title": "ChatGPT\u2019s new Skydive computer-control agent raises cost and privacy concerns",
-        "url": "https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html",
+        "title": "Classic Outlook gets a new lease on life as Microsoft delays its retirement",
+        "url": "https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "OpenAI unveiled a new voice-driven computer-use agent for ChatGPT this week, describing Skydive as \u201ca new interface for your computer.\u201d However, concerns around privacy, security, and cost present bar",
-        "dwp_take": "OpenAI released Skydive, a voice-controlled AI agent that watches your screen and controls your computer like a human would. For digital workplace leaders, this is the classic innovation-versus-risk problem: powerful automation tools that could save time but create serious questions about data security, employee privacy, and who's actually liable when the AI does something dumb. Most organizations aren't ready for this yet, and honestly, until someone figures out how to run an AI agent through your corporate network without losing sleep over compliance, Skydive is staying in the innovation sandbox where it belongs.",
-        "date": "2026-12-17T09:08:59.467026+00:00"
-      },
-      {
-        "title": "Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails",
-        "url": "https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "A flaw in Microsoft 365 allowed attackers to impersonate more than 100 companies in phishing emails that passed authentication checks, even when the companies had properly configured their defenses ag",
-        "dwp_take": "Microsoft 365 had a vulnerability that let attackers impersonate over 100 legitimate companies in phishing emails that looked authenticated even when those companies had their security set up correctly. This matters because your users are already drowning in suspicious emails, and now they can't even trust the technical signals that usually separate real from fake. The irony is thick here: we spend millions on email authentication infrastructure while platforms find new ways to undermine it, so maybe just go back to asking people to call you back directly if something smells fishy.",
-        "date": "2026-12-17T09:09:03.523790+00:00"
+        "excerpt": "Enterprises using classic Microsoft Outlook are getting a six-year reprieve. Redmond has announced that it is extending the support timeline for classic Outlook for Windows from 2029 to \u201cat least 2035",
+        "dwp_take": "Microsoft just gave classic Outlook users a six-year extension, pushing retirement from 2029 to 2035 and ditching its forced migration plan for 2027. This matters because it signals that enterprises weren't ready for the new Outlook and Microsoft heard the complaints loud and clear, buying time for actual testing and planning instead of panic. After thirty years watching software transitions, I'll say this: when Redmond has to delay a sunset deadline by that much, it means the replacement product wasn't ready for prime time, and frankly, that's on them for the aggressive timeline in the first place.",
+        "date": "2026-12-18T09:03:07.488061+00:00"
       }
     ],
     "digital-culture": [
       {
-        "title": "Managers are unprepared to lead a human-agent hybrid workforce",
-        "url": "https://www.worklife.news/sponsored/managers-are-unprepared-to-lead-a-human-agent-hybrid-workforce/?utm_campaign=worklifedis&utm_medium=rss&utm_source=general-rss",
-        "source": "WorkLife",
+        "title": "Workers are finding ways to cheat through onboarding\u2014and AI is making it easier",
+        "url": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Andrew Reece, Chief AI Scientist, BetterUp The introduction of AI agents into the corporate workforce is not like other technology disruptions. Unlike previous automation, agents are empowered to act ",
-        "dwp_take": "A new study shows that most managers lack the skills and frameworks to oversee teams where AI agents make autonomous decisions alongside human workers. This matters because digital workplace leaders are suddenly responsible for outcomes they can't fully control or predict, which fundamentally changes how you manage accountability, performance, and trust. After thirty years watching workplace tech roll out, I can tell you that every generation of leaders thinks the last disruption prepared them for the next one, and they're always wrong about this one.",
-        "date": "2026-12-17T09:09:09.306454+00:00"
+        "excerpt": "Harsimrat Sandhawalia was given about zero onboarding when he was working at one of the five Big Tech companies. \u201cI was given my computer and a person sitting next to me. I\u2019m like, \u2018What am I supposed",
+        "dwp_take": "Workers are increasingly bypassing formal onboarding processes and using AI tools to accelerate their entry into new roles, raising questions about knowledge retention and company culture integration. This matters because sloppy onboarding creates technical debt later, leaves people isolated, and means your carefully built institutional knowledge walks out the door when they inevitably leave. Here's the thing: if your onboarding is so bad that people feel forced to cheat their way through it with ChatGPT, the real problem isn't the workers, it's that your onboarding program was broken to begin with.",
+        "date": "2026-12-18T09:03:11.664470+00:00"
+      },
+      {
+        "title": "Working from home isn\u2019t the same experience for men and women",
+        "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "source": "Fast Company",
+        "category": "digital-culture",
+        "excerpt": "One of the most frequently touted benefits of remote work is that it makes it easier for employees to balance their professional and personal lives. But men may be reaping more of those benefits than ",
+        "dwp_take": "A new study found that women working from home struggle more than men to separate work and personal life, undermining one of remote work's supposed superpowers. This matters because if your digital workplace strategy assumes everyone benefits equally from flexibility, you're building on a faulty foundation that actually widens gender inequity. Here's the thing: we spent two decades solving the logistics of remote work and completely missed that the real obstacle isn't technology, it's who's still doing the housework when the Zoom call ends.",
+        "date": "2026-12-18T09:03:15.598639+00:00"
+      },
+      {
+        "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
+        "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+        "source": "Wired",
+        "category": "digital-culture",
+        "excerpt": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+        "dwp_take": "A coalition of AI researchers from OpenAI, Anthropic, and other companies is proposing to audit frontier AI labs by embedding AI agents inside them to monitor whether powerful models are operating safely and as intended. This matters because digital workplace leaders will increasingly face questions about AI governance, transparency, and risk management as these systems become embedded in their infrastructure and decision-making processes. The irony is delicious: we're proposing to solve our AI trust problem by trusting more AI, which is either brilliantly meta or exactly the kind of thinking that keeps security professionals up at night.",
+        "date": "2026-12-18T09:03:20.205989+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "FormAssembly Adds AI Intake Agents: What IT Should Test First",
-        "url": "https://www.techrepublic.com/article/news-formassembly-ai-intake-agents/",
+        "title": "H&R Block Deluxe + State 2026 Is $39.99 for Investors and Homeowners",
+        "url": "https://www.techrepublic.com/article/hr-block-tax-deluxe/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "What IT should test before replacing FormAssembly forms with AI chat or voice, from required fields and CRM records to a fallback for users who need it. The post FormAssembly Adds AI Intake Agents: Wh",
-        "dwp_take": "FormAssembly is rolling out AI intake agents to handle form submissions via chat and voice instead of traditional forms. This matters because half your users will love it and half will panic when their PDF form disappears, so IT needs a solid testing plan covering required fields, CRM integration, and fallback options before launch. My advice: test the fallback option first because I guarantee someone in accounting will need the old form at 4:47 PM on a Friday.",
-        "date": "2026-12-17T09:09:16.731170+00:00"
+        "excerpt": "Guided federal and state filing with support on stock options, Schedule A deductions, and 24/7 AI Tax Assist. The post H&R Block Deluxe + State 2026 Is $39.99 for Investors and Homeowners appeared fir",
+        "dwp_take": "H&R Block is offering their Deluxe tax software package with AI-powered assistance for $39.99 to handle complex returns including stock options and itemized deductions. This matters to digital workplace pros because it shows how consumer-facing software is now packaging AI support as table stakes rather than a premium add-on. After 30 years watching this industry, I'll say it plainly: when tax software is cheaper than a decent lunch and includes AI hand-holding, we've crossed into a world where every business tool needs an AI story or it looks broken.",
+        "date": "2026-12-18T09:03:24.438954+00:00"
       },
       {
-        "title": "How to Opt Out of AI Training: 5 Settings for ChatGPT, Gemini, Claude, and More",
-        "url": "https://www.techrepublic.com/article/news-ai-training-opt-out-settings/",
+        "title": "Set Up Your New Computer to Write by Voice With F5Type for $50",
+        "url": "https://www.techrepublic.com/article/f5type-ai-voice-to-text-lifetime-subscription/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Find the AI training opt-outs for ChatGPT, Gemini, Claude, LinkedIn, and X. See what each setting stops, what stays stored, and what to check before uploading. The post How to Opt Out of AI Training: ",
-        "dwp_take": "Major AI platforms are finally letting users opt out of having their conversations used to train AI models, though the actual protections vary wildly between services. For digital workplace folks, this matters because your employees are probably already using these tools with company data and have no idea what gets vacuumed up into training datasets. My take: opt-out settings are great PR, but they're basically the digital equivalent of asking companies to pinky promise they won't peek at your stuff, and we all know how that usually goes.",
-        "date": "2026-12-17T09:09:20.802113+00:00"
+        "excerpt": "Turn speech into clean, punctuated text in any app on Mac, Windows, iPhone, and Android on one lifetime plan. The post Set Up Your New Computer to Write by Voice With F5Type for $50 appeared first on ",
+        "dwp_take": "F5Type is offering a lifetime voice-to-text license for $50 that works across Mac, Windows, iPhone, and Android devices. For digital workplace pros dealing with meeting notes, documentation, and accessibility needs, this price point makes voice input actually practical instead of theoretical. I'll believe the \"clean, punctuated text\" claim when I see it, but honestly if it even gets you 70% there, you're saving yourself from some serious RSI and keyboard fatigue down the road.",
+        "date": "2026-12-18T09:03:28.154973+00:00"
       },
       {
-        "title": "Apple App Replacement Cheat Sheet: What Moves When an iPhone App Is Replaced?",
-        "url": "https://www.techrepublic.com/article/news-apple-app-replacement-cheat-sheet/",
+        "title": "Google\u2019s $1B FTC Deal: Schools Could Turn Off AI Overviews and AI Mode",
+        "url": "https://www.techrepublic.com/article/news-google-ftc-settlement-schools-ai-search-controls/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "See what Apple App Replacement moves on iPhone and iPad, when the old app is deleted, and what to check before transferring data, settings, and permissions. The post Apple App Replacement Cheat Sheet:",
-        "dwp_take": "Apple published guidance on what happens to your data, settings, and permissions when you replace an iPhone or iPad app. This matters because plenty of enterprise workers still use personal devices or company-issued iPhones, and app transitions are where data mysteriously vanishes and nobody knows why. Honestly, the fact that we needed a cheat sheet for this in 2024 tells you everything about how convoluted app ecosystems have become.",
-        "date": "2026-12-17T09:09:24.465635+00:00"
+        "excerpt": "A proposed $1 billion FTC settlement would give families and schools new Search controls. Here\u2019s what K-12 IT teams can check when Google rolls them out. The post Google\u2019s $1B FTC Deal: Schools Could ",
+        "dwp_take": "Google agreed to pay the FTC $1 billion and will give schools and families the ability to disable AI Overviews and AI Mode in Search. This matters because K-12 IT teams finally get actual control over what their users see instead of having Silicon Valley's latest experiment forced down their throats. After three decades watching tech vendors \"move fast and break things,\" I'm genuinely shocked that regulators managed to extract something useful: an off switch.",
+        "date": "2026-12-18T09:03:31.905160+00:00"
       },
       {
-        "title": "From MacBook Neo to Skydive: 5 Major Tech Launches of 2026",
-        "url": "https://www.techrepublic.com/article/news-2026-major-tech-launches/",
+        "title": "Adobe Unveils Tools for Retailers to Manage AI Shopping Agents",
+        "url": "https://www.techrepublic.com/article/news-adobe-commerce-ai-shopping-agents/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "From MacBook Neo and iPhone Duo to Microsoft 365 E7, Gemini 4, and Skydive, see what launched in 2026 and what IT teams should check before they adopt it. The post From MacBook Neo to Skydive: 5 Major",
-        "dwp_take": "Apple and Microsoft both dropped significant hardware and software updates in 2026, including new MacBook and iPhone models alongside Microsoft's E7 tier and AI upgrades like Gemini 4. For digital workplace leaders, this means another year of weighing adoption timelines, budget requests, and compatibility nightmares across increasingly fragmented device ecosystems. Here's the thing though: just because it's new doesn't mean your users need it, and I'd bet money half these launches solve problems nobody actually has.",
-        "date": "2026-12-17T09:09:28.534964+00:00"
+        "excerpt": "Adobe unveiled tools for AI shopping agents in Adobe Commerce. Here\u2019s what retail IT teams can test before letting agents place orders for their customers. The post Adobe Unveils Tools for Retailers t",
+        "dwp_take": "Adobe rolled out new tools within Adobe Commerce to help retailers control and manage AI shopping agents that can autonomously handle customer transactions. This matters because retail IT teams now need to understand governance, security, and oversight capabilities before unleashing AI agents into their commerce environments, which directly impacts both customer trust and operational risk. The irony is thick here: we spent decades trying to get employees to follow company policies, and now we're building guardrails to keep artificial employees from going rogue and tanking a sale.",
+        "date": "2026-12-18T09:03:35.822330+00:00"
       }
     ]
   }
