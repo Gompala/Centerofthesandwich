@@ -1,129 +1,92 @@
 {
-  "generated": "2026-12-20T08:57:17.751855+00:00",
+  "generated": "2026-12-21T09:59:20.630821+00:00",
   "categories": {
     "ai-at-work": [
+      {
+        "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "source": "TechCrunch",
+        "category": "ai-at-work",
+        "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+        "dwp_take": "Denis Villeneuve made a point to clarify that no AI was used in creating Dune, emphasizing that human creativity remained central to the filmmaking process. This matters to digital workplace pros because it highlights the growing pushback against AI as a creative tool and signals that high-stakes creative industries still value human judgment over algorithmic shortcuts. Look, a $190 million epic about humans fighting machines probably shouldn't be made by actual machines. The irony would be too much, even for TechCrunch.",
+        "date": "2026-12-21T09:58:42.243855+00:00"
+      },
       {
         "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
         "source": "TechCrunch",
         "category": "ai-at-work",
         "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
-        "dwp_take": "Anthropic is declining to open-source its latest AI models and limiting research access, claiming safety concerns while competitors like Meta release theirs freely. This matters to digital workplace pros because we're betting our collaboration tools, automation strategies, and knowledge management on these AI platforms, and restricted access means less transparency about what we're actually bringing into our organizations. Look, I've seen enough vendor lock-in tactics in 30 years to know that \"it's for safety\" and \"it's for your protection\" can mean very different things depending on who's signing the checks.",
-        "date": "2026-12-20T08:56:25.107849+00:00"
+        "dwp_take": "Anthropic is placing restrictions on how researchers can use Claude's API, limiting certain types of studies and commercial applications in ways competitors aren't. This matters because AI tools are increasingly embedded in our digital workplace platforms, and restricted research access means fewer independent eyes checking whether these systems actually work safely at scale. The real tell is that quote about expecting unpopularity, which feels like Anthropic basically admitting they're betting trust and principle will outlast the competitive pressure, and honestly, I'd rather work with a vendor that's willing to be unpopular than one that isn't.",
+        "date": "2026-12-21T09:58:46.640249+00:00"
       },
       {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-        "dwp_take": "Anthropic is publicly calling for slower AI development while investors are betting billions on rapid growth and massive returns. This matters because whatever AI governance frameworks eventually shape enterprise tools will directly affect how your digital workplace evolves, what risks you inherit, and whether you're managing systems built for safety or speed. The real tension here isn't between safety and progress, it's between what makes good business sense in the short term and what prevents your company from becoming a beta tester for someone else's experiment.",
-        "date": "2026-12-20T08:56:29.058848+00:00"
-      },
-      {
-        "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
-        "url": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical/",
+        "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+        "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Congress and state legislators are finally catching up to the concerns of their constituents about artificial intelligence\u2019s actual and potential harms. This week, four states sued AI labs such as Ope",
-        "dwp_take": "Four states are suing major AI labs over insufficient safety practices, while Google ponied up a billion dollars in a related settlement and regulators are finally waking up to real AI risks. This matters because digital workplace leaders will soon be operating under actual legal frameworks instead of the current wild west of AI adoption, which means your chatbots and automation tools need auditable safety practices yesterday. After thirty years watching tech outrun regulation, I'm cautiously optimistic that government moving at government speed might actually be faster than the last time they tried this with social media.",
-        "date": "2026-12-20T08:56:33.775598+00:00"
+        "excerpt": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking fo",
+        "dwp_take": "OpenAI is facing tougher lending conditions as investors demand shorter repayment periods and stricter terms for new capital. This matters because it signals that even AI darlings are facing financial reality checks, and when the bleeding-edge infrastructure plays start sweating lenders, it filters down to enterprise tech spending. If OpenAI is having trouble getting cheap money, your company's AI budget probably just got a lot more competitive.",
+        "date": "2026-12-21T09:58:51.632743+00:00"
       },
       {
-        "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-        "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+        "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
+        "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence op",
-        "dwp_take": "Savitar Enterprises just landed $45 million to expand its AI operating system that helps energy and utility companies manage critical infrastructure inspection and maintenance. This matters because digital workplace professionals increasingly support mission-critical sectors where AI is becoming the backbone of operations, not just a nice-to-have feature. Here's the thing though: if your AI operating system can't keep the lights on, no amount of funding changes the fact that you're only as good as your last outage.",
-        "date": "2026-12-20T08:56:37.258596+00:00"
+        "excerpt": "The U.S. Senate passed a package of artificial intelligence chip export control bills by unanimous consent early today, sending the legislation to the House after weeks of hearings on the smuggling of",
+        "dwp_take": "The Senate unanimously passed export control legislation restricting AI chip sales to China, following investigations into Nvidia chip smuggling operations. This matters to digital workplace folks because it signals serious government intent around AI infrastructure security and will reshape vendor sourcing strategies, compliance requirements, and international collaboration on tools and platforms. Here's the thing: while lawmakers are busy controlling chips heading out the door, most enterprises still can't control the shadow AI already running inside their firewalls.",
+        "date": "2026-12-21T09:58:55.458526+00:00"
       }
     ],
-    "tools-tech": [
-      {
-        "title": "Classic Outlook gets a new lease on life as Microsoft delays its retirement",
-        "url": "https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "Enterprises using classic Microsoft Outlook are getting a six-year reprieve. Redmond has announced that it is extending the support timeline for classic Outlook for Windows from 2029 to \u201cat least 2035",
-        "dwp_take": "Microsoft just kicked classic Outlook's retirement date from 2029 to 2035, giving enterprises six extra years before they absolutely have to migrate. This matters because it signals that new Outlook still isn't ready for primetime, and IT teams can finally stop sweating their migration timelines for a bit longer. After years of pushing the new version like it was the second coming, Microsoft basically admitted the old workhorse still has plenty of gas left in the tank.",
-        "date": "2026-12-20T08:56:43.661042+00:00"
-      }
-    ],
+    "tools-tech": [],
     "digital-culture": [
       {
-        "title": "Private equity\u2019s next target is your 401(k). How to keep risky \u2018alternative assets\u2019 out of your retirement nest egg",
-        "url": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "Top 10 business books of 2026",
+        "url": "https://www.fastcompany.com/91660798/top-10-business-books-2026?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Over the past 15 years, I\u2019ve become suspicious of any claim that a new innovation will \u201cdemocratize\u201d an industry. Elizabeth Holmes claimed Theranos would democratize healthcare. Robinhood declared tha",
-        "dwp_take": "Private equity firms are increasingly pushing their way into 401(k) plans by marketing alternative assets as innovative investment options for everyday workers. This matters because digital workplace professionals often manage benefits communications and enrollment platforms where these offerings appear, making you a potential gatekeeper between employees and risky financial products dressed up in democratization language. The irony is thick here: the same \"innovation\" rhetoric that landed Elizabeth Holmes in prison now shows up in your benefits portal, except this time it's coming with a glossy three-deck presentation and a compliance checkbox.",
-        "date": "2026-12-20T08:56:48.529866+00:00"
-      },
-      {
-        "title": "5 new rules on co-existing with AI",
-        "url": "https://www.fastcompany.com/91654647/5-new-rules-coexisting-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "Below, Ethan Mollick shares five key insights from his new book, Co-Existence: The Next Phase of AI. Ethan is a professor at the Wharton School of the University of Pennsylvania, where he studies AI\u2019s",
-        "dwp_take": "Ethan Mollick, a Wharton professor who studies AI's workplace impact, shared five new guidelines for how humans and AI should coexist based on his new book. For digital workplace professionals, this matters because we're the ones actually implementing AI tools into real teams and workflows, so frameworks for healthy coexistence beat both blind adoption and paranoid rejection. Honestly, after thirty years I've seen enough workplace technologies promised as silver bullets to know that the real trick is never the tool itself, it's always about how people actually use it.",
-        "date": "2026-12-20T08:56:52.476890+00:00"
-      },
-      {
-        "title": "Why women should build a career advisory board",
-        "url": "https://www.fastcompany.com/91657916/why-women-should-build-a-career-advisory-board?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "One of the first pieces of advice I received when I began my career was to find a mentor. It was good advice. For decades, mentorship has been one of the best ways for women to find the kind of relati",
-        "dwp_take": "Fast Company is arguing that women need to assemble personal advisory boards rather than relying on single mentors, recognizing that modern careers zigzag through different roles and industries instead of following one straight path. This matters to digital workplace folks because it highlights how we need to rethink our internal mentoring programs, knowledge-sharing platforms, and networking tools to support multiple relationships instead of the outdated one-mentor model. Honestly, this advice applies to everyone regardless of gender, but of course it took us three decades to figure out that one mentor can't cover all the bases in a world where careers look like spaghetti now.",
-        "date": "2026-12-20T08:56:56.783342+00:00"
-      },
-      {
-        "title": "Hiring program in energy tech sector enlists military veterans to fill data center skills gap",
-        "url": "https://www.worklife.news/talent/hiring-program-in-energy-tech-sector-enlists-military-veterans-to-fill-data-center-skills-gap/?utm_campaign=worklifedis&utm_medium=rss&utm_source=general-rss",
-        "source": "WorkLife",
-        "category": "digital-culture",
-        "excerpt": "With an unprecedented surge in demand for skilled technicians, Schneider Electric eyes talent with military experience.",
-        "dwp_take": "Schneider Electric is launching a hiring initiative to recruit military veterans for data center technician roles, tapping into a talent pool that's often overlooked despite having solid technical foundations. This matters because the digital workplace relies on physical infrastructure, and when data centers can't staff up, everyone's collaboration tools and cloud services slow to a crawl. Here's the thing: veterans bring discipline, security clearances, and they actually show up on time, which apparently is now a competitive advantage in tech hiring.",
-        "date": "2026-12-20T08:57:01.783940+00:00"
+        "excerpt": "From rethinking how we spend our time to navigating an AI-powered workplace, this year\u2019s standout business books challenge conventional wisdom about work, leadership, and success. Here are our picks f",
+        "dwp_take": "Fast Company rounded up ten business books from 2026 that focus on time management, AI in the workplace, and rethinking traditional leadership models. For digital workplace pros, these books signal what the industry thinks matters right now: adapting to AI, managing attention in an increasingly fragmented work environment, and questioning old assumptions about how we lead. Here's the thing though: if you're waiting for a book to tell you how to navigate AI at work, you're already behind the curve.",
+        "date": "2026-12-21T09:59:00.079082+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Can GPT-6.3 Astra Read Lips? What OpenAI\u2019s Model Can Do With Video",
-        "url": "https://www.techrepublic.com/article/news-gpt-6-3-astra-lip-reading-video/",
+        "title": "8 Financial Dashboard Examples: What a Growing Business Should Track in 2027",
+        "url": "https://www.techrepublic.com/article/financial-dashboard-examples/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Can GPT-6.3 Astra read lips? See what two creator tests found, how OpenAI\u2019s model analyzes video, and why consent matters when people are filmed in public. The post Can GPT-6.3 Astra Read Lips? What O",
-        "dwp_take": "OpenAI's latest model can apparently analyze video content in ways that go beyond what most people expect, including potential lip reading capabilities. This matters to digital workplace pros because video surveillance, meeting recordings, and AI analysis of employee communications are already thorny issues, and this just added another layer of complexity to the consent and privacy conversations you need to have. The real question isn't whether the AI can read lips, it's whether your organization has even thought about what happens when it can and nobody told the people in the meeting.",
-        "date": "2026-12-20T08:57:05.948858+00:00"
+        "excerpt": "Explore eight financial dashboard examples, the key metrics to track, and how to create dashboards in QuickBooks Online Advanced to monitor business performance. The post 8 Financial Dashboard Example",
+        "dwp_take": "TechRepublic published a roundup of eight financial dashboards that growing businesses should monitor in 2027, with specific guidance on building them in QuickBooks Online Advanced. This matters to digital workplace pros because finance teams are increasingly embedded in broader workplace ecosystems, and knowing what metrics matter helps you build better integrations and dashboards across your tools. Here's the thing though: most companies still can't decide which metrics to actually track, so adding eight more examples to the pile might just give people eight more ways to feel behind.",
+        "date": "2026-12-21T09:59:08.212988+00:00"
       },
       {
-        "title": "This Week in Tech: Smart Glasses, AI Homework, and the Fight Over the Off Switch",
-        "url": "https://www.techrepublic.com/article/this-week-in-tech-smart-glasses-ai-homework-and-the-fight-over-the-off-switch/",
+        "title": "Mistral 5 Nano vs Flash: Which Can You Run on Your Own Hardware?",
+        "url": "https://www.techrepublic.com/article/news-mistral-5-nano-vs-flash/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "See what you missed in Daily Tech Insider from Dec. 14\u201318. The post This Week in Tech: Smart Glasses, AI Homework, and the Fight Over the Off Switch appeared first on TechRepublic.",
-        "dwp_take": "TechRepublic covered major tech stories this week including developments in smart glasses, AI tools for homework, and ongoing debates about whether workers can actually turn off from their jobs. For digital workplace leaders, smart glasses represent another layer of always-on connectivity and potential surveillance concerns, while the \"off switch\" conversation directly hits the core issue of burnout and boundary-setting in hybrid work. Here's the thing: we can ship workers all the fancy hardware in the world, but if we don't fix the culture that expects constant availability, we're just giving people more expensive ways to stay exhausted.",
-        "date": "2026-12-20T08:57:10.031090+00:00"
+        "excerpt": "Compare Mistral 5 Nano and Flash on GPU requirements, API pricing, and licensing. See when to self-host, use an API, or test a smaller model on a laptop. The post Mistral 5 Nano vs Flash: Which Can Yo",
+        "dwp_take": "Mistral released two new AI models with different hardware footprints, letting organizations choose between running them locally or via API depending on their infrastructure. This matters because digital workplace teams are suddenly having actual conversations about whether to self-host AI or cloud it, which beats the usual \"we need AI\" hand-waving that goes nowhere. The real story is that smaller models are finally viable on regular hardware, so your company might actually ship an AI tool before the next fiscal review cycle instead of waiting for the enterprise license to clear procurement.",
+        "date": "2026-12-21T09:59:12.591492+00:00"
       },
       {
-        "title": "TikTok\u2019s $2 Billion EU Fine: The Beginning of the End for Infinite Scroll?",
-        "url": "https://www.techrepublic.com/article/news-tiktok-eu-fine-infinite-scroll-emea/",
+        "title": "ASUS Adds 24GB RTX Spark Laptops in Japan: What Buyers Should Know",
+        "url": "https://www.techrepublic.com/article/news-asus-proart-24gb-rtx-spark-laptops-japan/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "The EU fined TikTok \u20ac1.91 billion over addictive design. See what regulators want changed, when TikTok must respond, and what users can expect next. The post TikTok\u2019s $2 Billion EU Fine: The Beginning",
-        "dwp_take": "The EU slapped TikTok with a 1.91 billion euro fine for deliberately designing addictive features, forcing the platform to prove it can dial back the engagement manipulation. Digital workplace leaders need to pay attention here because these regulatory patterns will eventually reach corporate collaboration tools, and your Slack or Teams setup could face similar scrutiny if it's engineered to trap users in endless scrolling instead of enabling actual work. Honestly, if the EU can make TikTok blink, maybe there's hope that someday we'll get notification settings that don't require a PhD to configure.",
-        "date": "2026-12-20T08:57:14.085808+00:00"
+        "excerpt": "ASUS Japan added 24GB ProArt P14 and P16 laptops with Nvidia RTX Spark. See local prices, what shared memory means, and what to test before buying. The post ASUS Adds 24GB RTX Spark Laptops in Japan: ",
+        "dwp_take": "ASUS Japan launched new ProArt P14 and P16 laptops with Nvidia RTX Spark GPUs and 24GB shared memory aimed at creative professionals. For digital workplace folks, this matters because your creative teams are always asking for better GPU performance and longer battery life without lugging around desktop replacements. Here's the reality check: shared memory sounds nice in marketing slides, but you'll want your designers actually testing these before you approve the purchase orders, because shared memory performance varies wildly depending on what software they're actually running.",
+        "date": "2026-12-21T09:59:16.533396+00:00"
       },
       {
-        "title": "Why Security Concerns Could Slow AI Projects in 2027",
-        "url": "https://www.techrepublic.com/article/news-why-security-concerns-could-slow-ai-projects-2027/",
+        "title": "5 Ways Workplace Tech Changed in 2026 and What IT Should Check",
+        "url": "https://www.techrepublic.com/article/news-workplace-tech-changes-2026/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Kiteworks\u2019 2027 survey finds security concerns could delay AI projects. See how access limits, tested kill switches, and audit trails can help teams prepare. The post Why Security Concerns Could Slow ",
-        "dwp_take": "Kiteworks' 2027 survey is warning that security concerns will likely pump the brakes on AI rollouts next year, with access controls, kill switches, and audit trails emerging as critical safeguards. This matters because digital workplace leaders are under pressure to deploy AI fast while IT security teams are rightfully nervous about handing it the keys to the kingdom. Here's the thing: the companies that win won't be the ones racing to deploy AI first, they'll be the ones who've actually thought through what happens when things go sideways.",
-        "date": "2026-12-20T08:57:17.751750+00:00"
+        "excerpt": "From Google Meet notes to Windows 11 support and French e-invoicing, see five workplace tech changes from 2026 and what IT teams should verify for 2027. The post 5 Ways Workplace Tech Changed in 2026 ",
+        "dwp_take": "Google rolled out Meet notes, Windows 11 kept evolving, and French e-invoicing requirements shifted, among other workplace tech changes in 2026 that IT teams need to audit heading into 2027. This matters because digital workplace pros can't just adopt new features blindly; compliance gaps, integration failures, and security holes hide in the details of these updates. After thirty years of watching IT scramble to catch up with what vendors dropped on them, I'll say it again: the tech changed, sure, but the real work is always in the verification phase that nobody budgets time for.",
+        "date": "2026-12-21T09:59:20.630716+00:00"
       }
     ]
   }
