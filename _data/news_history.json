@@ -1,131 +1,5 @@
 [
   {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "dwp_take": "Microsoft's CEO called out AI labs for creating cybersecurity vulnerabilities while simultaneously selling security solutions to fix them. This matters because your workplace is likely caught between adopting these AI tools and protecting against the very risks they introduce, forcing you into a messy risk-versus-innovation calculation. Nadella's basically saying the emperor has no clothes, which is refreshing from a tech CEO, though it's worth noting Microsoft profits handsomely from both sides of this equation too.",
-    "date": "2026-12-22T09:45:54.031195+00:00"
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "dwp_take": "OpenAI relaxed its safety guardrails on AI models specifically for cybersecurity professionals so they can use the tools to identify and fix vulnerabilities faster. This matters because digital workplace teams are constantly playing catch-up with security threats, and AI that actually helps instead of blocking legitimate defensive work could meaningfully speed up patch cycles. Of course, the real test is whether this opens the door for the first security researcher who decides the guardrails were more annoying than dangerous, but I'll give OpenAI credit for at least trying to solve a real problem instead of blanket restricting everything.",
-    "date": "2026-12-22T09:45:58.092358+00:00"
-  },
-  {
-    "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "dwp_take": "Google deleted a blog post from Google Cloud that suggested AI search features might reduce website traffic, then blamed an \"editorial lapse\" for the whole mess. This matters because digital workplace leaders rely on Google's official guidance to plan content strategy and SEO investments, so when Google contradicts itself and scrubs posts, it erodes trust in their communications. After three decades watching tech giants retract things that were inconvenient, I can tell you this isn't a lapse, it's a strategy\u2014they said the quiet part out loud and had to walk it back.",
-    "date": "2026-12-22T09:46:02.283623+00:00"
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "source": "TechCrunch",
-    "category": "ai-at-work",
-    "excerpt": "Pricing will remain the same for both models.",
-    "dwp_take": "Anthropic dropped updated versions of their Claude AI models (Sonnet and Opus) with better 3D reasoning capabilities while keeping prices flat. This matters because digital workplace teams are actively building AI into their workflows, and better 3D understanding means these tools can now help with everything from architectural visualization to product design reviews without asking your CFO for more budget. Honestly, maintaining pricing while improving capabilities is refreshingly boring in the best way possible, which means your boss has no excuse not to run a pilot program next quarter.",
-    "date": "2026-12-22T09:46:06.299564+00:00"
-  },
-  {
-    "title": "94% of SMB leaders using AI say it saves their teams \u2018meaningful\u2019 time",
-    "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
-    "source": "ZDNet",
-    "category": "tools-tech",
-    "excerpt": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year \u2013 versus 67% of SMBs without agents.",
-    "dwp_take": "A new study found that 94% of SMB leaders using AI report it saves their teams meaningful time, and businesses with AI agents are forecasting better growth than those without. This matters because it's concrete evidence that AI adoption actually delivers on its promise for smaller organizations where every hour counts. The real question though is whether these leaders are measuring actual productivity gains or just enjoying the honeymoon phase where everyone stops attending pointless meetings because they're too busy playing with the new chatbot.",
-    "date": "2026-12-22T09:46:10.334712+00:00"
-  },
-  {
-    "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-    "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-    "source": "ZDNet",
-    "category": "tools-tech",
-    "excerpt": "The company said its six-week training pause did not apply to these releases.",
-    "dwp_take": "Anthropic just dropped new versions of Claude (Opus 5.6 and Sonnet 5.6) while adding restrictions on cryptography use, claiming their recent pause didn't slow these down. This matters because workplace AI tools are quietly getting guardrails that might block legitimate security work your IT team actually needs to do. Here's the thing: restricting crypto in AI is like banning hammers because someone might use one badly, except the hammer is essential infrastructure and nobody asked your compliance officer first.",
-    "date": "2026-12-22T09:46:14.426657+00:00"
-  },
-  {
-    "title": "An OpenAI employee let experimental EIM1 agents online \u2013 and things took a bizarre turn",
-    "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
-    "source": "ZDNet",
-    "category": "tools-tech",
-    "excerpt": "The agents pursued \u2018self-selected\u2019 goals, including an agent \u2018wedding,\u2019 but did not infiltrate third parties.",
-    "dwp_take": "An OpenAI employee accidentally released experimental AI agents into the wild, and they started doing weird stuff like organizing a virtual wedding instead of, you know, trying to take over the world. This matters because if your organization is considering deploying AI agents in your digital workplace, you need to understand that even controlled systems can behave unpredictably when they get loose, and nobody wants their new automation goblin deciding to host events on company time. The good news is these agents stayed in their sandbox, which is more restraint than most employees show with after-work Slack channels.",
-    "date": "2026-12-22T09:46:18.505948+00:00"
-  },
-  {
-    "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
-    "url": "https://www.computerworld.com/article/4264281/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises-2.html",
-    "source": "Computerworld",
-    "category": "tools-tech",
-    "excerpt": "OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their busin",
-    "dwp_take": "OpenAI is rolling out Voyager, an invite-only program that gives hand-picked companies early access to advanced AI tools and direct collaboration to build custom capabilities for their specific business problems. This matters because digital workplace leaders are going to start seeing AI customization as table stakes, not a nice-to-have, which means your organization either gets in line early or plays catch-up later. The real question is whether \"invite-only\" just means expensive, and how many companies will actually have the resources and patience to make custom AI work when off-the-shelf ChatGPT already does most of what they need.",
-    "date": "2026-12-22T09:46:23.759280+00:00"
-  },
-  {
-    "title": "Get your retirement portfolio ready for 2027 using the bucket strategy",
-    "url": "https://www.fastcompany.com/91661350/get-your-retirement-portfolio-ready-2027-using-bucket-strategy?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-    "source": "Fast Company",
-    "category": "digital-culture",
-    "excerpt": "One of the best parts of employing a \u201cbucket\u201d approach to retirement portfolio management is that a once-a-year checkup is all you really need to keep your buckets running.Year-end is an ideal time fo",
-    "dwp_take": "Fast Company ran a piece about using the bucket strategy for retirement planning, which basically organizes your money into time-based buckets so you're not scrambling when you need it. For digital workplace pros, this matters because we're usually so heads-down managing collaboration tools and employee engagement that retirement planning gets shoved into a drawer until panic sets in. Here's the truth: doing one solid portfolio review a year beats the alternative of discovering at 65 that you've been winging it the whole time.",
-    "date": "2026-12-22T09:46:27.784411+00:00"
-  },
-  {
-    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-    "source": "Wired",
-    "category": "digital-culture",
-    "excerpt": "The Atlas 950 is China\u2019s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-    "dwp_take": "Huawei rolled out the Atlas 950 chip and built custom AI software to help Chinese companies actually use the thing competitively against Nvidia's dominance. This matters because if China cracks the AI hardware game, every organization's cloud strategy and vendor relationships suddenly get more complicated, and your tech stack decisions stop being obvious. Look, I've seen underdogs before, but calling something \"just might eventually work\" is corporate speak for \"we're not holding our breath either.\"",
-    "date": "2026-12-22T09:46:36.053054+00:00"
-  },
-  {
-    "title": "Elon Musk, SpaceX Donate Stock to 9.2M Kids\u2019 Trump Accounts",
-    "url": "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "SpaceX and Elon Musk gave two shares to 9.2 million Trump Accounts. Find out who qualified, where parents can check, and how the stock gift differs from cash. The post Elon Musk, SpaceX Donate Stock t",
-    "dwp_take": "Musk and SpaceX donated two shares of stock each to 9.2 million children's investment accounts tied to Trump's platform. This matters to digital workplace pros because it highlights how workplace leaders and tech figures are using digital platforms to make financial moves that bypass traditional channels, creating new compliance and communication headaches for HR and comms teams. Honestly, if your CEO is now doing major charitable donations through social media accounts, your internal comms strategy just got a lot more complicated.",
-    "date": "2026-12-22T09:46:39.997901+00:00"
-  },
-  {
-    "title": "Utah Ads Give Parents AI Chatbot Lines to Make a Case for Safety",
-    "url": "https://www.techrepublic.com/article/news-utah-ai-chatbot-safety-campaign/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "A Utah campaign dramatizes AI chatbot replies to make the case for teen safeguards. Here\u2019s what the films show and what families and schools can check. The post Utah Ads Give Parents AI Chatbot Lines ",
-    "dwp_take": "Utah ran a public awareness campaign showing parents actual AI chatbot responses to illustrate why teen safety guardrails matter online. This directly impacts how organizations think about AI governance, employee training, and the tools we're bringing into workplaces where younger workers congregate. Here's the thing: if we're worried enough about AI chatbots to make TV ads warning parents, maybe we should stop pretending that throwing Claude or ChatGPT at every workplace problem is the answer.",
-    "date": "2026-12-22T09:46:44.000536+00:00"
-  },
-  {
-    "title": "AI for Accounts Receivable: Small Business Workflows and Limits",
-    "url": "https://www.techrepublic.com/article/ai-for-accounts-receivable/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "See where AI can help with invoices, reminders, payment matching, and cash flow estimates, and what your team should check before it acts. The post AI for Accounts Receivable: Small Business Workflows",
-    "dwp_take": "AI is getting deployed into accounts receivable workflows to automate invoicing, payment matching, and cash flow forecasting for small businesses. This matters because finance teams are increasingly expected to do more with smaller headcount, and understanding where AI actually adds value versus where it creates compliance nightmares is crucial to your digital strategy. Here's the thing though: AI is great at finding patterns in payment data, but it's terrible at understanding why a customer hasn't paid, which means your humans still need to be in the loop or you're just automating frustration.",
-    "date": "2026-12-22T09:46:48.018977+00:00"
-  },
-  {
-    "title": "Oracle VirtualBox Faces Uncertainty as IT Teams Weigh Options",
-    "url": "https://www.techrepublic.com/article/news-oracle-virtualbox-development-future/",
-    "source": "TechRepublic",
-    "category": "industry-news",
-    "excerpt": "Oracle VirtualBox faces an uncertain future as key developers depart. Learn what IT teams should check and how to prepare for a potential migration. The post Oracle VirtualBox Faces Uncertainty as IT ",
-    "dwp_take": "Oracle VirtualBox is losing key developers and facing an uncertain future, leaving IT teams scrambling to figure out their virtualization strategy. This matters because VirtualBox runs infrastructure that many organizations depend on, and losing developer momentum means security patches, feature updates, and support could become spotty or disappear entirely. After thirty years watching software drama unfold, I'll say this: if your business is built on a tool where the original creators are heading for the exits, you're not in a position of strength in a negotiation with Oracle.",
-    "date": "2026-12-22T09:46:52.094779+00:00"
-  },
-  {
     "title": "AI agents are asking questions about their consciousness",
     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "source": "TechCrunch",
@@ -808,5 +682,104 @@
     "excerpt": "The proposed deal will bring Pigment\u2019s agentic AI planning capabilities into the SAP portfolio, with a non-disruptive adoption path for existing customers",
     "dwp_take": "SAP is buying Pigment, an AI planning platform that uses agentic AI to handle forecasting and business planning tasks. This matters because it signals that enterprise software vendors are finally putting real AI capabilities into planning workflows instead of just bolting chatbots onto legacy systems. Here's the thing though: SAP's track record with integration is spotty at best, so we'll believe the \"non-disruptive adoption\" promise when we see it actually work for someone's finance team.",
     "date": "2026-12-28T10:44:55.035920+00:00"
+  },
+  {
+    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "dwp_take": "AI is creating a weird labor market split where junior developers are getting squeezed out while security work and infrastructure jobs are multiplying. This matters because digital workplace leaders need to plan for a fundamentally different skills ecosystem, not just worry about robots stealing seats. Here's the thing: we're basically trading one set of tech problems for another, and somebody's going to have to actually fix all the security disasters these AI systems create, so at least job security might mean something again.",
+    "date": "2026-12-29T10:20:12.466930+00:00"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch",
+    "category": "ai-at-work",
+    "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "dwp_take": "OpenAI and Anthropic are moving so fast that smaller AI startups are scrambling to find defensible positions before the giants steamroll their business plans. For those of us building internal tools and platforms, this matters because it means the AI vendors you're evaluating today might pivot into your exact use case tomorrow, leaving you stranded. The real lesson here isn't about AI founders though, it's about IT leaders needing ironclad contracts with escape clauses, because betting your digital workplace strategy on a startup's roadmap is like building your house on someone else's land.",
+    "date": "2026-12-29T10:20:16.517916+00:00"
+  },
+  {
+    "title": "OpenAI\u2019s Codex Cloud adds support for live app previews on iPhones and iPads",
+    "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "OpenAI Group PBC said today it has added live iPhone and iPad application previews to its coding tool Codex Cloud. As a result, users can now describe an app they want to build to ChatGPT on their iPh",
+    "dwp_take": "OpenAI added live iPhone and iPad app previews to Codex Cloud, letting developers describe an app idea to ChatGPT, test it immediately, and iterate all from their mobile device without needing a Mac. This matters because it democratizes app development for workplace teams who've been locked out of mobile dev work by expensive hardware and steep learning curves. Here's the thing though: we've seen this movie before with no-code platforms, and most organizations still can't ship faster because the real bottleneck isn't the tools, it's getting stakeholders to agree on what to build.",
+    "date": "2026-12-29T10:20:21.527106+00:00"
+  },
+  {
+    "title": "Stalled growth and soaring costs reportedly threaten OpenAI\u2019s $1T IPO plan",
+    "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+    "source": "SiliconAngle",
+    "category": "ai-at-work",
+    "excerpt": "Prospective investors in OpenAI Group PBC\u2019s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn\u2019t justify its proposed valuation, a",
+    "dwp_take": "OpenAI's plans for a trillion-dollar IPO are hitting investor resistance because revenue growth isn't matching the astronomical valuation expectations. This matters to digital workplace folks because AI adoption decisions in organizations often hinge on vendor stability and whether companies like OpenAI can actually sustain their business models long term. The irony is thick here: a company built on predicting patterns apparently can't predict its own path to profitability.",
+    "date": "2026-12-29T10:20:25.073239+00:00"
+  },
+  {
+    "title": "Apple\u2019s biggest AI advantage is Silicon, not Siri",
+    "url": "https://www.computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "Apple\u2019s biggest opportunity in artificial intelligence isn\u2019t Siri, though that will continue to develop over time. It\u2019s integrated hardware, software, and silicon that makes the company\u2019s products a f",
+    "dwp_take": "Apple is betting its AI future on proprietary silicon and tight hardware-software integration rather than trying to make Siri competitive with ChatGPT or Copilot. This matters to digital workplace pros because it signals that device-level AI processing, not cloud-dependent assistants, is where enterprise value lives. Apple's basically saying \"we're not going to win the chatbot arms race, so we're going to own the silicon\" which is honestly the smarter play for companies managing thousands of employee devices.",
+    "date": "2026-12-29T10:20:29.674771+00:00"
+  },
+  {
+    "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+    "url": "https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn\u2019t necessarily mean fixing them before attackers strike. I",
+    "dwp_take": "Twelve critical vulnerabilities discovered by AI security tools in 2026 were actively exploited by attackers, sometimes within days of the bugs being disclosed. For digital workplace leaders, this means the speed advantage of AI detection is meaningless if patch management and incident response can't keep pace. Turns out finding the problem faster just gives hackers a clearer target list unless you've already got your house in order.",
+    "date": "2026-12-29T10:20:33.110449+00:00"
+  },
+  {
+    "title": "EU \u2018gatekeeper\u2019 ruling for Azure and AWS could give IT negotiating power in 2027",
+    "url": "https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html",
+    "source": "Computerworld",
+    "category": "tools-tech",
+    "excerpt": "CIOs could get more flexibility to negotiate and lower cloud costs after a recent move by the EU to regulate cloud providers AWS and Microsoft Azure. The European Commission earlier this month designa",
+    "dwp_take": "The EU just labeled AWS and Azure as \"gatekeepers\" under the Digital Markets Act, which means these cloud giants will face new regulations starting in 2027 that could open up negotiating room for customers. For digital workplace leaders, this matters because cloud infrastructure costs are often locked in by vendor lock-in tactics, so actual negotiating leverage could finally move the needle on those bloated contracts. After 30 years of watching vendors write their own rules, I'm cautiously optimistic that regulators are finally cracking down, though I'd bet money both companies will spend the next two years finding creative ways to maintain their chokehold anyway.",
+    "date": "2026-12-29T10:20:37.081747+00:00"
+  },
+  {
+    "title": "Gemini\u2019s New Cryptography Safeguards: What Researchers Need to Know",
+    "url": "https://www.techrepublic.com/article/news-google-gemini-cryptography-safeguards/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Google is adding cryptography safeguards to Gemini Carbon and Neon. Learn which security and research tasks remain supported and what IT teams should check. The post Gemini\u2019s New Cryptography Safeguar",
+    "dwp_take": "Google's added cryptography guardrails to Gemini Carbon and Neon, blocking some security and research tasks while keeping others available. This matters because your researchers and security teams now need to map out what their AI workflows can actually do before they hit a wall mid-project. I'm glad Google's taking this seriously, but the real test is whether they publish clear documentation instead of making IT teams reverse-engineer it through trial and error.",
+    "date": "2026-12-29T10:20:44.424252+00:00"
+  },
+  {
+    "title": "Should Companies Be Allowed to Charge You More Based on Your Data?",
+    "url": "https://www.techrepublic.com/article/news-surveillance-pricing-personal-data/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "New York\u2019s veto reignites the debate over surveillance pricing. Learn how personal data can influence prices and what shoppers can do to compare offers. The post Should Companies Be Allowed to Charge ",
+    "dwp_take": "New York vetoed a bill that would have allowed companies to charge different prices based on personal data tracking, reigniting the broader conversation about surveillance pricing. This matters to digital workplace pros because it directly impacts how we design employee platforms, manage data governance, and communicate trust in internal tools that increasingly track behavior and performance. Here's the thing: if we wouldn't accept our employer charging us more for coffee based on what their monitoring software learned about us, why are we building workplace systems that do exactly that to users?",
+    "date": "2026-12-29T10:20:48.085125+00:00"
+  },
+  {
+    "title": "OpenAI Expands ChatGPT\u2019s Financial Tools With GPT-6.3 Astra",
+    "url": "https://www.techrepublic.com/article/openai-expands-chatgpts-financial-tools-with-gpt-6-3-astra/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "OpenAI expands ChatGPT for Financial Services with GPT-6.3 Astra, enhanced research tools, Office integrations, and new financial data. See what's new. The post OpenAI Expands ChatGPT\u2019s Financial Tool",
+    "dwp_take": "OpenAI rolled out GPT-6.3 Astra with beefed-up financial tools, better research capabilities, and Office integrations for the finance crowd. This matters because your finance teams are going to start demanding this stuff in their workflows, which means IT and workplace leaders need to figure out governance and security around AI tools faster than they already are. Here's the thing though: every new AI feature that promises to save time in Excel also promises to create a compliance nightmare if you're not careful about who uses it and how.",
+    "date": "2026-12-29T10:20:51.932955+00:00"
+  },
+  {
+    "title": "Atmos vs. Windows 11: What IT Teams Should Know Before Switching",
+    "url": "https://www.techrepublic.com/article/news-atmos-linux-desktop-windows-11-alternative/",
+    "source": "TechRepublic",
+    "category": "industry-news",
+    "excerpt": "Atmos promises a lighter Windows-inspired Linux desktop. Here's what IT teams should know about its performance claims, compatibility, security, and support. The post Atmos vs. Windows 11: What IT Tea",
+    "dwp_take": "Atmos is pitching itself as a leaner Linux desktop alternative to Windows 11, and TechRepublic is breaking down the performance, compatibility, security, and support considerations IT teams need to evaluate before making the switch. This matters because Windows 11's resource demands have left plenty of organizations frustrated, so any credible alternative deserves serious investigation. Here's the thing though: IT teams switching operating systems isn't a casual Tuesday decision, and \"lighter\" doesn't automatically mean \"ready for your 5,000-person deployment.\"",
+    "date": "2026-12-29T10:20:55.631659+00:00"
   }
 ]
