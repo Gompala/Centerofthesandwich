@@ -1,147 +1,111 @@
 {
-  "generated": "2026-12-30T10:12:35.769787+00:00",
+  "generated": "2026-12-31T10:03:44.043129+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-        "dwp_take": "TechCrunch rounded up their best investigative stories from 2026 across cybersecurity, AI, EVs, venture capital, and climate tech. For digital workplace pros, this matters because these topics directly shape how we build secure, intelligent, and sustainable work environments where people actually want to log in. The real takeaway is that good journalism still requires old-fashioned legwork, which is something we could use more of in the enterprise software space instead of waiting for the next vendor press release to tell us what's supposedly revolutionary.",
-        "date": "2026-12-30T10:11:39.043925+00:00"
-      },
-      {
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-        "dwp_take": "XPeng's CEO reckons their humanoid robot division will outearning their car business within three to four years. For digital workplace folks, this matters because if robots genuinely become more profitable than traditional manufacturing, we're looking at massive workplace automation acceleration that'll reshape everything from office design to skills training. I'll believe it when I see the quarterly earnings, but the fact that a major automaker is betting its future on robots rather than incrementally better vehicles tells you something about where leadership thinks the real money is headed.",
-        "date": "2026-12-30T10:11:42.723128+00:00"
-      },
-      {
-        "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
-        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "source": "TechCrunch",
-        "category": "ai-at-work",
-        "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-        "dwp_take": "Nvidia has plowed money into over 100 AI startups since 2023, backing everything from AI labs to robotics companies. This matters because every tool these startups build eventually lands in corporate tech stacks, and your workplace will adopt them whether IT is ready or not. Here's the thing: Nvidia isn't just selling chips anymore, they're building an ecosystem that makes their hardware indispensable, which means your company's next mandatory platform upgrade is probably already funded and sitting in a Series B somewhere.",
-        "date": "2026-12-30T10:11:46.511072+00:00"
-      },
-      {
-        "title": "Meta\u2019s AI chief Alexandr Wang said humans are \u2018retards\u2019 and predicted they\u2019ll soon become \u2018obsolete\u2019",
-        "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+        "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+        "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Meta Platforms Inc. Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are \u201cretards\u201d next to artificial inte",
-        "dwp_take": "Meta's AI chief got caught on a hot mic calling humans \"retards\" and predicting we'll all become obsolete soon, which obviously went over about as well as you'd expect. This matters because every company is now scrambling to figure out their AI strategy, and when the people leading the charge sound like they're auditioning for a Bond villain monologue, it tanks credibility and makes IT leaders' jobs way harder. Here's the thing: nobody's ever successfully implemented transformative technology by insulting the humans who actually have to use it, so maybe Meta's AI team should focus less on doom-casting and more on building something people actually want to work with.",
-        "date": "2026-12-30T10:11:51.486925+00:00"
+        "excerpt": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years. The investmen",
+        "dwp_take": "SK hynix is dropping nearly $7 billion on advanced chipmaking equipment from ASML over the next two years to ramp up production capacity for AI chips. This matters to digital workplace pros because semiconductor supply chain decisions directly impact data center infrastructure, cloud services, and the computing power your organization relies on for everything from collaboration tools to AI-powered workplace applications. Here's the thing: every time a chip manufacturer bets this hard on AI capacity, it's basically admitting they expect AI demand to stay crazy, which means your company's digital workplace is about to get messier, not simpler, as everyone scrambles to integrate AI into everything.",
+        "date": "2026-12-31T10:03:00.370827+00:00"
+      },
+      {
+        "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+        "url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the serv",
+        "dwp_take": "Russia apparently threatened to knock Starlink satellites out of the sky if Elon Musk kept letting Ukraine use the service for military operations. For digital workplace folks, this matters because it's a stark reminder that the infrastructure we depend on for remote work and communications can become a geopolitical weapon when stakes get high enough. If your disaster recovery plan doesn't account for entire satellite networks going down, you might want to dust off that playbook because \"Russia said they might do it\" is now officially part of the risk landscape.",
+        "date": "2026-12-31T10:03:04.164807+00:00"
+      },
+      {
+        "title": "Report: SpaceX suspended employees\u2019 access to Anthropic models over AI distillation",
+        "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "SpaceX Corp. reportedly suspended its employees\u2019 access to Anthropic\u2019s artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources ",
+        "dwp_take": "SpaceX cut off employee access to Anthropic's AI models after discovering they were using the systems to train their own models through a technique called distillation, which violates the service agreement. This matters because it highlights a real tension digital workplace leaders face: balancing innovation culture with legal and contractual compliance, especially when employees are eager to experiment with cutting-edge tools. The irony is thick here, given SpaceX's reputation for moving fast and breaking things, they got caught breaking the one thing they probably shouldn't have broken: their vendor agreement.",
+        "date": "2026-12-31T10:03:07.990304+00:00"
+      },
+      {
+        "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+        "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+        "source": "SiliconAngle",
+        "category": "ai-at-work",
+        "excerpt": "Five U.S. government agencies today named the cryptographic algorithms they consider most at risk from mathematical discoveries made by American frontier artificial intelligence labs. Issued by the Na",
+        "dwp_take": "The NSA and four other federal agencies just identified which encryption methods are most vulnerable to breakthroughs coming out of AI labs. For digital workplace pros, this matters because the tools protecting your company's data, communications, and infrastructure could become obsolete faster than expected if AI cracks current cryptography. Here's the thing: most organizations are still struggling to implement basic security hygiene, so the idea that quantum-adjacent AI threats should top your worry list is a bit like buying premium insurance before fixing your front door.",
+        "date": "2026-12-31T10:03:11.874879+00:00"
       }
     ],
     "tools-tech": [
       {
-        "title": "How to manage Windows 11 updates",
-        "url": "https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html",
+        "title": "Quantum-safe encryption deadlines move to 2027\u2014some as early as March",
+        "url": "https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "Confused about how updates work in Windows 11? Join the club. Over the years, Microsoft has made numerous changes to how Windows Update works, including how often major Windows updates are released an",
-        "dwp_take": "Microsoft finally admitted that Windows 11 updates are confusing as hell, and Computerworld published a guide to help people understand the actual mechanics instead of relying on myths and guesswork. This matters because every workplace IT team spends enormous time explaining update policies to confused users and dealing with the fallout from people who didn't understand their options. After thirty years watching Redmond change the rules every few years, I'd say the real confusion isn't the system itself, it's that Microsoft keeps redesigning it without warning.",
-        "date": "2026-12-30T10:11:57.551952+00:00"
+        "excerpt": "In the first half of 2026, Google, Microsoft, Cloudflare, and other tech companies moved up their post-quantum encryption timetables, accelerating migration targets from 2030 to 2029 due to advances i",
+        "dwp_take": "The major cloud providers have accelerated their quantum-safe encryption deadlines again, now targeting 2027 and some pushing into early 2026, because AI is getting disturbingly good at solving complex math problems. This matters to digital workplace pros because if your organization relies on cloud services (and let's be honest, you do), your security infrastructure needs updating sooner than you probably budgeted for. The irony here is thick: we built AI to help us, and now it's basically telling us our encryption is on borrowed time.",
+        "date": "2026-12-31T10:03:17.411993+00:00"
       },
       {
-        "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
-        "url": "https://www.computerworld.com/article/4265527/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-4.html",
+        "title": "16 tech luminaries we lost in 2026",
+        "url": "https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging cu",
-        "dwp_take": "Citrix got breached on Christmas Eve, and attackers made off with customer data including authentication credentials by exploiting a known Apache vulnerability. For digital workplace folks, this is a wake-up call because Citrix manages access to critical remote work infrastructure for millions of people worldwide. If your organization uses Citrix, you're probably resetting passwords right now instead of enjoying holiday leftovers, which is exactly the kind of gift nobody wants.",
-        "date": "2026-12-30T10:12:00.917215+00:00"
-      },
-      {
-        "title": "99 eye-opening Google Android app tricks from 2026",
-        "url": "https://www.computerworld.com/article/3618854/google-android-app-tricks-2026.html",
-        "source": "Computerworld",
-        "category": "tools-tech",
-        "excerpt": "We talk about tons of tips for making the most of Android and tapping into all the software\u2019s easily overlooked options, features, and shortcuts. But when it comes to real-world productivity, Google\u2019s",
-        "dwp_take": "Computerworld published a roundup of 99 Android tips and tricks, highlighting how much of Android's real productivity power lives in standalone Google apps rather than the OS itself. This matters because digital workplace pros need to know where functionality actually lives when they're supporting mobile users or building BYOD policies, since users often don't realize critical features are hiding in separate apps they haven't even installed yet. After thirty years watching tech trends, I can tell you that 99 tips is basically corporate speak for \"we padded this list,\" but buried in there are probably five genuinely useful shortcuts that could save your team hours every week if anyone actually reads that far.",
-        "date": "2026-12-30T10:12:05.071567+00:00"
+        "excerpt": "Everyday computation and navigation, from sorting algorithms to GPS, allows us to find our way through a numeric array, across a city, or to the moon \u2014 yet we shouldn\u2019t take these technologies for gra",
+        "dwp_take": "Computerworld published an obituary piece honoring sixteen technology pioneers who passed away in 2026, acknowledging their contributions to computing, algorithms, navigation systems, and other foundational innovations that shape how we work and live today. For digital workplace professionals, this is a sobering reminder that the tools we build enterprise strategies around didn't materialize from vendor roadmaps but from actual human genius and decades of hard work by people we should know about. Here's the thing: we're so busy implementing Slack integrations and debating whether to enforce RTO policies that we rarely stop to remember the people who made the actual infrastructure possible in the first place.",
+        "date": "2026-12-31T10:03:21.455971+00:00"
       }
     ],
     "digital-culture": [
       {
-        "title": "How to do a year-end review when you can\u2019t remember most of your year",
-        "url": "https://www.fastcompany.com/91652712/how-to-do-a-year-end-review-when-you-cant-remember-most-of-your-year?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "The year in DEI and workplace equity rollbacks",
+        "url": "https://www.fastcompany.com/91659343/the-year-in-dei-and-workplace-equity-rollbacks?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "If you\u2019re planning to make any serious resolutions about work for the New Year, that begins with a realistic assessment of what worked and what did not in the past year. Otherwise, it is hard to know ",
-        "dwp_take": "A Fast Company piece is highlighting how most people can't actually recall what they did over the past twelve months, which makes honest year-end reviews nearly impossible without documentation. This matters because digital workplace pros are the ones managing the systems and tools that could capture this information in real time, yet most organizations still rely on people's fuzzy memories instead. The irony is thick here: we've built all these collaboration platforms to track work, and yet people still show up to review meetings going \"I honestly have no idea what I did in March.\"",
-        "date": "2026-12-30T10:12:09.371621+00:00"
-      },
-      {
-        "title": "AI is creating a new generation of would-be philanthropists. Here\u2019s how they can make the biggest impact",
-        "url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "This fall\u2019s wave of AI IPOs is creating a new generation of philanthropists among technology founders and employees, with tens of billions of dollars in wealth poised to reshape the future of giving. ",
-        "dwp_take": "A bunch of AI company folks are about to get very rich from IPOs and Fast Company thinks they should become philanthropists who give money away strategically. This matters to digital workplace pros because how tech leadership spends their wealth shapes what gets funded, what problems get solved, and ultimately what tools and priorities filter back into the companies we work for. Here's my take: it's nice when rich people give money away, but let's see if any of them actually fund workplace issues like digital burnout, remote work equity, or the real cost of always-on culture before we hand out sainthood medals.",
-        "date": "2026-12-30T10:12:13.462712+00:00"
-      },
-      {
-        "title": "AI was supposed to save time. Instead, it\u2019s creating more work",
-        "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "When I started work, there was a telephone on my desk and that was about it. No smartphone, no inbox pinging every few minutes. If someone needed me, they called, or they walked over. Within a decade ",
-        "dwp_take": "A Fast Company piece documents how AI implementations are piling on more tasks instead of reducing them, forcing workers to manage AI outputs, validate results, and handle exceptions rather than actually working less. This matters to digital workplace pros because we're seeing the same pattern repeat from every previous tech cycle: shiny new tool arrives, management expects productivity gains, reality delivers busywork instead. The cruel irony is that after three decades watching this play out with email, mobile, and cloud tools, we're apparently doomed to learn the AI lesson the hard way too.",
-        "date": "2026-12-30T10:12:17.478754+00:00"
-      },
-      {
-        "title": "5 boundaries that Gen Z is getting right (that older generations ignored)",
-        "url": "https://www.fastcompany.com/91662868/5-boundaries-that-gen-z-is-getting-right-that-older-generations-ignored?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-        "source": "Fast Company",
-        "category": "digital-culture",
-        "excerpt": "Gen Z is entitled. They lack ambition and are unwilling to extend themselves. That\u2019s the stereotype that we hear a lot these days. Personally, I find this narrative yawn-inducing. As the managing dire",
-        "dwp_take": "Gen Z is apparently setting better workplace boundaries than previous generations, refusing to let work consume their lives and pushing back on always-on culture. This matters because digital workplace leaders are finally getting feedback that burnout isn't a badge of honor and that sustainable productivity beats heroic suffering. Turns out the kids might be onto something, though I'd bet money half the C-suite reading this will still expect Slack responses at midnight.",
-        "date": "2026-12-30T10:12:21.147068+00:00"
+        "excerpt": "Coming into 2026, the mantle of diversity, equity, and inclusion already had deep cracks. The Trump administration had eliminated federal DEI programs and defanged the Equal Employment Opportunity Com",
+        "dwp_take": "A lot of federal DEI infrastructure got dismantled over the past year, with the Trump administration eliminating federal programs and weakening the EEOC's enforcement power. This matters to digital workplace folks because those platforms and policies shaped how companies built inclusive hiring systems, communication tools, and employee resource networks. Honestly, after three decades watching workplace tech trends, I'd say this is less about technology failing and more about leadership deciding inclusion wasn't worth the investment anyway.",
+        "date": "2026-12-31T10:03:25.224690+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "US AI Chip Bill Set to Become Law: What IT Teams Should Check",
-        "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/",
+        "title": "Google Forms Shared Drive Migration: What IT Teams Should Check",
+        "url": "https://www.techrepublic.com/article/news-google-forms-shared-drive-migration-checklist/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "New US AI chip export restrictions are set to become law Jan. 1. Here\u2019s what IT teams should check about GPU procurement, cloud access, and suppliers. The post US AI Chip Bill Set to Become Law: What ",
-        "dwp_take": "The US is implementing AI chip export restrictions starting January 1st, which will limit access to high-performance GPUs and affect cloud computing options for organizations. IT teams managing AI infrastructure and procurement need to understand these regulations now because supply chains will tighten, costs will likely spike, and your current vendor relationships might suddenly require legal review. Honestly, this is the kind of regulatory curveball that makes IT directors gray overnight, so getting ahead of it beats explaining procurement delays to executives in February.",
-        "date": "2026-12-30T10:12:25.019071+00:00"
+        "excerpt": "Learn how to move Google Forms to shared drives, preserve existing uploads, verify file permissions, and test linked spreadsheets and connected workflows. The post Google Forms Shared Drive Migration:",
+        "dwp_take": "Google is pushing Forms migration to Shared Drives, which means IT teams need to manually move forms, check permissions, verify spreadsheet links, and test workflows to avoid breaking things. This matters because a botched Forms migration can silently break data pipelines and leave users confused about where their forms actually live. Here's the thing: Google makes this sound like a simple checkbox, but it's really a project that needs testing and planning, which tells you something about how \"simple\" cloud migrations actually are.",
+        "date": "2026-12-31T10:03:32.914349+00:00"
       },
       {
-        "title": "OPPO A7 Ultra vs. Redmi Note 18 Pro Max: Is a 12,000mAh Battery Worth the Extra Cost?",
-        "url": "https://www.techrepublic.com/article/news-oppo-a7-ultra-vs-redmi-note-18-pro-max-china-apac/",
+        "title": "This AI Book Generator Makes Passive Income",
+        "url": "https://www.techrepublic.com/article/youbooks-book-generator-lifetime-subscription/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Compare OPPO A7 Ultra and Redmi Note 18 Pro Max in China: battery capacity, charging, launch prices and the trade-offs that matter before you buy. The post OPPO A7 Ultra vs. Redmi Note 18 Pro Max: Is ",
-        "dwp_take": "This article compares two Chinese smartphones and whether a larger battery justifies a higher price tag. That matters exactly zero to digital workplace professionals unless your organization is sourcing devices for teams in China or evaluating battery life as a core requirement for mobile workers. Look, I've been doing this for three decades and I can tell you that TechRepublic covering consumer phone comparisons is about as useful as asking a hammer for cooking advice.",
-        "date": "2026-12-30T10:12:28.590903+00:00"
+        "excerpt": "Youbooks helps professionals create non-fiction manuscripts from idea to publication in hours, not months. The post This AI Book Generator Makes Passive Income appeared first on TechRepublic.",
+        "dwp_take": "An AI tool called Youbooks is letting professionals churn out non-fiction manuscripts in hours instead of months. For digital workplace folks, this matters because it could democratize thought leadership and content creation, though it also means your boss might expect you to publish three books before lunch. Here's the thing: speed doesn't equal substance, and I've seen enough AI-generated content to know that \"hours to publication\" often means \"hours to mediocrity,\" so maybe don't quit your day job just yet.",
+        "date": "2026-12-31T10:03:36.525704+00:00"
       },
       {
-        "title": "China\u2019s Draft AI Law: Four Checks IT Teams Can Make Now",
-        "url": "https://www.techrepublic.com/article/news-draft-ai-law-it-checks-apac-china/",
+        "title": "Cancel Microsoft 365 and Get Microsoft Office for Life for $40",
+        "url": "https://www.techrepublic.com/article/microsoft-office-2024-professional-plus-lifetime/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "China\u2019s draft AI law proposes lifecycle safety oversight. Explore four practical checks IT teams can make now to prepare for potential regulatory changes. The post China\u2019s Draft AI Law: Four Checks IT",
-        "dwp_take": "China's draft AI law is pushing for lifecycle safety oversight of AI systems, and the advice here is for IT teams to start doing four practical readiness checks now. This matters because AI governance is coming whether you're in China or not, and regulators everywhere are watching what works. The honest truth is most organizations have been sleepwalking on AI governance, so getting ahead of this now beats scrambling when your compliance officer shows up with a stack of regulations.",
-        "date": "2026-12-30T10:12:32.181748+00:00"
+        "excerpt": "Microsoft 365 costs $99.99/year, but Microsoft Office Pro gives you the same apps for life for only $39.97. The post Cancel Microsoft 365 and Get Microsoft Office for Life for $40 appeared first on Te",
+        "dwp_take": "Someone's figured out you can buy a perpetual Microsoft Office license for under forty bucks instead of paying Microsoft's subscription tax year after year. This matters because IT leaders are getting grilled on SaaS costs while employees want actual ownership of their tools, so this creates real tension between cloud-first strategies and bottom-line reality. The catch is that perpetual licenses don't get updates and cloud features, which means you're basically choosing between cheap and stuck or expensive and current, which is exactly the trap Microsoft designed.",
+        "date": "2026-12-31T10:03:40.463143+00:00"
       },
       {
-        "title": "Codex Cloud Enables iOS App Previews: Four Checks for IT Teams",
-        "url": "https://www.techrepublic.com/article/news-codex-cloud-iphone-ipad-app-previews/",
+        "title": "Which AI Subscriptions Should You Renew? A Rydoo Executive Weighs In",
+        "url": "https://www.techrepublic.com/article/news-ai-subscription-renewal-rydoo-expert/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "OpenAI's Codex Cloud previews iPhone and iPad apps without a Mac. Learn what IT teams should check before building, signing and deploying native apps. The post Codex Cloud Enables iOS App Previews: Fo",
-        "dwp_take": "Codex Cloud now lets developers preview iOS apps without needing a Mac, which cuts a real barrier to entry for Windows shops building mobile experiences. For IT teams managing app development pipelines, this means you can standardize your build infrastructure instead of maintaining separate Mac hardware and OS licensing. Honestly, this is the kind of practical tooling that actually improves developer velocity, though I'd still want to see those \"four checks\" before anyone tears out their Mac mini server.",
-        "date": "2026-12-30T10:12:35.769678+00:00"
+        "excerpt": "Before renewing AI subscriptions, compare essential workflows, overlapping software, and contract costs. Rydoo\u2019s COFO explains why usage figures alone fall short. The post Which AI Subscriptions Shoul",
+        "dwp_take": "A Rydoo executive is telling companies to actually think before they mindlessly renew their AI subscriptions, arguing that usage metrics don't tell the whole story. This matters because most organizations are drowning in overlapping tools and hemorrhaging money on duplicate capabilities while pretending they have a coherent AI strategy. Here's the thing: if you need a CFO to tell you to audit your software spending, you've already lost the plot somewhere between \"innovation\" and \"chaos.\"",
+        "date": "2026-12-31T10:03:44.043012+00:00"
       }
     ]
   }
