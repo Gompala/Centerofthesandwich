@@ -1,102 +1,102 @@
 {
-  "generated": "2026-12-31T10:03:44.043129+00:00",
+  "generated": "2027-01-01T10:34:34.615579+00:00",
   "categories": {
     "ai-at-work": [
       {
-        "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
-        "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+        "title": "FCC approves Starcloud\u2019s plan to put 88,000 AI data center satellites into orbit",
+        "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years. The investmen",
-        "dwp_take": "SK hynix is dropping nearly $7 billion on advanced chipmaking equipment from ASML over the next two years to ramp up production capacity for AI chips. This matters to digital workplace pros because semiconductor supply chain decisions directly impact data center infrastructure, cloud services, and the computing power your organization relies on for everything from collaboration tools to AI-powered workplace applications. Here's the thing: every time a chip manufacturer bets this hard on AI capacity, it's basically admitting they expect AI demand to stay crazy, which means your company's digital workplace is about to get messier, not simpler, as everyone scrambles to integrate AI into everything.",
-        "date": "2026-12-31T10:03:00.370827+00:00"
+        "excerpt": "Starcloud Inc., a startup that\u2019s trying to rival Elon Musk\u2019s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communicati",
+        "dwp_take": "The FCC just approved Starcloud to launch 88,000 AI data center satellites into orbit, joining SpaceX in what's becoming a space-based computing race. For digital workplace folks, this means latency could eventually drop to microseconds and compute power could theoretically be distributed anywhere on Earth with clear skies. Here's my take: we've spent three decades trying to make remote work viable from the ground, and now someone's solution is to literally move the servers to space. Bold move.",
+        "date": "2027-01-01T10:33:53.611582+00:00"
       },
       {
-        "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
-        "url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+        "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+        "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the serv",
-        "dwp_take": "Russia apparently threatened to knock Starlink satellites out of the sky if Elon Musk kept letting Ukraine use the service for military operations. For digital workplace folks, this matters because it's a stark reminder that the infrastructure we depend on for remote work and communications can become a geopolitical weapon when stakes get high enough. If your disaster recovery plan doesn't account for entire satellite networks going down, you might want to dust off that playbook because \"Russia said they might do it\" is now officially part of the risk landscape.",
-        "date": "2026-12-31T10:03:04.164807+00:00"
+        "excerpt": "The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificia",
+        "dwp_take": "The FAA just grabbed a warrant to potentially buy a 10% stake in Air Space Intelligence, an AI startup focused on aviation, at zero taxpayer cost. For digital workplace folks, this signals that government agencies are finally getting serious about AI adoption and aren't waiting around for perfect solutions anymore. Here's the thing though: if the FAA is betting on AI startups, you know your company's executives are already in Slack channels asking why you're not doing the same thing next week.",
+        "date": "2027-01-01T10:33:57.273897+00:00"
       },
       {
-        "title": "Report: SpaceX suspended employees\u2019 access to Anthropic models over AI distillation",
-        "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+        "title": "ChatGPT Desktop bug sent users\u2019 code to OpenAI servers",
+        "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "SpaceX Corp. reportedly suspended its employees\u2019 access to Anthropic\u2019s artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources ",
-        "dwp_take": "SpaceX cut off employee access to Anthropic's AI models after discovering they were using the systems to train their own models through a technique called distillation, which violates the service agreement. This matters because it highlights a real tension digital workplace leaders face: balancing innovation culture with legal and contractual compliance, especially when employees are eager to experiment with cutting-edge tools. The irony is thick here, given SpaceX's reputation for moving fast and breaking things, they got caught breaking the one thing they probably shouldn't have broken: their vendor agreement.",
-        "date": "2026-12-31T10:03:07.990304+00:00"
+        "excerpt": "A bug in ChatGPT Desktop caused the application to send some users\u2019 data to OpenAI Group PBC without their permission. Mooth Inc., a startup with an artificial intelligence service for detecting cyber",
+        "dwp_take": "ChatGPT Desktop had a bug that leaked user code to OpenAI's servers without permission, which a security firm caught and OpenAI patched quickly. For digital workplace teams deploying AI tools, this is a hard reminder that \"trusted vendor\" doesn't mean \"trust blindly,\" especially when code and sensitive data are involved. Nothing says \"enterprise readiness\" like finding out your shiny new AI assistant was casually forwarding your proprietary work to someone else's servers.",
+        "date": "2027-01-01T10:34:00.892650+00:00"
       },
       {
-        "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
-        "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+        "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+        "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
         "source": "SiliconAngle",
         "category": "ai-at-work",
-        "excerpt": "Five U.S. government agencies today named the cryptographic algorithms they consider most at risk from mathematical discoveries made by American frontier artificial intelligence labs. Issued by the Na",
-        "dwp_take": "The NSA and four other federal agencies just identified which encryption methods are most vulnerable to breakthroughs coming out of AI labs. For digital workplace pros, this matters because the tools protecting your company's data, communications, and infrastructure could become obsolete faster than expected if AI cracks current cryptography. Here's the thing: most organizations are still struggling to implement basic security hygiene, so the idea that quantum-adjacent AI threats should top your worry list is a bit like buying premium insurance before fixing your front door.",
-        "date": "2026-12-31T10:03:11.874879+00:00"
+        "excerpt": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It ra",
+        "dwp_take": "River AI just dropped an open-source language model with 2.66 trillion parameters after only 60 days of development, backed by over a billion dollars from heavy hitters like Nvidia and AMD. For digital workplace folks, this matters because faster, cheaper AI model development means enterprise tools will get smarter capabilities sooner and at lower costs. Here's the thing though: we've seen this movie before, and the real question isn't whether the model is good, it's whether any organization will actually know how to responsibly deploy it without creating more compliance headaches than productivity gains.",
+        "date": "2027-01-01T10:34:04.688701+00:00"
       }
     ],
     "tools-tech": [
       {
-        "title": "Quantum-safe encryption deadlines move to 2027\u2014some as early as March",
-        "url": "https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html",
+        "title": "10 top Google Workspace features from 2026",
+        "url": "https://www.computerworld.com/article/4265030/top-google-workspace-features-from-2026.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "In the first half of 2026, Google, Microsoft, Cloudflare, and other tech companies moved up their post-quantum encryption timetables, accelerating migration targets from 2030 to 2029 due to advances i",
-        "dwp_take": "The major cloud providers have accelerated their quantum-safe encryption deadlines again, now targeting 2027 and some pushing into early 2026, because AI is getting disturbingly good at solving complex math problems. This matters to digital workplace pros because if your organization relies on cloud services (and let's be honest, you do), your security infrastructure needs updating sooner than you probably budgeted for. The irony here is thick: we built AI to help us, and now it's basically telling us our encryption is on borrowed time.",
-        "date": "2026-12-31T10:03:17.411993+00:00"
+        "excerpt": "In the flood of features added to Google Workspace apps over the course of 2026, it can be a chore to sort out the useful new capabilities from mere tweaks. We\u2019ve pored through the changes to Google D",
+        "dwp_take": "Google Workspace rolled out a bunch of new features across its suite in 2026 and Computerworld sorted through them to identify which ones actually matter. This matters because most organizations are running on Google's tools now, and knowing which features solve real problems versus which ones are just noise helps you make better adoption decisions. Honestly, the real test is whether your users will actually use these things or if they'll keep doing workarounds like they have for the last decade.",
+        "date": "2027-01-01T10:34:09.570847+00:00"
       },
       {
-        "title": "16 tech luminaries we lost in 2026",
-        "url": "https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html",
+        "title": "6 invaluable Android security tips from 2026",
+        "url": "https://www.computerworld.com/article/4261371/android-security-tips-2026.html",
         "source": "Computerworld",
         "category": "tools-tech",
-        "excerpt": "Everyday computation and navigation, from sorting algorithms to GPS, allows us to find our way through a numeric array, across a city, or to the moon \u2014 yet we shouldn\u2019t take these technologies for gra",
-        "dwp_take": "Computerworld published an obituary piece honoring sixteen technology pioneers who passed away in 2026, acknowledging their contributions to computing, algorithms, navigation systems, and other foundational innovations that shape how we work and live today. For digital workplace professionals, this is a sobering reminder that the tools we build enterprise strategies around didn't materialize from vendor roadmaps but from actual human genius and decades of hard work by people we should know about. Here's the thing: we're so busy implementing Slack integrations and debating whether to enforce RTO policies that we rarely stop to remember the people who made the actual infrastructure possible in the first place.",
-        "date": "2026-12-31T10:03:21.455971+00:00"
+        "excerpt": "If there\u2019s one area of Android the mainstream tech media loves to obsess over, it\u2019s Android security. And if there\u2019s one thing you should know about Android security, it\u2019s that you almost never have a",
+        "dwp_take": "Computerworld published a piece debunking Android security panic, arguing that mainstream media hypes threats far beyond actual risk levels. Digital workplace pros need to hear this because half their time is spent reassuring nervous employees about their phones instead of, you know, actually securing the network. The real problem isn't Android security itself, it's that we've built an entire industry around scaring people who just want to check their email without becoming cybersecurity experts.",
+        "date": "2027-01-01T10:34:13.132550+00:00"
       }
     ],
     "digital-culture": [
       {
-        "title": "The year in DEI and workplace equity rollbacks",
-        "url": "https://www.fastcompany.com/91659343/the-year-in-dei-and-workplace-equity-rollbacks?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+        "title": "How to make a great first impression\u2014according to science",
+        "url": "https://www.fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
         "source": "Fast Company",
         "category": "digital-culture",
-        "excerpt": "Coming into 2026, the mantle of diversity, equity, and inclusion already had deep cracks. The Trump administration had eliminated federal DEI programs and defanged the Equal Employment Opportunity Com",
-        "dwp_take": "A lot of federal DEI infrastructure got dismantled over the past year, with the Trump administration eliminating federal programs and weakening the EEOC's enforcement power. This matters to digital workplace folks because those platforms and policies shaped how companies built inclusive hiring systems, communication tools, and employee resource networks. Honestly, after three decades watching workplace tech trends, I'd say this is less about technology failing and more about leadership deciding inclusion wasn't worth the investment anyway.",
-        "date": "2026-12-31T10:03:25.224690+00:00"
+        "excerpt": "They say you shouldn\u2019t judge a book by its cover. But when it comes to first impressions, most of us are guilty of doing so. Now, new research from Virginia Tech sheds light on how exactly to best pre",
+        "dwp_take": "Research from Virginia Tech has identified specific factors that influence first impressions, though the article excerpt cuts off before revealing the actual findings. This matters to digital workplace pros because remote work has fundamentally changed how first impressions form, shifting from a handshake in a conference room to a Zoom thumbnail and a Slack message. The irony is that after three decades of workplace evolution, we're still obsessing over first impressions when most people just want someone who shows up on time and doesn't hog the meeting chat.",
+        "date": "2027-01-01T10:34:17.122628+00:00"
       }
     ],
     "industry-news": [
       {
-        "title": "Google Forms Shared Drive Migration: What IT Teams Should Check",
-        "url": "https://www.techrepublic.com/article/news-google-forms-shared-drive-migration-checklist/",
+        "title": "Get 50+ AI Models for Life in One Plan for $28",
+        "url": "https://www.techrepublic.com/article/askanymodel-ai-lifetime-subscription/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Learn how to move Google Forms to shared drives, preserve existing uploads, verify file permissions, and test linked spreadsheets and connected workflows. The post Google Forms Shared Drive Migration:",
-        "dwp_take": "Google is pushing Forms migration to Shared Drives, which means IT teams need to manually move forms, check permissions, verify spreadsheet links, and test workflows to avoid breaking things. This matters because a botched Forms migration can silently break data pipelines and leave users confused about where their forms actually live. Here's the thing: Google makes this sound like a simple checkbox, but it's really a project that needs testing and planning, which tells you something about how \"simple\" cloud migrations actually are.",
-        "date": "2026-12-31T10:03:32.914349+00:00"
+        "excerpt": "Cancel your individual AI subscriptions and get lifetime access to 50+ models for only $27.97 (reg. $499) with code GET12. The post Get 50+ AI Models for Life in One Plan for $28 appeared first on Tec",
+        "dwp_take": "Someone's bundling 50-plus AI models into a lifetime subscription for 28 bucks instead of 499, which sounds like either the deal of the century or the warning label you ignore before the product explodes. For digital workplace folks, this matters because AI tooling costs have been eating up budgets like a teenager in a pizza place, so consolidation could actually give teams breathing room to experiment without begging for new SKUs. My take: if it's too good to be true, it probably is, but I'd kick the tires anyway because even if half these models are useful, you're still coming out ahead of paying Adobe, OpenAI, and Anthropic separately.",
+        "date": "2027-01-01T10:34:23.334985+00:00"
       },
       {
-        "title": "This AI Book Generator Makes Passive Income",
-        "url": "https://www.techrepublic.com/article/youbooks-book-generator-lifetime-subscription/",
+        "title": "This 20TB Cloud Storage Lifetime Subscription is on Sale for $315",
+        "url": "https://www.techrepublic.com/article/scramble-cloud-storage-lifetime-subscription/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Youbooks helps professionals create non-fiction manuscripts from idea to publication in hours, not months. The post This AI Book Generator Makes Passive Income appeared first on TechRepublic.",
-        "dwp_take": "An AI tool called Youbooks is letting professionals churn out non-fiction manuscripts in hours instead of months. For digital workplace folks, this matters because it could democratize thought leadership and content creation, though it also means your boss might expect you to publish three books before lunch. Here's the thing: speed doesn't equal substance, and I've seen enough AI-generated content to know that \"hours to publication\" often means \"hours to mediocrity,\" so maybe don't quit your day job just yet.",
-        "date": "2026-12-31T10:03:36.525704+00:00"
+        "excerpt": "Instead of paying iCloud or Dropbox more every month, get a 20TB cloud storage that stays with you for life. The post This 20TB Cloud Storage Lifetime Subscription is on Sale for $315 appeared first o",
+        "dwp_take": "Someone's selling a lifetime 20TB cloud storage subscription for $315 instead of the monthly grind with Apple or Dropbox. For workplace folks managing file chaos across teams, this looks like a no-brainer cost play if your organization isn't locked into specific ecosystem requirements. Here's the thing though: \"lifetime\" deals from lesser-known providers have a sketchy track record, and you're betting the company won't fold in ten years when you actually need that storage to work.",
+        "date": "2027-01-01T10:34:27.123542+00:00"
       },
       {
-        "title": "Cancel Microsoft 365 and Get Microsoft Office for Life for $40",
-        "url": "https://www.techrepublic.com/article/microsoft-office-2024-professional-plus-lifetime/",
+        "title": "Why Outlook Shared Mailbox Replies Go Missing and How to Fix Them",
+        "url": "https://www.techrepublic.com/article/news-outlook-shared-mailbox-missing-replies-fix/",
         "source": "TechRepublic",
         "category": "industry-news",
-        "excerpt": "Microsoft 365 costs $99.99/year, but Microsoft Office Pro gives you the same apps for life for only $39.97. The post Cancel Microsoft 365 and Get Microsoft Office for Life for $40 appeared first on Te",
-        "dwp_take": "Someone's figured out you can buy a perpetual Microsoft Office license for under forty bucks instead of paying Microsoft's subscription tax year after year. This matters because IT leaders are getting grilled on SaaS costs while employees want actual ownership of their tools, so this creates real tension between cloud-first strategies and bottom-line reality. The catch is that perpetual licenses don't get updates and cloud features, which means you're basically choosing between cheap and stuck or expensive and current, which is exactly the trap Microsoft designed.",
-        "date": "2026-12-31T10:03:40.463143+00:00"
+        "excerpt": "Learn why Outlook shared mailbox replies go missing from Sent Items, how to configure Microsoft 365, and how to verify that teammates can see sent replies. The post Why Outlook Shared Mailbox Replies ",
+        "dwp_take": "TechRepublic covered a common Outlook problem where replies sent from shared mailboxes don't appear in anyone's Sent Items folder, making it impossible to track communication history. This matters because shared mailboxes are core to team collaboration, and losing visibility into sent messages breaks audit trails, creates duplicate responses, and generally makes people distrust the tool they're supposed to be using. After three decades watching this exact issue plague organizations, I can tell you it's the kind of \"invisible\" problem that quietly tanks team productivity while everyone blames each other instead of the configuration.",
+        "date": "2027-01-01T10:34:30.982991+00:00"
       },
       {
         "title": "Which AI Subscriptions Should You Renew? A Rydoo Executive Weighs In",
@@ -104,8 +104,8 @@
         "source": "TechRepublic",
         "category": "industry-news",
         "excerpt": "Before renewing AI subscriptions, compare essential workflows, overlapping software, and contract costs. Rydoo\u2019s COFO explains why usage figures alone fall short. The post Which AI Subscriptions Shoul",
-        "dwp_take": "A Rydoo executive is telling companies to actually think before they mindlessly renew their AI subscriptions, arguing that usage metrics don't tell the whole story. This matters because most organizations are drowning in overlapping tools and hemorrhaging money on duplicate capabilities while pretending they have a coherent AI strategy. Here's the thing: if you need a CFO to tell you to audit your software spending, you've already lost the plot somewhere between \"innovation\" and \"chaos.\"",
-        "date": "2026-12-31T10:03:44.043012+00:00"
+        "dwp_take": "A Rydoo executive argues that companies need to look beyond raw usage numbers when deciding which AI subscriptions to keep, instead evaluating actual workflows, software overlap, and total contract costs. This matters because most organizations are drowning in AI tool sprawl right now and are hemorrhaging money on overlapping subscriptions nobody really uses. My take: if you need a vendor to tell you to actually look at your spending before renewing contracts, you've got bigger problems than AI subscriptions.",
+        "date": "2027-01-01T10:34:34.615451+00:00"
       }
     ]
   }
